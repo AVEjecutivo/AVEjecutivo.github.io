@@ -3,658 +3,988 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AVE · Orden que te devuelve el control</title>
-<meta name="description" content="Ordenamos los datos de tu negocio, banco, SII, correo y planillas, y durante doce meses le enseñamos a tu equipo a usarlos con inteligencia artificial. No te dejamos un informe: te dejamos gente que sabe.">
+<title>AVE · Orden que te da control</title>
+<meta name="description" content="AVE ordena la información dispersa de tu negocio —banco, SII, correo y planillas— para que la tengas al día, todos los días. Cuéntanos tu problema o conversemos 15 minutos.">
 <link rel="canonical" href="https://miavejecutivo.com/">
-<meta name="theme-color" content="#1B2B3D">
-<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2064%2064'%3E%3Crect%20width%3D'64'%20height%3D'64'%20rx%3D'14'%20fill%3D'%231B2B3D'%2F%3E%3Crect%20x%3D'13'%20y%3D'28'%20width%3D'9'%20height%3D'9'%20rx%3D'2'%20fill%3D'%23F5F3ED'%2F%3E%3Crect%20x%3D'27'%20y%3D'28'%20width%3D'9'%20height%3D'9'%20rx%3D'2'%20fill%3D'%23F5F3ED'%2F%3E%3Crect%20x%3D'41'%20y%3D'28'%20width%3D'9'%20height%3D'9'%20rx%3D'2'%20fill%3D'%232F5C8C'%2F%3E%3C%2Fsvg%3E">
+<meta name="theme-color" content="#1B3C4A">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2064%2064'%3E%3Crect%20width%3D'64'%20height%3D'64'%20rx%3D'14'%20fill%3D'%231B3C4A'%2F%3E%3Crect%20x%3D'13'%20y%3D'28'%20width%3D'9'%20height%3D'9'%20rx%3D'2'%20fill%3D'%23FDF3E7'%2F%3E%3Crect%20x%3D'27'%20y%3D'28'%20width%3D'9'%20height%3D'9'%20rx%3D'2'%20fill%3D'%23FDF3E7'%2F%3E%3Crect%20x%3D'41'%20y%3D'28'%20width%3D'9'%20height%3D'9'%20rx%3D'2'%20fill%3D'%23F09A9C'%2F%3E%3C%2Fsvg%3E">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://miavejecutivo.com/">
 <meta property="og:site_name" content="AVE">
 <meta property="og:locale" content="es_CL">
-<meta property="og:title" content="AVE · Orden que te devuelve el control">
-<meta property="og:description" content="Ordenamos los datos de tu negocio, banco, SII, correo y planillas, y durante doce meses le enseñamos a tu equipo a usarlos con inteligencia artificial. No te dejamos un informe: te dejamos gente que sabe.">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="AVE · Orden que te devuelve el control">
-<meta name="twitter:description" content="Ordenamos los datos de tu negocio, banco, SII, correo y planillas, y durante doce meses le enseñamos a tu equipo a usarlos con inteligencia artificial. No te dejamos un informe: te dejamos gente que sabe.">
+<meta property="og:title" content="AVE · Orden que te da control">
+<meta property="og:description" content="AVE ordena la información dispersa de tu negocio —banco, SII, correo y planillas— para que la tengas al día, todos los días. Cuéntanos tu problema o conversemos 15 minutos.">
+<meta property="og:image" content="https://miavejecutivo.com/portada/atardecer-m.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AVE · Orden que te da control">
+<meta name="twitter:description" content="AVE ordena la información dispersa de tu negocio —banco, SII, correo y planillas— para que la tengas al día, todos los días. Cuéntanos tu problema o conversemos 15 minutos.">
+<meta name="twitter:image" content="https://miavejecutivo.com/portada/atardecer-m.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"AVE","url":"https://miavejecutivo.com/","description":"AVE ordena la información dispersa de tu negocio —banco, SII, correo y planillas— para que la tengas al día, todos los días. Cuéntanos tu problema o conversemos 15 minutos.","image":"https://miavejecutivo.com/portada/atardecer-m.jpg","email":"contacto@miavejecutivo.com","areaServed":"CL","inLanguage":"es-CL"}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<!-- La hoja de Google Fonts bloqueaba el primer render (~600ms medidos con
-     Lighthouse). Se precarga y se aplica sin bloquear: el media="print" hace
-     que el navegador la baje con prioridad pero no espere por ella para
-     pintar; el onload la activa apenas llega. El noscript es el respaldo
-     para el caso sin JavaScript. -->
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600;700&display=swap">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600;700&display=swap" media="print" onload="this.media='all'">
-<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600;700&display=swap"></noscript>
+<!-- La tipografía se baja sin bloquear el primer render (media="print" + onload); el noscript es
+     el respaldo sin JavaScript. -->
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,500;1,600;1,800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,500;1,600;1,800&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,500;1,600;1,800&display=swap"><style>html .escena{height:100svh}html .cab{background:rgba(20,38,46,.92)}</style></noscript>
 
+<!--
+  Portada de AVE (miavejecutivo.com). FUENTE del sitio: scripts/build-landing.mjs la envuelve en
+  un documento completo. Nunca editar index.html a mano.
+  · Escena: la foto real del atardecer (portada/, Marshall Beach, Wikimedia Commons, CC0) parte
+    con zoom al cielo en blanco y negro; al bajar, la cámara se aleja y la foto toma color. Los
+    papeles del negocio caen (se pueden agarrar y tirar), un escáner lee siete y el dato salta al
+    panel. Tres frases: juntamos → ordenamos → informamos. La flecha avanza un paso por clic.
+  · Debajo: el problema, el buzón "Cuéntanos tu problema", las herramientas gratuitas y la llamada
+    de 15 minutos. Sin precio (decisión del 09-12-2026).
+  · Constantes: AGENDA_URL (agenda de 15 min) y BUZON_URL (aplicación web del motor comercial,
+    prospeccion/src/Buzon.js), al inicio del script.
+-->
 <style>
-/*
-  Paleta "Plano". La idea es transmitir orden y tecnología sin perder
-  cercanía. El orden lo lleva la tinta grafito-azul (--tinta), más fría y
-  más oscura que un simple azul marino: es el tono de un plano técnico, no
-  el de un botón de app. La cercanía la sigue dando el papel cálido
-  (--papel): no es blanco de pantalla, es un papel con temperatura. La
-  tecnología la lleva el azul de anteproyecto (--cobre, el nombre del token
-  quedó del sistema anterior pero ya no es cobre), un acento desaturado que
-  no compite por saturación con ningún SaaS: se apaga en vez de gritar.
-  Todos los contrastes de texto están sobre 4.5:1 en tema claro y oscuro.
-*/
-:root{
-  --papel:#F5F3ED;
-  --papel-2:#E7E2D5;
-  --tinta:#1B2B3D;
-  --tinta-2:#51667A;
-  --cobre:#2F5C8C;
-  --cobre-sup:#DCE6EF;
-  --linea:#D8D2C3;
-  --sobre-tinta:#FFFFFF;
-  /* Banda invertida. En claro es tinta con texto blanco; en oscuro es una
-     superficie elevada. Va con tokens y no con reglas por tema, para que
-     ningún color quede definido solo dentro de un media query. */
-  --banda-bg:#1B2B3D;
-  --banda-ink:#FFFFFF;
-  --banda-linea:rgba(255,255,255,.2);
-  --cta-claro-bg:#FFFFFF;
-  --cta-claro-ink:#2F5C8C;
-  --trazo:#B7D0E6;
-
-  --display:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
-  --texto:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
-  --num:"IBM Plex Mono","SF Mono",Consolas,monospace;
-
-  --gutter:clamp(20px,5vw,64px);
-  --ancho:1140px;
-}
-@media (prefers-color-scheme:dark){
-  :root:not([data-theme="light"]){
-    --papel:#0E1A20;
-    --papel-2:#15252C;
-    --tinta:#EDE6DC;
-    --tinta-2:#9DB0B8;
-    --cobre:#7FB2E0;
-    --cobre-sup:#16283A;
-    --linea:#263B44;
-    --sobre-tinta:#0E1A20;
-    --banda-bg:#15252C;
-    --banda-ink:#EDE6DC;
-    --banda-linea:rgba(237,230,220,.16);
-    --cta-claro-bg:#7FB2E0;
-    --cta-claro-ink:#0E1A20;
-    --trazo:#1E3A52;
-  }
-}
-:root[data-theme="dark"]{
-  --papel:#0E1A20;
-  --papel-2:#15252C;
-  --tinta:#EDE6DC;
-  --tinta-2:#9DB0B8;
-  --cobre:#7FB2E0;
-  --cobre-sup:#16283A;
-  --linea:#263B44;
-  --sobre-tinta:#0E1A20;
-  --banda-bg:#15252C;
-  --banda-ink:#EDE6DC;
-  --banda-linea:rgba(237,230,220,.16);
-  --cta-claro-bg:#7FB2E0;
-  --cta-claro-ink:#0E1A20;
-  --trazo:#1E3A52;
-}
-
+/* Base: tipografía, medidas y piezas comunes */
+:root{--f:"Poppins",system-ui,sans-serif;--gut:clamp(20px,4.2vw,56px);--ease:cubic-bezier(.22,1,.36,1);
+  --foto:url(portada/atardecer-m.jpg)}
+@media (min-width:1000px),(min-width:700px) and (min-resolution:2dppx){:root{--foto:url(portada/atardecer.jpg)}}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{
-  margin:0;background:var(--papel);color:var(--tinta);
-  font-family:var(--texto);font-size:clamp(16px,.98rem + .2vw,18px);
-  line-height:1.6;-webkit-font-smoothing:antialiased;
+body{margin:0;font:400 17px/1.55 var(--f);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.cab{position:fixed;inset:0 0 auto;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:16px var(--gut)}
+.cab .logo{font:900 30px/.8 var(--f);letter-spacing:-.05em}.cab .logo i{font-style:normal}
+.btn{display:inline-flex;align-items:center;gap:12px;font:800 16px/1 var(--f);padding:18px 26px;border-radius:2px;white-space:nowrap;transition:transform .25s var(--ease)}
+.btn:hover{transform:translateY(-2px)}
+.kick{font:800 12.5px/1 var(--f);letter-spacing:.22em;text-transform:uppercase;margin:0 0 20px}
+.h1{font:900 clamp(52px,7.6vw,118px)/.92 var(--f);letter-spacing:-.04em;word-spacing:.1em;margin:0}
+.lead{font:400 clamp(16px,1.3vw,19px)/1.55 var(--f);max-width:40ch;margin:22px 0 0;opacity:.88}
+.ln{display:block;overflow:hidden;padding-bottom:.08em;margin-bottom:-.08em}.ln>span{display:block}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+
+:root{--petroleo:#1B3C4A;--teal2:#1E5560;--teal:#3F7F8C;--rosa:#C05E7A;--salmon:#F09A9C;--durazno:#F6C99A;--arena:#FDF3E7;--tinta:#14262E}
+body{background:var(--arena);color:var(--tinta)}
+.cab{color:var(--txt,var(--arena));transition:color .3s,background .35s,box-shadow .35s}
+.cab.solida{background:rgba(253,243,231,.92);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);box-shadow:0 1px 0 rgba(20,38,46,.1)}.cab .logo i{color:var(--rosa)}
+.cab nav{display:flex;align-items:center;gap:28px;font:600 13px/1 var(--f);letter-spacing:.08em;text-transform:uppercase}
+@media (max-width:860px){.cab nav a:not(.btn){display:none}}
+.btn{background:var(--petroleo);color:var(--arena)}.btn .fl{color:var(--durazno)}
+.btn.sm{padding:12px 18px;font-size:14px}
+
+.escena{height:780svh;position:relative}
+.fija{position:sticky;top:0;height:100svh;overflow:hidden;touch-action:pan-y;--hz:70%;--orilla:83%}
+.foto{position:absolute;inset:0;background:var(--foto,none) center/cover no-repeat,linear-gradient(180deg,#5B6670,#8E959A 60%,#3A434A);transform-origin:var(--fox,42%) 0%;transform:scale(var(--fotos,2.8));filter:grayscale(var(--fotog,1)) brightness(var(--fotob,.74)) contrast(var(--fotoc,1.12)) blur(var(--fotobl,0px));will-change:transform,filter;pointer-events:none}
+.velo{position:absolute;inset:0;z-index:5;pointer-events:none;background:linear-gradient(100deg,rgba(14,20,30,.5),rgba(14,20,30,.16) 46%,transparent 66%)}
+.suelo{position:absolute;left:0;right:0;bottom:0;height:34%;z-index:5;pointer-events:none;background:linear-gradient(0deg,rgba(12,16,24,.5),transparent);opacity:var(--sueloo,1)}
+@media (max-width:860px){.velo{background:linear-gradient(180deg,rgba(14,20,30,.55),rgba(14,20,30,.18) 48%,transparent 68%)}}
+.vineta{position:absolute;inset:0;z-index:6;pointer-events:none;background:radial-gradient(125% 95% at 50% 42%,transparent 56%,rgba(14,18,28,.34))}
+.grano2{position:absolute;inset:0;z-index:7;pointer-events:none;opacity:.14;mix-blend-mode:overlay;background-image:radial-gradient(rgba(255,255,255,.5) .7px,transparent .8px),radial-gradient(rgba(0,0,0,.4) .7px,transparent .8px);background-size:3px 3px,5px 5px;background-position:0 0,1px 2px}
+
+.txt{position:absolute;left:var(--gut);top:0;bottom:0;width:min(36vw,540px);z-index:30;pointer-events:none;color:var(--txt,var(--arena))}
+.paso{position:absolute;inset:0;text-shadow:0 1px 30px rgba(10,14,22,.35);display:flex;flex-direction:column;justify-content:flex-start;padding-top:17vh;transition:opacity .5s,transform .7s var(--ease)}
+.paso[hidden]{display:flex;opacity:0;transform:translateY(26px);visibility:hidden;transition:opacity .5s,transform .7s var(--ease),visibility 0s .5s}
+.paso:not([hidden]) a,.paso:not([hidden]) button{pointer-events:auto}
+.txt .kick{color:var(--durazno)}
+.txt .h1{font-size:clamp(50px,6.6vw,108px)}
+.txt .h1 .ac{color:var(--salmon)}
+.bajada{font:500 clamp(17px,1.45vw,21px)/1.45 var(--f);max-width:30ch;margin:24px 0 0}
+.bajada b{font-weight:900;letter-spacing:-.01em}
+.flecha{margin-top:30px;width:60px;height:60px;border-radius:50%;border:2px solid currentColor;background:transparent;color:inherit;display:grid;place-items:center;cursor:pointer;transition:background .25s,color .25s,transform .25s var(--ease)}
+.flecha svg{animation:bota 1.8s var(--ease) infinite}
+.flecha:hover{background:var(--arena);color:var(--tinta);text-shadow:none}
+.flecha:active{transform:scale(.94)}
+@keyframes bota{0%,100%{transform:translateY(-3px)}50%{transform:translateY(4px)}}
+.frases{display:grid}
+.frase{grid-area:1/1;transition:opacity .55s,transform .75s var(--ease)}
+.frase.fuera{opacity:0;transform:translateY(18px)}
+.frase h2{font:900 clamp(34px,3.6vw,58px)/1 var(--f);letter-spacing:-.035em;margin:12px 0 0}
+.frase h2 em{font-style:normal;color:var(--salmon)}
+.frase p{font:500 clamp(16px,1.3vw,19px)/1.5 var(--f);margin:18px 0 0;max-width:30ch;opacity:.92}
+.paso-n{font:800 12.5px/1 var(--f);letter-spacing:.2em;text-transform:uppercase;color:var(--durazno);margin:0}
+.lead{opacity:.9}
+.cuenta{font:600 12.5px/1.3 var(--f);letter-spacing:.06em;opacity:.8;margin-top:22px}.cuenta b{font-weight:800}
+.prog{display:flex;gap:6px;margin-top:10px;max-width:360px}.prog i{flex:1;height:4px;background:rgba(253,243,231,.22);position:relative;overflow:hidden}
+.prog i b{position:absolute;inset:0;background:var(--salmon);transform-origin:left;transform:scaleX(var(--p,0))}
+.txt .t2{width:min(50vw,720px)}
+.t2 .h1{font-size:clamp(40px,4.4vw,72px)}
+.t2 .h1 .ac{color:var(--durazno)}
+.t2 .btn{background:var(--durazno);color:var(--tinta);text-shadow:none}
+.t2 .btn .fl{color:var(--rosa)}
+.acc{display:flex;gap:16px;align-items:center;margin-top:28px}
+
+.papel{position:absolute;left:0;top:0;cursor:grab;touch-action:none}
+.papel:active{cursor:grabbing}
+.papel .dd{pointer-events:none;transition:box-shadow .3s}
+.papel .dd{box-shadow:0 1px 1px rgba(60,40,20,.15),0 10px 22px -10px rgba(60,40,20,.45)}
+.papel.alto .dd{box-shadow:0 2px 3px rgba(0,0,0,.2),0 50px 80px -26px rgba(30,30,40,.55)}
+.dd .k.lee{background:rgba(240,154,156,.55);box-shadow:0 0 0 3px rgba(240,154,156,.55)}
+.leido{position:absolute;left:0;right:0;top:0;height:0;pointer-events:none;z-index:2;background:linear-gradient(180deg,rgba(63,127,140,.06),rgba(240,154,156,.12)),repeating-linear-gradient(180deg,rgba(30,85,96,.07) 0 1px,transparent 1px 4px)}
+.haz{position:absolute;left:-18px;right:-18px;top:0;height:3px;z-index:3;background:var(--rosa);box-shadow:0 0 14px 3px rgba(240,154,156,.9),0 0 60px 16px rgba(240,154,156,.35);opacity:0}
+.haz::before,.haz::after{content:"";position:absolute;top:-6px;width:10px;height:15px;background:var(--rosa);border-radius:2px}
+.haz::before{left:0}.haz::after{right:0}
+
+.bandeja{position:absolute;bottom:30px;height:18px;border:3px solid rgba(253,243,231,.85);color:var(--arena);border-top:0;opacity:0;z-index:5}
+.bandeja span{position:absolute;left:0;right:0;top:24px;text-align:center;font:800 11px/1 var(--f);letter-spacing:.18em;text-transform:uppercase}
+
+.panel{position:absolute;left:0;top:0;z-index:40;width:300px;background:var(--arena);color:var(--tinta);padding:18px 18px 14px;box-shadow:0 34px 70px -24px rgba(40,30,40,.55);opacity:0;transform-origin:50% 50%}
+.panel h3{margin:0 0 6px;font:900 21px/1 var(--f);letter-spacing:-.03em;display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.panel h3 em{font:500 italic 11px/1 var(--f);letter-spacing:0;color:#6B7A80}
+.panel .sub{font:700 10.5px/1 var(--f);letter-spacing:.16em;text-transform:uppercase;color:var(--teal);margin-bottom:6px}
+.cel{border-top:1px solid #E6D5C2;padding:9px 0 8px;display:grid;grid-template-columns:1fr auto;align-items:baseline;gap:2px 10px}
+.cel span{font:600 12px/1.3 var(--f);color:#56666C}
+.cel strong{font:900 20px/1 var(--f);letter-spacing:-.03em;color:#D9C8B4;white-space:nowrap;font-variant-numeric:tabular-nums}
+.cel.ok strong{color:var(--tinta)}.cel.ok.neg strong{color:var(--rosa)}
+.cel small{grid-column:1/-1;font:500 11px/1.3 var(--f);color:#6B7A80;opacity:0;transition:opacity .4s}.cel.ok small{opacity:1}
+.cel.recien{animation:pulso .7s var(--ease)}
+@keyframes pulso{0%{background:rgba(240,154,156,.45)}100%{background:transparent}}
+.chip{position:absolute;left:0;top:0;z-index:70;font:900 22px/1 var(--f);letter-spacing:-.02em;background:var(--rosa);color:#fff;padding:10px 13px;border-radius:3px;box-shadow:0 16px 32px -10px rgba(60,30,40,.5);opacity:0;white-space:nowrap;pointer-events:none}
+
+.sigue{background:var(--arena);padding:clamp(70px,9vw,120px) var(--gut);text-align:center}
+.sigue .h1{font-size:clamp(38px,5.4vw,80px);max-width:16ch;margin:0 auto}
+.sigue .h1 .ac{color:var(--rosa)}
+.sigue p{max-width:52ch;margin:22px auto 30px;color:#3E4F55}
+.sigue small{display:block;margin-top:14px;font-size:13px;color:#6B7A80}
+
+@media (max-width:860px){
+  .fija{--hz:72%;--orilla:85%}
+  .txt{width:auto;right:var(--gut)}.paso{padding-top:86px}
+  .txt .h1{font-size:clamp(44px,12vw,64px)}.bajada{font-size:16px;margin-top:14px}.flecha{margin-top:18px;width:52px;height:52px}
+  .lead{font-size:15px;margin-top:12px}
+  .frase h2{font-size:30px;margin-top:8px}.frase p{font-size:15px;margin-top:10px}.cuenta{margin-top:10px}.txt .t2{width:auto}.t2 .h1{font-size:clamp(34px,9.6vw,48px)}
+  .panel{padding:12px}.panel h3{font-size:17px}.panel .sub{display:none}.cel{padding:6px 0}.cel strong{font-size:16px}.cel small{display:none}.cel span{font-size:11px}
 }
-.wrap{max-width:var(--ancho);margin:0 auto;padding:0 var(--gutter)}
-/* El ritmo no es parejo a propósito: el hero, la gradiente y el precio son
-   los tres momentos que importan y respiran más; el FAQ y la agenda se
-   comprimen. Una página que late igual de principio a fin se lee como
-   documento, no como algo diseñado. */
-section{padding:clamp(50px,7vw,84px) 0}
-.s-aire{padding:clamp(76px,11vw,148px) 0 clamp(58px,8vw,108px)}
-.s-junta{padding:clamp(40px,5.5vw,62px) 0}
-/* Un bloque de color ya separa solo. Sumarle ademas el aire completo a los
-   dos lados de la costura deja huecos que se leen como error de carga. */
-section.banda,section.oferta{padding-bottom:clamp(54px,7vw,96px)}
-.banda + section,.oferta + section,.marquee + section{padding-top:clamp(50px,6.5vw,88px)}
-img,svg{max-width:100%}
+@media (prefers-reduced-motion:reduce){.flecha svg{animation:none}}
 
-/* Tipografía */
-h1,h2,h3,.wm{font-family:var(--display)}
-h1{
-  font-weight:700;font-size:clamp(2.4rem,1.5rem + 4.2vw,4.6rem);
-  line-height:1.02;letter-spacing:-.025em;margin:0;text-wrap:balance;
-}
-h2{
-  font-weight:600;font-size:clamp(1.7rem,1.2rem + 2.1vw,2.9rem);
-  line-height:1.1;letter-spacing:-.018em;margin:0 0 .5em;text-wrap:balance;
-}
-h3{font-weight:600;font-size:1.08rem;line-height:1.3;margin:0 0 .35em}
-p{margin:0 0 1rem;text-wrap:pretty}
-b,strong{font-weight:600}
-.lead{font-size:clamp(1.05rem,1rem + .35vw,1.28rem);color:var(--tinta-2);max-width:62ch}
-.lead.resuelve{color:var(--tinta);font-weight:600}
-/* Apertura de sección: el número vive en el margen, como en una revista, y
-   el titular va al lado. Antes cada sección abría con una etiqueta en
-   mayúsculas espaciadas que repetía lo que el titular ya decía. */
-.abre{display:grid;grid-template-columns:auto 1fr;
-  gap:0 clamp(16px,2.6vw,34px);align-items:start}
-.abre .n{
-  font-family:var(--num);font-weight:600;line-height:.78;
-  font-size:clamp(2.4rem,5.4vw,4rem);letter-spacing:-.04em;
-  color:var(--cobre);opacity:.34;font-variant-numeric:tabular-nums;
-  padding-top:.06em;
-}
-.banda .abre .n{color:var(--banda-ink);opacity:.22}
-.abre h2{margin-bottom:.3em}
-.sello{font-size:.85rem;color:var(--tinta-2);margin:0}
-.sello b{color:var(--tinta);font-weight:600}
-.sello i{font-style:normal;color:var(--cobre)}
-
-/* Animación de entrada */
-.rv{opacity:1;transform:none}
-html.anim .rv{opacity:0;transform:translateY(14px);
-  transition:opacity .6s ease var(--d,0ms),transform .6s cubic-bezier(.2,.7,.2,1) var(--d,0ms)}
-html.anim .rv.in{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){
-  html.anim .rv{opacity:1;transform:none;transition:none}
-}
-
-/* Barra superior */
-.bar{position:sticky;top:0;z-index:50;
-  background:var(--papel); /* respaldo si el navegador no soporta color-mix */
-  background:color-mix(in srgb,var(--papel) 88%,transparent);
-  backdrop-filter:blur(10px);border-bottom:1px solid var(--linea)}
-.bar-in{max-width:var(--ancho);margin:0 auto;padding:11px var(--gutter);
-  display:flex;align-items:center;justify-content:space-between;gap:16px}
-.wm{font-weight:700;font-size:1.32rem;letter-spacing:-.02em;color:var(--tinta)}
-.wm span{color:var(--cobre)}
-
-/* Botones */
-.cta{
-  display:inline-flex;align-items:center;gap:.55em;
-  background:var(--cobre);color:#FFFFFF;text-decoration:none;
-  font-family:var(--texto);font-weight:600;font-size:.97rem;
-  padding:.82em 1.35em;border-radius:2px;
-  box-shadow:0 1px 0 rgba(27,43,61,.22);
-  transition:transform .18s ease,box-shadow .18s ease;
-}
-.cta:hover{transform:translateY(-2px);box-shadow:0 6px 18px rgba(47,92,140,.34)}
-.cta .arw{transition:transform .18s ease}
-.cta:hover .arw{transform:translateX(4px)}
-.cta.sm{padding:.6em 1em;font-size:.87rem}
-.cta.claro{background:var(--cta-claro-bg);color:var(--cta-claro-ink)}
-a{color:var(--cobre)}
-:focus-visible{outline:2px solid var(--cobre);outline-offset:3px}
-
-/* Hero */
-.hero{padding-top:clamp(48px,7vw,86px)}
-.hero h1{margin-top:16px}
-.hero h1 em{font-style:normal;color:var(--cobre)}
-/* Un solo gesto dibujado en toda la pagina, subrayando la promesa. Dos
-   trazos apenas desalineados para que no parezca una linea de CSS. */
-.marca{position:relative;display:inline-block;white-space:nowrap}
-.marca .trazo{position:absolute;left:-.04em;bottom:-.16em;width:calc(100% + .08em);
-  height:.26em;overflow:visible}
-.marca .trazo path{fill:none;stroke:var(--trazo);stroke-width:11;stroke-linecap:round}
-html.anim .marca .trazo path{stroke-dasharray:320;stroke-dashoffset:320;
-  animation:traza .85s cubic-bezier(.25,.8,.3,1) .45s forwards}
-html.anim .marca .trazo path:last-child{animation-delay:.62s;animation-duration:.7s}
-@keyframes traza{to{stroke-dashoffset:0}}
-@media (prefers-reduced-motion:reduce){
-  html.anim .marca .trazo path{stroke-dashoffset:0;animation:none}
-}
-.micro{font-size:.87rem;color:var(--tinta-2);margin:.9rem 0 0;max-width:52ch}
-.cta-row{margin-top:26px;display:flex;flex-wrap:wrap;gap:12px;align-items:center}
-
-/* El salto de problema a solución. Se escanea en paralelo, no se lee en
-   serie, así que no gasta segundos del presupuesto de lectura. */
-.salto{
-  display:grid;gap:14px;align-items:stretch;
-  margin-top:clamp(26px,3.4vw,38px);
-}
-@media (min-width:720px){.salto{grid-template-columns:1fr auto 1fr;gap:clamp(14px,2vw,26px)}}
-.salto .cara{padding:.2rem 0}
-.salto .cara.luego{background:var(--cobre-sup);padding:1.15rem 1.3rem}
-.salto .k{display:block;font-weight:600;font-size:.68rem;letter-spacing:.18em;
-  text-transform:uppercase;color:var(--tinta-2);margin-bottom:.6rem}
-.salto .cara.luego .k{color:var(--cobre)}
-.salto ul{margin:0;padding:0;list-style:none;font-size:.97rem;line-height:1.45}
-.salto li{padding:.3rem 0}
-.salto li + li{border-top:1px solid var(--linea)}
-.salto .cara.luego li + li{border-top-color:color-mix(in srgb,var(--cobre) 26%,transparent)}
-.salto .flecha{
-  display:grid;place-items:center;color:var(--cobre);
-  font-size:1.6rem;line-height:1;transform:rotate(90deg);
-}
-@media (min-width:720px){.salto .flecha{transform:none}}
-
-/* Le dice al lector rápido que ya puede decidir, y al que quiere detalle
-   que lo que sigue es la prueba. */
-.sigue{
-  margin-top:clamp(34px,5vw,52px);padding-top:20px;border-top:1px solid var(--linea);
-  display:flex;flex-wrap:wrap;align-items:baseline;gap:.6rem 1rem;
-  font-size:.87rem;color:var(--tinta-2);
-}
-.sigue b{font-family:var(--display);font-weight:600;color:var(--tinta);font-size:1rem}
-
-/* Tarjeta de la promesa, bajo el pliegue */
-.promesa{
-  background:var(--banda-bg);color:var(--banda-ink);
-  padding:clamp(24px,3.4vw,34px);
-}
-.promesa .k{font-family:var(--texto);font-weight:600;font-size:.7rem;
-  letter-spacing:.18em;text-transform:uppercase;opacity:.7}
-.promesa .t{font-family:var(--display);font-weight:600;font-size:1.5rem;
-  line-height:1.18;margin:.5rem 0 .7rem;letter-spacing:-.01em}
-.promesa p{font-size:.95rem;opacity:.9;margin:0}
-.promesa .sep{height:1px;background:currentColor;opacity:.22;margin:1.1rem 0}
-.promesa ul{margin:0;padding-left:1.05rem;font-size:.93rem;opacity:.92}
-.promesa li{margin-bottom:.35rem}
-.promesa li::marker{color:var(--cobre)}
-
-/* Marquee con la firma de campaña */
-.marquee{background:var(--banda-bg);color:var(--banda-ink);overflow:hidden;padding:13px 0}
-.marquee .track{display:flex;width:max-content;animation:mq 30s linear infinite;will-change:transform}
-.marquee:hover .track{animation-play-state:paused}
-.marquee .chunk{display:flex;gap:26px;padding-right:26px;align-items:center;white-space:nowrap;
-  font-family:var(--display);font-weight:600;font-size:clamp(.95rem,1.7vw,1.15rem);letter-spacing:-.01em}
-.marquee .sep{color:var(--cobre)}
-@keyframes mq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-@media (prefers-reduced-motion:reduce){.marquee .track{animation:none}}
-
-/* Banda de contraste */
-.banda{background:var(--banda-bg);color:var(--banda-ink)}
-.banda .lead{color:inherit;opacity:.85}
-.g2{display:grid;gap:clamp(24px,4vw,52px)}
-@media (min-width:860px){.g2{grid-template-columns:.9fr 1.1fr}}
-.num-xl{font-family:var(--num);font-weight:600;font-size:clamp(3.4rem,8vw,6rem);
-  line-height:.85;opacity:.16;letter-spacing:-.03em}
-.test-t{font-weight:600;font-size:.74rem;letter-spacing:.18em;text-transform:uppercase;
-  color:var(--cobre);margin:1.6rem 0 .7rem}
-.test-row{display:flex;gap:.7rem;padding:.5rem 0;border-bottom:1px solid var(--banda-linea);font-size:.99rem}
-.test-row::before{content:"";flex:none;width:7px;height:7px;margin-top:.55em;
-  border-radius:1px;background:var(--cobre)}
-.punch{font-family:var(--display);font-weight:600;font-size:1.22rem;margin-top:1.3rem;line-height:1.3}
-
-/* La gradiente: el diagrama central */
-.gradiente{margin-top:clamp(28px,4vw,44px)}
-.gr-leyenda{display:flex;gap:20px;flex-wrap:wrap;margin-bottom:16px;
-  font-size:.82rem;font-weight:600;color:var(--tinta-2)}
-.lg{display:inline-flex;align-items:center;gap:.5em}
-.lg::before{content:"";width:13px;height:13px;background:var(--tinta)}
-.lg-eq::before{background:var(--cobre)}
-.gr-cap{font-size:.84rem;color:var(--tinta-2);margin:0 0 14px;max-width:56ch}
-.gr-cap b{color:var(--cobre)}
-.gr-cols{display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(3px,.6vw,8px);align-items:end}
-.gr-col{position:relative}
-/* La linea del mes 6 no es decoracion: es el momento en que el trabajo
-   cambia de manos, y es lo unico que el lector tiene que retener del grafico. */
-.gr-col.cruce::before{
-  content:"";position:absolute;top:-10px;bottom:20px;
-  left:calc(-1 * clamp(3px,.6vw,8px) / 2 - 1px);
-  border-left:1px dashed var(--cobre);
-}
-.gr-col.cruce b{color:var(--cobre)}
-.gr-col i{
-  display:block;height:clamp(150px,23vw,268px);
-  background:linear-gradient(to bottom,
-    var(--tinta) 0 calc(var(--ave) * 1%),
-    var(--cobre) calc(var(--ave) * 1%) 100%);
-}
-html.anim .gr-col i{transform:scaleY(.06);transform-origin:bottom;
-  transition:transform .7s cubic-bezier(.2,.7,.2,1) calc(var(--i) * 45ms)}
-html.anim .gradiente.in .gr-col i{transform:scaleY(1)}
-@media (prefers-reduced-motion:reduce){html.anim .gr-col i{transform:none;transition:none}}
-.gr-col b{display:block;text-align:center;font-family:var(--num);font-weight:500;
-  font-size:.76rem;color:var(--tinta-2);margin-top:.5rem;font-variant-numeric:tabular-nums}
-.gr-fases{display:grid;grid-template-columns:2fr 3fr 3fr 4fr;gap:clamp(3px,.6vw,8px);margin-top:12px}
-.gr-fases span{
-  font-size:.76rem;font-weight:600;line-height:1.25;color:var(--tinta-2);
-  border-top:2px solid var(--linea);padding-top:.5rem;
-}
-.gr-fases b{display:block;font-weight:600}
-.gr-fases i{font-style:normal;font-weight:400}
-@media (max-width:760px){.gr-fases i{display:none}.gr-fases span{font-size:.7rem}}
-.gr-fases span:nth-child(3){border-top-color:var(--cobre)}
-.gr-fases span:last-child{border-top-color:var(--cobre);color:var(--cobre)}
-.gr-pie{font-size:.86rem;color:var(--tinta-2);margin-top:1.2rem;max-width:60ch}
-
-/* Qué te llevas */
-.fila{display:grid;grid-template-columns:auto 1fr;gap:.9rem;padding:.85rem 0;
-  border-bottom:1px solid var(--linea);align-items:start}
-.fila svg{margin-top:.28rem;flex:none}
-.fila b{color:var(--tinta)}
-
-/* Oferta */
-.oferta{background:var(--papel-2)}
-.precio{font-family:var(--num);font-weight:600;font-size:clamp(3.3rem,9.2vw,6.6rem);line-height:.84;
-  letter-spacing:-.02em;font-variant-numeric:tabular-nums;color:var(--tinta)}
-.precio .sig{font-size:.36em;vertical-align:.62em;color:var(--cobre);
-  letter-spacing:0;margin-right:.04em}
-.precio-sub{font-weight:600;margin-top:.7rem}
-.precio-sub span{color:var(--tinta-2);font-weight:400}
-.card{background:var(--banda-bg);color:var(--banda-ink);
-  padding:clamp(26px,3.6vw,38px)}
-.card .k{font-family:var(--texto);font-weight:600;font-size:.72rem;
-  letter-spacing:.14em;text-transform:uppercase;color:var(--cobre)}
-.card .t{font-family:var(--display);font-weight:700;font-size:1.9rem;line-height:1.05;
-  margin:.4rem 0 .7rem;letter-spacing:-.02em}
-.card .t .num{font-family:var(--num);font-weight:600;letter-spacing:-.01em}
-.card p{font-size:.95rem;opacity:.86;margin:0 0 1.1rem}
-
-/* Tres columnas */
-.tres{display:grid;gap:clamp(16px,2.4vw,26px);margin-top:clamp(24px,3vw,34px)}
-@media (min-width:760px){.tres{grid-template-columns:repeat(3,1fr)}}
-.tres .p{border-top:2px solid var(--cobre);padding-top:1rem}
-.tres .n{font-family:var(--num);font-weight:600;font-size:.86rem;color:var(--cobre);
-  font-variant-numeric:tabular-nums;margin-bottom:.4rem}
-.tres p{font-size:.93rem;color:var(--tinta-2);margin:0}
-
-/* FAQ */
-details{border-bottom:1px solid var(--linea)}
-summary{cursor:pointer;list-style:none;padding:1rem 0;font-family:var(--display);
-  font-weight:600;font-size:1.05rem;display:flex;justify-content:space-between;gap:1rem;align-items:center}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"+";color:var(--cobre);font-weight:700;font-size:1.3rem;flex:none;
-  line-height:1;transition:transform .2s ease}
-details[open] summary::after{transform:rotate(45deg)}
-@media (prefers-reduced-motion:reduce){summary::after{transition:none}}
-.ans{padding:0 0 1.15rem;color:var(--tinta-2);font-size:.97rem;max-width:70ch}
-
-/* Cierre */
-.cierre{background:var(--banda-bg);color:var(--banda-ink)}
-.cierre .lead{color:inherit;opacity:.86}
-.firma{font-weight:600;font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;
-  color:var(--cobre);margin-bottom:1rem}
-.cierre h2 em{font-style:normal;color:var(--cobre)}
-.foot{margin-top:clamp(34px,5vw,56px);padding-top:22px;
-  border-top:1px solid var(--banda-linea);
-  display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;font-size:.87rem;opacity:.82}
-.foot a{color:inherit}
+/* ═════ Las secciones de abajo: la misma luz del atardecer ═════ */
+.sec{padding:clamp(80px,10vw,150px) var(--gut);position:relative}
+.wrap{max-width:1200px;margin:0 auto}
+.rot{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid currentColor;padding-top:18px;margin-bottom:clamp(30px,4vw,54px)}
+.rot span{font:800 12.5px/1 var(--f);letter-spacing:.22em;text-transform:uppercase;color:var(--rosa)}
+.rot small{font:600 12px/1 var(--f);letter-spacing:.16em;text-transform:uppercase;opacity:.72}
+.h2{font:900 clamp(40px,5.6vw,84px)/.95 var(--f);letter-spacing:-.04em;word-spacing:.08em;margin:0}
+.h2 .ac{color:var(--rosa)}
+.p{font:400 18px/1.62 var(--f);max-width:54ch;opacity:.85}
+[data-rv] .ln>span{transform:translateY(110%);transition:transform 1.05s var(--ease)}
+[data-rv].vis .ln>span{transform:none}
+[data-rv].vis .ln:nth-of-type(2)>span{transition-delay:.08s}[data-rv].vis .ln:nth-of-type(3)>span{transition-delay:.16s}
+.sube{opacity:0;transform:translateY(28px);transition:opacity .9s var(--ease),transform 1s var(--ease)}
+.sube.vis{opacity:1;transform:none}
+/* el lema: estático, se enciende palabra a palabra al pasar */
+.lema{background:var(--arena)}
+.lema .va{padding:clamp(70px,9vw,140px) var(--gut)}
+.lema .va p{margin:0;font:900 clamp(38px,5.2vw,92px)/1 var(--f);letter-spacing:-.045em;word-spacing:.04em}
+.lema .va p+p{text-align:right;margin-top:.12em}
+.lema .va .w{color:rgba(20,38,46,var(--o,.12));transition:color .25s}
+.lema .va p+p .w{color:rgba(192,94,122,var(--o,.12))}
+.lema .va .w.on{--o:1}
+.lema .va .firma{display:flex;justify-content:space-between;gap:16px;margin-top:clamp(28px,3vw,44px);padding-top:16px;border-top:1px solid rgba(20,38,46,.16);font:700 12px/1 var(--f);letter-spacing:.2em;text-transform:uppercase;color:#5F6D72}
+@media (prefers-reduced-motion:reduce){.lema .va .w{--o:1}}
+/* problema */
+.prob{background:var(--petroleo);color:var(--arena)}
+.prob .grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,6vw,90px);align-items:start}
+.prob .h2 .ac{color:var(--durazno)}
+.prob .rot span{color:var(--durazno)}
+.num{font:900 clamp(96px,13vw,180px)/.76 var(--f);letter-spacing:-.06em;color:transparent;-webkit-text-stroke:2px var(--durazno);position:relative;display:inline-block;margin-bottom:24px}
+.num::after{content:attr(data-n);position:absolute;inset:0;-webkit-text-stroke:0;background:linear-gradient(180deg,var(--durazno),var(--salmon));-webkit-background-clip:text;background-clip:text;color:transparent;clip-path:inset(100% 0 0 0);transition:clip-path 1.2s var(--ease) .15s}
+.num.vis::after{clip-path:inset(0)}
+.test h3{font:800 12px/1 var(--f);letter-spacing:.2em;text-transform:uppercase;color:var(--durazno);margin:30px 0 4px}
+.test ul{margin:0;padding:0;list-style:none;border-bottom:1px solid rgba(253,243,231,.2)}
+.test li{display:flex;gap:18px;align-items:baseline;padding:19px 0;border-top:1px solid rgba(253,243,231,.2);font:600 18px/1.4 var(--f);position:relative}
+.test li b{font:900 13px/1 var(--f);letter-spacing:.1em;color:var(--salmon);min-width:26px}
+.test li::after{content:"";position:absolute;left:0;bottom:-1px;width:100%;height:2px;background:linear-gradient(90deg,var(--durazno),var(--rosa));transform:scaleX(0);transform-origin:left;transition:transform .5s var(--ease)}
+.test li:hover::after{transform:scaleX(1)}
+.remate{font:800 italic clamp(20px,1.9vw,25px)/1.35 var(--f);margin:28px 0 0;color:var(--durazno)}
+@media (max-width:860px){.prob .grid{grid-template-columns:1fr}}
+/* herramientas */
+.herr{background:linear-gradient(180deg,var(--arena),#F7E4D2)}
+.probs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.pr{background:#fff;border-radius:4px;padding:clamp(22px,2.6vw,32px);display:flex;flex-direction:column;gap:14px;min-height:300px;box-shadow:0 1px 0 rgba(20,38,46,.06),0 18px 40px -28px rgba(20,38,46,.4);transition:transform .4s var(--ease),box-shadow .4s,background .4s,color .4s}
+.pr .n{font:900 15px/1 var(--f);color:var(--rosa);letter-spacing:.06em}
+.pr h3{font:900 clamp(21px,2vw,27px)/1.08 var(--f);letter-spacing:-.025em;margin:0}
+.pr dl{margin:auto 0 0;font-size:13.5px;line-height:1.45}
+.pr dt{font:800 11px/1 var(--f);letter-spacing:.16em;text-transform:uppercase;color:#64737A;margin-top:12px}
+.pr dd{margin:5px 0 0;color:#3E4F55}
+.pr .ir{font:800 14px/1 var(--f);display:flex;gap:8px;margin-top:6px;color:var(--teal2)}
+.pr .ir i{font-style:normal;transition:transform .3s var(--ease)}
+.pr:hover{transform:translateY(-6px);background:var(--petroleo);color:var(--arena);box-shadow:0 40px 60px -30px rgba(20,38,46,.6)}
+.pr:hover dd,.pr:hover dt{color:#C9D3D5}.pr:hover .ir,.pr:hover .n{color:var(--durazno)}.pr:hover .ir i{transform:translateX(5px)}
+@media (max-width:960px){.probs{grid-template-columns:1fr 1fr}}
+@media (max-width:620px){.probs{grid-template-columns:1fr}.pr{min-height:0}}
+/* buzón: cuéntanos tu problema */
+.buzon .grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(34px,5vw,80px);align-items:start}
+.buzon .p{margin:24px 0 0}
+.buzon .garant{margin:30px 0 0;padding:0;list-style:none}
+.buzon .garant li{display:flex;gap:14px;padding:14px 0;border-top:1px solid #E6D5C2;font:600 15.5px/1.45 var(--f)}
+.buzon .garant li i{flex:0 0 22px;height:22px;border-radius:50%;background:linear-gradient(135deg,var(--teal),var(--teal2));display:grid;place-items:center;margin-top:1px}
+.buzon .garant li i::after{content:"";width:8px;height:4px;border-left:2.3px solid #fff;border-bottom:2.3px solid #fff;transform:rotate(-45deg) translate(1px,-1px)}
+.caja{background:#fff;border-radius:6px;padding:clamp(22px,3vw,38px);box-shadow:0 1px 0 rgba(20,38,46,.06),0 40px 80px -40px rgba(20,38,46,.45);position:relative}
+.caja::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;border-radius:6px 6px 0 0;background:linear-gradient(90deg,var(--teal2),var(--rosa) 60%,var(--durazno))}
+.caja label,.caja .lbl{display:block;font:800 11.5px/1 var(--f);letter-spacing:.16em;text-transform:uppercase;color:#56666C;margin:0 0 9px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.chips button{font:600 13.5px/1 var(--f);padding:10px 13px;border-radius:99px;border:1.5px solid #E1CFBB;background:var(--arena);color:var(--tinta);cursor:pointer;transition:background .2s,border-color .2s,color .2s}
+.chips button:hover{border-color:var(--rosa)}
+.chips button[aria-pressed=true]{background:var(--petroleo);border-color:var(--petroleo);color:var(--arena)}
+.caja textarea,.caja input{width:100%;box-sizing:border-box;font:500 16px/1.5 var(--f);color:var(--tinta);background:#FBF6EF;border:1.5px solid #E6D5C2;border-radius:4px;padding:13px 14px;transition:border-color .2s,background .2s}
+.caja textarea{min-height:132px;resize:vertical}
+.caja textarea:focus,.caja input:focus{outline:none;border-color:var(--teal);background:#fff}
+.caja .dos{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}
+.caja .campo{margin-top:18px}.caja .dos .campo{margin-top:0}
+.caja .opc{font-weight:500;letter-spacing:0;text-transform:none;color:#66757A}
+.caja .trampa{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.caja .enviar{margin-top:22px;width:100%;justify-content:center;border:0;cursor:pointer;font-size:16px;padding:17px 22px}
+.caja .legal{font:500 12.5px/1.5 var(--f);color:#5F6D72;margin:12px 0 0;text-align:center}
+.caja .err{color:var(--rosa);font:600 13.5px/1.4 var(--f);margin:10px 0 0;min-height:1em}
+.caja.lista form{display:none}
+.gracias{display:none;text-align:center;padding:clamp(20px,4vw,50px) 0}
+.caja.lista .gracias{display:block;animation:entra .7s var(--ease)}
+@keyframes entra{from{opacity:0;transform:translateY(16px)}}
+.gracias .ok{width:64px;height:64px;border-radius:50%;margin:0 auto 18px;background:linear-gradient(135deg,var(--durazno),var(--rosa));display:grid;place-items:center}
+.gracias .ok::after{content:"";width:22px;height:11px;border-left:4px solid #fff;border-bottom:4px solid #fff;transform:rotate(-45deg) translate(2px,-3px)}
+.gracias h3{font:900 clamp(26px,2.6vw,34px)/1.05 var(--f);letter-spacing:-.03em;margin:0 0 12px}
+.gracias p{color:#4E5E64;max-width:38ch;margin:0 auto 22px;line-height:1.55}
+.respaldo{background:#FBF6EF;border:1px dashed #E1CFBB;border-radius:4px;padding:16px 18px;margin:0 auto 22px;max-width:420px}
+.respaldo p{margin:0 auto 12px;font-size:14.5px}
+.copiar{font:700 14px/1 var(--f);padding:11px 16px;border-radius:99px;border:1.5px solid var(--petroleo);background:transparent;color:var(--petroleo);cursor:pointer}
+.copiar:hover{background:var(--petroleo);color:var(--arena)}
+@media (max-width:860px){.buzon .grid{grid-template-columns:1fr}}
+@media (max-width:520px){.caja .dos{grid-template-columns:1fr}}
+/* la llamada de 15 minutos */
+.llamada{background:var(--tinta);color:var(--arena);overflow:hidden}
+.llamada .rot{border-color:rgba(253,243,231,.3)}.llamada .rot span{color:var(--durazno)}
+.llamada .h2 .ac{color:var(--durazno)}
+.llamada .p{color:#C9D3D5;margin:24px 0 0}
+.llamada .tope{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(30px,5vw,80px);align-items:end}
+.minutos{font:900 clamp(120px,17vw,250px)/.78 var(--f);letter-spacing:-.07em;background:linear-gradient(180deg,#FFF3E2,var(--durazno) 55%,var(--salmon));-webkit-background-clip:text;background-clip:text;color:transparent;text-align:right}
+.minutos small{display:block;font:800 14px/1 var(--f);letter-spacing:.24em;text-transform:uppercase;-webkit-text-fill-color:var(--durazno);margin-top:16px}
+.tres3{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(18px,2.4vw,32px);margin-top:clamp(44px,5vw,70px)}
+.tres3 div{border-top:2px solid rgba(253,243,231,.25);padding-top:18px}
+.tres3 b{display:block;font:900 15px/1 var(--f);color:var(--durazno)}
+.tres3 h3{font:800 20px/1.2 var(--f);margin:12px 0 8px}
+.tres3 p{font-size:15px;color:#AEB9BC;margin:0;line-height:1.55}
+.llamada .acc{margin-top:clamp(36px,4vw,54px);flex-wrap:wrap}
+.llamada .btn,.cierre .btn{background:var(--durazno);color:var(--tinta)}.llamada .btn .fl,.cierre .btn .fl{color:var(--rosa)}
+.lnk{font:700 15px/1.3 var(--f);color:inherit;text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:4px;opacity:.9}
+.lnk:hover{opacity:1;text-decoration-color:var(--salmon)}
+@media (max-width:860px){.llamada .tope{grid-template-columns:1fr}.minutos{text-align:left}.tres3{grid-template-columns:1fr}}
+.remate a{color:inherit;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px;white-space:nowrap}
+.banda{position:relative;margin-top:clamp(50px,6vw,80px);aspect-ratio:21/8;border-radius:4px;overflow:hidden;background:linear-gradient(180deg,#4D6798,#C27A9E 45%,#F29A86 70%,#FFD08E)}
+.banda .img{position:absolute;inset:-8% 0;background:var(--foto,none) center 60%/cover no-repeat;transform:translateY(var(--py,0))}
+.banda::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(14,20,30,.55),transparent 55%)}
+.banda p{position:absolute;left:clamp(18px,3vw,40px);bottom:clamp(16px,2.6vw,32px);margin:0;z-index:2;font:800 italic clamp(20px,2.6vw,36px)/1.1 var(--f);color:var(--arena)}
+.banda small{position:absolute;right:clamp(18px,3vw,40px);bottom:clamp(16px,2.6vw,32px);z-index:2;font:600 11px/1 var(--f);letter-spacing:.16em;text-transform:uppercase;color:rgba(253,243,231,.8)}
+@media (max-width:640px){.banda{aspect-ratio:4/3}.banda small{top:16px;bottom:auto}}
+/* cierre */
+.cierre{color:var(--arena);background:linear-gradient(180deg,var(--petroleo) 0%,#3E4F78 30%,#9C6488 62%,#E0877F 86%,#F6B984 100%);padding-bottom:36px;overflow:hidden}
+.cierre .kick{color:var(--durazno)}
+.cierre .h2{font-size:clamp(48px,7.8vw,124px);max-width:13ch}
+.cierre .h2 .ac{color:var(--durazno)}
+.cierre .p{color:#F3E6DA}
+.cierre .acc{flex-wrap:wrap;gap:22px}
+.pie{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;margin-top:clamp(70px,8vw,110px);padding-top:20px;border-top:1px solid rgba(253,243,231,.35);font-size:13.5px;color:#FBEBDD}
+.pie b{font:900 28px/.8 var(--f);letter-spacing:-.05em;color:var(--arena)}
+.pie b i{font-style:normal;color:var(--tinta)}
 </style>
 </head>
 <body>
-<div class="bar">
-  <div class="bar-in">
-    <div class="wm">AVE<span>.</span></div>
-    <a class="cta sm" data-agenda href="mailto:contacto@miavejecutivo.com?subject=Agenda%20mi%20diagn%C3%B3stico%20AVE">Agenda tu diagnóstico <span class="arw">→</span></a>
+<header class="cab" id="cab">
+  <a class="logo" href="#escena" aria-label="AVE, volver al inicio">AVE<i>.</i></a>
+  <nav><a href="#problema">El problema</a><a href="#buzon">Cuéntanos</a><a href="#herramientas">Herramientas</a><a class="btn sm" href="https://calendar.app.google/mEPfT1C83eKsRzJ79" data-agenda>Conversemos 15 min <span class="fl">→</span></a></nav>
+</header>
+
+<section class="escena" id="escena" aria-label="Orden que te da control">
+  <div class="fija" id="fija">
+    <div class="foto" aria-hidden="true"></div>
+    <div class="velo" aria-hidden="true"></div>
+    <div class="suelo" aria-hidden="true"></div>
+    <div class="vineta" aria-hidden="true"></div>
+    <div class="grano2" aria-hidden="true"></div>
+
+    <div class="txt">
+      <div class="paso" id="t0">
+        <p class="kick">La calma es un sistema</p>
+        <h1 class="h1"><span class="ln"><span>Orden</span></span><span class="ln"><span>que te da</span></span><span class="ln"><span class="ac">control.</span></span></h1>
+        <p class="bajada"><b>AVE</b>: agentes virtuales ejecutivos que ordenan tu negocio y te dan visibilidad de lo que pasa en él.</p>
+        <button class="flecha" type="button" aria-label="Seguir bajando"><svg width="20" height="22" viewBox="0 0 20 22" fill="none" aria-hidden="true"><path d="M10 2v17M2.5 12l7.5 7.5 7.5-7.5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      </div>
+      <div class="paso" id="t1" hidden>
+        <div class="frases">
+          <div class="frase"><p class="paso-n">01 · Juntamos</p><h2>Tomamos tus datos <em>dispersos.</em></h2><p>El SII, el banco, el correo, las planillas. Cada papel trae un dato que importa.</p></div>
+          <div class="frase fuera"><p class="paso-n">02 · Ordenamos</p><h2>Los ordenamos, <em>cada uno en su lugar.</em></h2><p>De cada documento sacamos solo lo que sirve, y lo cuadramos contra su fuente.</p></div>
+          <div class="frase fuera"><p class="paso-n">03 · Informamos</p><h2>Y con eso armamos <em>tus informes.</em></h2><p>Lo que antes vivía en doce papeles queda en una sola hoja.</p></div>
+        </div>
+        <p class="cuenta" id="cuenta"></p>
+        <div class="prog" id="prog"></div>
+        <button class="flecha" type="button" aria-label="Siguiente paso"><svg width="20" height="22" viewBox="0 0 20 22" fill="none" aria-hidden="true"><path d="M10 2v17M2.5 12l7.5 7.5 7.5-7.5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      </div>
+      <div class="paso t2" id="t2" hidden>
+        <p class="kick">Así se ve el orden</p>
+        <h2 class="h1"><span class="ln"><span>Tu información,</span></span><span class="ln"><span>ordenada y</span></span><span class="ln"><span>disponible para ti,</span></span><span class="ln"><span class="ac">todos los días.</span></span></h2>
+        <p class="lead">Se actualiza sola, en tus propias cuentas de Google o Microsoft. Tú solo la abres y decides.</p>
+        <div class="acc"><a class="btn" href="https://calendar.app.google/mEPfT1C83eKsRzJ79" data-agenda>Conversemos 15 minutos <span class="fl">→</span></a></div>
+      </div>
+    </div>
+
+    <div class="panel" id="panel" aria-hidden="true"><h3>Panorama de julio <em>Cifras de ejemplo</em></h3><div class="sub">Al día · hoy 8:00</div><div id="celdas"></div></div>
+    <div class="chip" id="chip" aria-hidden="true"></div>
+  </div>
+</section>
+
+<div class="lema" id="lema">
+  <div class="va">
+    <p>La calma es un sistema.</p>
+    <p>Que tu negocio trabaje para ti.</p>
+    <div class="firma" aria-hidden="true"><span>AVE</span><span>Orden que te da control</span></div>
   </div>
 </div>
 
-<main>
-  <!-- HERO -->
-  <section class="wrap hero">
-    <p class="sello rv in"><b>AVE</b> <i>·</i> Ecosistemas de gestión de datos <i>·</i> Chile</p>
-
-    <!-- HOOK -->
-    <h1 class="rv in">Orden que te devuelve <em class="marca">el control<svg class="trazo" viewBox="0 0 300 20" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M4 11.5c52-4.6 105-7 158-7.1 44-.1 88 1.5 134 4.6"/><path d="M14 16.4c60-3.4 121-4.9 182-4.4 33 .3 66 1.2 99 2.9" opacity=".6"/></svg></em></h1>
-
-    <!-- DESARROLLO: problema y solucion -->
-    <p class="lead rv in" style="margin-top:22px;">Hoy la información de tu negocio existe, pero está dispersa: el único lugar donde todo se junta es tu cabeza.</p>
-    <p class="lead resuelve rv in" style="--d:80ms;">La ordenamos en dos meses y durante los diez siguientes le enseñamos a tu equipo a usarla con inteligencia artificial.</p>
-
-    <div class="salto rv in" style="--d:160ms;">
-      <div class="cara">
-        <span class="k">Hoy</span>
-        <ul>
-          <li>Todo pasa por ti</li>
-          <li>Los datos están dispersos</li>
-          <li>Nadie más sabe hacerlo</li>
-        </ul>
+<section class="sec prob" id="problema" aria-labelledby="h-prob">
+  <div class="wrap">
+    <div class="rot"><span>01 — El problema</span><small>Hazte el test</small></div>
+    <div class="grid">
+      <div data-rv>
+        <span class="num" data-n="01">01</span>
+        <h2 class="h2" id="h-prob"><span class="ln"><span>Crees que tienes</span></span><span class="ln"><span>el control porque</span></span><span class="ln"><span class="ac">estás en todo.</span></span></h2>
       </div>
-      <div class="flecha" aria-hidden="true">→</div>
-      <div class="cara luego">
-        <span class="k">En doce meses</span>
-        <ul>
-          <li>El negocio te informa solo</li>
-          <li>Los datos están ordenados</li>
-          <li>Tu equipo sabe usar IA</li>
-        </ul>
+      <div class="sube">
+        <p class="p">La información existe —banco, SII, correo, diez planillas que solo entiendes tú—, pero nunca en un solo lugar. Como nadie la juntó en un sistema, el único lugar donde todo se reúne es tu cabeza.</p>
+        <div class="test"><h3>Responde rápido</h3><ul>
+          <li><b>01</b>¿Cuántas horas al mes armas reportes a mano?</li>
+          <li><b>02</b>¿Cuántas versiones del mismo Excel circulan?</li>
+          <li><b>03</b>Si te vas una semana, ¿el negocio te sigue informando solo?</li>
+          <li><b>04</b>¿Cuándo fue tu último día realmente libre?</li></ul></div>
+        <p class="remate">Si dudaste en alguna, no te falta capacidad. Te falta orden. <a href="#buzon">Cuéntanos cuál fue →</a></p>
       </div>
-    </div>
-
-    <!-- CALL TO ACTION -->
-    <div class="cta-row rv in" style="--d:240ms;">
-      <a class="cta" data-agenda href="mailto:contacto@miavejecutivo.com?subject=Agenda%20mi%20diagn%C3%B3stico%20AVE">Agenda tu diagnóstico <span class="arw">→</span></a>
-      <p class="micro" style="margin:0;">Cuesta $30.000 y lo pagas al final, cuando ya lo tienes en tus manos.</p>
-    </div>
-
-    <p class="sigue rv in" style="--d:320ms;">
-      <b>Eso es todo lo que necesitas saber para decidir si conversamos.</b>
-      <span>Lo que sigue es la prueba: cómo funciona el año, qué queda cuando nos vamos y cuánto cuesta.</span>
-    </p>
-  </section>
-
-  <!-- FIRMA EN MOVIMIENTO -->
-  <div class="marquee" aria-hidden="true">
-    <div class="track">
-      <div class="chunk"><span>La calma es un sistema</span><span class="sep">●</span><span>El orden que te da el control</span><span class="sep">●</span><span>Que tu negocio trabaje para ti</span><span class="sep">●</span></div>
-      <div class="chunk"><span>La calma es un sistema</span><span class="sep">●</span><span>El orden que te da el control</span><span class="sep">●</span><span>Que tu negocio trabaje para ti</span><span class="sep">●</span></div>
     </div>
   </div>
+</section>
 
-  <!-- PROBLEMA -->
-  <section class="banda s-aire">
-    <div class="wrap g2">
-      <div class="rv">
-        <div class="num-xl">01</div>
-        <h2>Crees que tienes el control porque estás en todo.</h2>
-      </div>
-      <div class="rv" style="--d:120ms">
-        <p class="lead">La información existe. Está en el banco, en el SII, en el correo y en diez planillas que solo entiendes tú, pero nunca en un solo lugar. Como nadie la juntó en un sistema, el único lugar donde todo se reúne es tu cabeza. Por eso el negocio no camina sin ti.</p>
-        <div class="test-t">Hazte el test</div>
-        <div class="test-row">¿Cuántas horas al mes armas reportes a mano?</div>
-        <div class="test-row">¿Cuántas versiones del mismo Excel circulan?</div>
-        <div class="test-row">Si te vas una semana, ¿el negocio te sigue informando solo?</div>
-        <div class="test-row">Si mañana contratas a alguien, ¿quién le enseña?</div>
-        <p class="punch">Si dudaste en alguna, no te falta capacidad. Te falta orden, y alguien que se lo enseñe a tu gente.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- LA GRADIENTE -->
-  <section class="wrap s-aire">
-    <div class="abre rv">
-      <div class="n">02</div>
+<section class="sec buzon" id="buzon" aria-labelledby="h-buzon">
+  <div class="wrap">
+    <div class="rot"><span>02 — Cuéntanos</span><small>Lo leemos nosotros</small></div>
+    <div class="grid">
       <div>
-        <h2 style="max-width:20ch;">El trabajo pasa de nuestras manos a las de tu equipo.</h2>
-        <p class="lead">Es la parte más importante. Empezamos haciéndolo nosotros y terminamos mirando cómo lo hacen ustedes. Si en el mes 8 seguimos construyendo, el año salió mal aunque los informes estén impecables.</p>
+        <h2 class="h2" id="h-buzon" data-rv><span class="ln"><span>¿Qué problema</span></span><span class="ln"><span>tienes con tu</span></span><span class="ln"><span class="ac">información?</span></span></h2>
+        <p class="p sube">No tienes que saber de datos ni de sistemas. Escríbelo como se lo contarías a alguien de confianza: qué te pasa, desde cuándo, cuánto te cuesta.</p>
+        <ul class="garant sube">
+          <li><i></i>Lo leen personas, no un robot.</li>
+          <li><i></i>Te escribimos para conversarlo, sin vender nada en el camino.</li>
+          <li><i></i>Usamos tus datos solo para responderte.</li>
+        </ul>
       </div>
-    </div>
-
-    <div class="gradiente rv" role="img" aria-label="Reparto del trabajo mes a mes: los meses 1 y 2 lo hacemos nosotros; del 3 al 5 lo hacemos juntos; del 6 al 8 lo hace tu equipo y nosotros revisamos; del 9 al 12 lo hace tu equipo solo.">
-      <div class="gr-leyenda">
-        <span class="lg">Nosotros</span>
-        <span class="lg lg-eq">Tu equipo</span>
-      </div>
-      <p class="gr-cap">Cada barra es un mes. Lo oscuro es trabajo nuestro, lo naranjo es trabajo de tu equipo. La línea punteada marca el <b>mes 6</b>: desde ahí construyen ellos y nosotros revisamos.</p>
-      <div class="gr-cols">
-        <div class="gr-col" style="--ave:100;--i:0"><i></i><b>1</b></div>
-        <div class="gr-col" style="--ave:100;--i:1"><i></i><b>2</b></div>
-        <div class="gr-col" style="--ave:72;--i:2"><i></i><b>3</b></div>
-        <div class="gr-col" style="--ave:66;--i:3"><i></i><b>4</b></div>
-        <div class="gr-col" style="--ave:58;--i:4"><i></i><b>5</b></div>
-        <div class="gr-col cruce" style="--ave:40;--i:5"><i></i><b>6</b></div>
-        <div class="gr-col" style="--ave:33;--i:6"><i></i><b>7</b></div>
-        <div class="gr-col" style="--ave:27;--i:7"><i></i><b>8</b></div>
-        <div class="gr-col" style="--ave:12;--i:8"><i></i><b>9</b></div>
-        <div class="gr-col" style="--ave:9;--i:9"><i></i><b>10</b></div>
-        <div class="gr-col" style="--ave:6;--i:10"><i></i><b>11</b></div>
-        <div class="gr-col" style="--ave:5;--i:11"><i></i><b>12</b></div>
-      </div>
-      <div class="gr-fases">
-        <span><b>Lo hacemos nosotros</b><i>tu equipo mira</i></span>
-        <span><b>Lo hacemos juntos</b></span>
-        <span><b>Lo hace tu equipo</b><i>nosotros revisamos</i></span>
-        <span><b>Lo hace tu equipo solo</b></span>
-      </div>
-      <p class="gr-pie">Cada mes hay una sesión de 90 minutos que es a la vez revisión de tus números y la clase del mes: se practica sobre el trabajo real y al final se nombra el principio, para que sirva la próxima vez que aparezca algo distinto.</p>
-    </div>
-
-    <aside class="promesa rv" style="--d:120ms;margin-top:clamp(28px,4vw,40px);">
-      <div class="k">Lo que compras</div>
-      <div class="t">Capacidad instalada, no un proyecto cerrado.</div>
-      <p>Los datos ordenados y los informes son necesarios, pero son el material sobre el que tu equipo aprende. La meta es otra: que en el mes 13 puedas decidir sin depender de nosotros.</p>
-    </aside>
-  </section>
-
-  <!-- QUÉ TE LLEVAS -->
-  <section class="wrap s-junta">
-    <div class="g2">
-      <div class="abre rv">
-        <div class="n">03</div>
-        <h2 style="max-width:14ch;">Qué queda cuando nos vamos.</h2>
-      </div>
-      <div class="rv" style="--d:120ms">
-        <div class="fila"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5l5 5L20 6" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="color:var(--cobre)"/></svg><div><b>Gente que sabe usar IA sobre tus datos.</b> No una persona: un equipo, y con el mapa que muestra quién sabe hacer qué.</div></div>
-        <div class="fila"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5l5 5L20 6" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="color:var(--cobre)"/></svg><div><b>Tus números al día sin que estés encima.</b> Llegan solos; dejas de armar planillas y perseguir reportes.</div></div>
-        <div class="fila"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5l5 5L20 6" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="color:var(--cobre)"/></svg><div><b>Un sistema en tus propias herramientas.</b> Vive en tus cuentas. Si algún día dejamos de trabajar juntos, sigue funcionando: no tenemos ni queremos tener un interruptor para apagarlo.</div></div>
-        <div class="fila"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5l5 5L20 6" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="color:var(--cobre)"/></svg><div><b>El manual que escribió tu propio equipo.</b> En el mes 11 le enseñan a alguien que no pasó por el programa. Ese es el examen final.</div></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- LO QUE TE VAMOS A PEDIR -->
-  <section class="banda">
-    <div class="wrap g2">
-      <div class="rv">
-        <div class="num-xl">04</div>
-        <h2>Esto requiere tiempo de tu gente.</h2>
-      </div>
-      <div class="rv" style="--d:120ms">
-        <p class="lead">Preferimos decirlo antes de que firmes. No es mucho, pero es real y es todos los meses: 90 minutos de sesión y un rato corto de práctica entre medio, de la persona de tu equipo, no tuyo.</p>
-        <p class="lead">Si lo que buscas es recibir informes sin que nadie se involucre, dínoslo ahora y te proponemos otra cosa. Y si en el camino vemos que tu equipo no está aprendiendo, te lo vamos a decir en el <b>mes 6</b>, no en el 12.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- OFERTA -->
-  <section class="oferta s-aire">
-    <div class="wrap g2">
-      <div class="rv">
-        <div class="abre">
-          <div class="n">05</div>
-          <h2 style="max-width:12ch;">La inversión.</h2>
+      <div class="caja sube" id="caja">
+        <form id="fbuzon" novalidate>
+          <span class="lbl" id="l-chips">Lo que más escuchamos <span class="opc">(toca si te pasa)</span></span>
+          <div class="chips" role="group" aria-labelledby="l-chips">
+            <button type="button" aria-pressed="false">Nunca sé cuánta plata voy a tener</button>
+            <button type="button" aria-pressed="false">Me deben y no sé bien quién</button>
+            <button type="button" aria-pressed="false">El F29 siempre me pilla</button>
+            <button type="button" aria-pressed="false">Todo está en planillas sueltas</button>
+            <button type="button" aria-pressed="false">Si no estoy yo, nada avanza</button>
+            <button type="button" aria-pressed="false">No sé en qué se va la plata</button>
+          </div>
+          <label for="b-problema">Tu problema, con tus palabras</label>
+          <textarea id="b-problema" name="problema" required maxlength="2000" placeholder="Ejemplo: cada fin de mes paso dos días cuadrando el banco con las facturas, y nunca me cuadra."></textarea>
+          <div class="dos" style="margin-top:18px">
+            <div class="campo"><label for="b-nombre">Tu nombre</label><input id="b-nombre" name="nombre" autocomplete="name" maxlength="80"></div>
+            <div class="campo"><label for="b-empresa">Tu empresa <span class="opc">(opcional)</span></label><input id="b-empresa" name="empresa" autocomplete="organization" maxlength="120"></div>
+          </div>
+          <div class="dos">
+            <div class="campo"><label for="b-email">Tu correo</label><input id="b-email" name="email" type="email" autocomplete="email" required maxlength="120"></div>
+            <div class="campo"><label for="b-tel">Teléfono <span class="opc">(opcional)</span></label><input id="b-tel" name="telefono" type="tel" autocomplete="tel" maxlength="30"></div>
+          </div>
+          <div class="trampa" aria-hidden="true"><label for="b-web">No llenar</label><input id="b-web" name="web" tabindex="-1" autocomplete="off"></div>
+          <p class="err" id="b-err" role="alert"></p>
+          <button class="btn enviar" type="submit">Enviar mi problema <span class="fl">→</span></button>
+          <p class="legal">Sin publicidad ni listas de correo: solo te escribimos por esto.</p>
+        </form>
+        <div class="gracias" role="status" aria-live="polite">
+          <div class="ok"></div>
+          <h3 id="g-tit">Gracias. Ya lo tenemos.</h3>
+          <p id="g-txt">Lo vamos a leer con calma y te escribimos para conversarlo. Si prefieres hablarlo ya, toma 15 minutos en la agenda.</p>
+          <div class="respaldo" id="respaldo" hidden>
+            <p>¿No se abrió tu correo? Copia el mensaje y mándalo a <b>contacto@miavejecutivo.com</b>.</p>
+            <button class="copiar" type="button" id="copiar">Copiar mi mensaje</button>
+          </div>
+          <a class="btn" href="https://calendar.app.google/mEPfT1C83eKsRzJ79" data-agenda>Conversemos 15 minutos <span class="fl">→</span></a>
         </div>
-        <div class="precio" style="margin-top:18px;"><span class="sig">$</span><span data-count="300000">0</span></div>
-        <div class="precio-sub">al mes <span>· 12 cuotas iguales</span></div>
-        <p class="lead" style="margin-top:1rem;">Un precio, el mismo para todos: <b>$3.600.000</b> repartidos en el año. No hay rangos ni paquetes que descifrar. Lo que el Diagnóstico define es el <b>alcance</b>: cuántas de tus fuentes ordenamos en los dos primeros meses. El precio no se mueve.</p>
-      </div>
-      <div class="card rv" style="--d:150ms">
-        <div class="k">Empieza aquí</div>
-        <div class="t">Diagnóstico<br><span class="num">$<span data-count="30000">0</span></span></div>
-        <p>No pagas nada por adelantado: lo pagas al final, con el informe ya entregado. Te lo llevas decidas o no avanzar, y si avanzas se descuenta completo de tu primera cuota.</p>
-        <a class="cta claro" data-agenda href="mailto:contacto@miavejecutivo.com?subject=Agenda%20mi%20diagn%C3%B3stico%20AVE" style="margin-top:.6rem;">Agenda tu diagnóstico <span class="arw">→</span></a>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- FAQ -->
-  <section class="wrap s-junta">
-    <div class="abre rv" style="margin-bottom:20px;">
-      <div class="n">06</div>
-      <h2>Lo que probablemente estás pensando.</h2>
+<section class="sec herr" id="herramientas" aria-labelledby="h-herr">
+  <div class="wrap">
+    <div class="rot"><span>03 — Herramientas gratuitas</span><small>Sin registrarte</small></div>
+    <h2 class="h2" id="h-herr" data-rv style="max-width:17ch;margin-bottom:18px"><span class="ln"><span>Mientras tanto,</span></span><span class="ln"><span class="ac">pruébalo tú.</span></span></h2>
+    <p class="p" style="margin:0 0 clamp(32px,4vw,52px)">Seis preguntas de siempre, con respuesta en tu pantalla. Subes lo que bajas del SII o del banco; los archivos no salen de tu computador.</p>
+    <div class="probs" id="probs">
+      <a class="pr sube" href="https://miavejecutivo.com/herramientas-pyme/problema/caja"><span class="n">01</span><h3>¿Cuánta plata voy a tener en tres meses?</h3><dl><dt>Subes</dt><dd>Registros de Ventas y Compras del SII y, si quieres, la cartola</dd><dt>Recibes</dt><dd>Tu caja semana a semana, por 13 semanas</dd></dl><span class="ir">Probar con mis archivos <i>→</i></span></a>
+      <a class="pr sube" href="https://miavejecutivo.com/herramientas-pyme/problema/cobranza"><span class="n">02</span><h3>¿Quién me debe, y desde cuándo?</h3><dl><dt>Subes</dt><dd>Registro de Ventas del SII y, si quieres, la cartola</dd><dt>Recibes</dt><dd>La deuda de cada cliente por tramo de atraso, y un correo de cobranza para cada uno</dd></dl><span class="ir">Probar con mis archivos <i>→</i></span></a>
+      <a class="pr sube" href="https://miavejecutivo.com/herramientas-pyme/problema/f29"><span class="n">03</span><h3>¿Cuánto voy a pagar en el F29 este mes?</h3><dl><dt>Subes</dt><dd>Registros de Ventas y Compras del SII</dd><dt>Recibes</dt><dd>El IVA del mes y el PPM, por separado</dd></dl><span class="ir">Probar con mis archivos <i>→</i></span></a>
+      <a class="pr sube" href="https://miavejecutivo.com/herramientas-pyme/problema/gastos"><span class="n">04</span><h3>¿En qué se nos va la plata?</h3><dl><dt>Subes</dt><dd>La cartola del banco o el Registro de Compras</dd><dt>Recibes</dt><dd>Cada movimiento con su categoría y cuánto pesa</dd></dl><span class="ir">Probar con mis archivos <i>→</i></span></a>
+      <a class="pr sube" href="https://miavejecutivo.com/herramientas-pyme/problema/dependencia"><span class="n">05</span><h3>¿De cuántos clientes depende mi venta?</h3><dl><dt>Subes</dt><dd>Registros de Ventas y Compras del SII</dd><dt>Recibes</dt><dd>Tus principales clientes y proveedores, con su peso</dd></dl><span class="ir">Probar con mis archivos <i>→</i></span></a>
+      <a class="pr sube" href="https://miavejecutivo.com/herramientas-pyme/problema/presupuesto"><span class="n">06</span><h3>¿Cuánto puedo gastar el próximo año?</h3><dl><dt>Subes</dt><dd>Registro de Ventas y la cartola o las Compras</dd><dt>Recibes</dt><dd>Un Excel de 12 meses con fórmulas</dd></dl><span class="ir">Probar con mis archivos <i>→</i></span></a>
     </div>
-    <div class="rv">
-      <details><summary>“¿No sería más fácil que ustedes lo hagan todo?”</summary><div class="ans">Más fácil sí, y también más caro para ti a la larga: quedarías dependiendo de nosotros para cada cambio. Lo que vendemos es justamente lo contrario. Igual podemos trabajar así si lo prefieres, pero te lo dejamos por escrito: no habrá autonomía en el mes 12 y vas a necesitar mantención el año siguiente.</div></details>
-      <details><summary>“Suena caro para mi tamaño.”</summary><div class="ans">Son 12 cuotas de $300.000, pensadas para que pagues mientras recibes: montaje al principio y formación durante el año. El Diagnóstico cuesta $30.000 y lo pagas recién al final. Si tu negocio no cabe en un paquete, acotamos el alcance de los dos primeros meses en vez de subirte el precio.</div></details>
-      <details><summary>“¿Cuándo pago el diagnóstico?”</summary><div class="ans">Al final, cuando ya te lo entregamos. No pagas nada por adelantado ni dejas datos de tarjeta para agendar: reservas tu hora, hacemos el trabajo, recibes el informe y recién ahí pagas los $30.000. Si decides avanzar, se descuentan completos de tu primera cuota.</div></details>
-      <details><summary>“¿Y quién paga la IA?”</summary><div class="ans">Tú, directo al proveedor y solo por lo que uses. Nosotros no la revendemos ni le ponemos margen. Y como donde basta una fórmula usamos la fórmula, nuestro trabajo es que tu cuenta sea lo más chica posible. En el mes 8 tu propio equipo aprende a bajarla.</div></details>
-      <details><summary>“¿Cuánto tiempo le va a tomar a mi gente?”</summary><div class="ans">Una sesión de 90 minutos al mes y un ejercicio corto entre sesiones, de veinte o treinta minutos. Desde el mes 6 ese ejercicio es la mejora que están construyendo igual, así que no se suma trabajo: se hace acompañado en vez de hacerse solo.</div></details>
-      <details><summary>“¿Y si se me va la persona que aprendió?”</summary><div class="ans">Por eso el programa forma a más de una y termina en el mes 11 con tu equipo enseñándole a alguien nuevo, con un manual que escriben ellos. Si la persona se va antes, adelantamos esa lección al mes siguiente.</div></details>
-      <details><summary>“¿Voy a tener que aprender y pagar otra plataforma?”</summary><div class="ans">Una sola: la de IA, y es tuya. Todo el sistema se monta sobre las herramientas que ya usas, Google o Microsoft, sin cambiarte la forma de trabajar ni amarrarte a un software nuestro.</div></details>
-      <details><summary>“Mis datos son un desorden, me da vergüenza mostrarlos.”</summary><div class="ans">Ese desorden es el punto de partida normal, no un problema tuyo. Ordenar lo disperso es literalmente el primer paso de nuestro trabajo.</div></details>
-    </div>
-  </section>
+  </div>
+</section>
 
-  <!-- AGENDA -->
-  <section class="wrap s-junta" id="agendar">
-    <div class="abre rv">
-      <div class="n">07</div>
-      <h2 style="max-width:18ch;">Eliges tu hora. El resto lo hacemos nosotros.</h2>
+<section class="sec llamada" id="llamada" aria-labelledby="h-llamada">
+  <div class="wrap">
+    <div class="rot"><span>04 — Conversemos</span><small>Sin costo</small></div>
+    <div class="tope">
+      <div>
+        <h2 class="h2" id="h-llamada" data-rv><span class="ln"><span>Quince minutos</span></span><span class="ln"><span class="ac">para escucharte.</span></span></h2>
+        <p class="p sube">No es una reunión de venta. Nos cuentas tu principal problema con la información de tu negocio y nosotros escuchamos. No hablamos de precios ni de programas.</p>
+      </div>
+      <div class="minutos sube" aria-hidden="true">15<small>minutos</small></div>
     </div>
-    <div class="tres rv">
-      <div class="p"><div class="n">01</div><h3>Reservas tu hora</h3><p>Abres el calendario y tomas el bloque que te acomode. Sin llamadas de venta previas ni datos de tarjeta.</p></div>
-      <div class="p"><div class="n">02</div><h3>Hacemos el diagnóstico</h3><p>Revisamos de dónde salen tus datos, qué decisiones necesitas tomar y quiénes serían las personas del programa.</p></div>
-      <div class="p"><div class="n">03</div><h3>Recibes el informe y pagas</h3><p>Te entregamos el diagnóstico. Recién ahí pagas los $30.000. Si avanzas, se descuentan de tu primera cuota.</p></div>
+    <div class="tres3 sube">
+      <div><b>01</b><h3>Eliges la hora</h3><p>Abres la agenda y tomas el bloque que te acomode.</p></div>
+      <div><b>02</b><h3>Nos cuentas</h3><p>Qué te pasa, desde cuándo y cuánto te cuesta. Nosotros preguntamos y anotamos.</p></div>
+      <div><b>03</b><h3>Te mandamos un resumen</h3><p>Por escrito, lo que entendimos. Si vemos cómo ayudarte, te lo decimos; si no, también.</p></div>
     </div>
-    <div class="cta-row" style="margin-top:28px;">
-      <a class="cta" data-agenda href="mailto:contacto@miavejecutivo.com?subject=Agenda%20mi%20diagn%C3%B3stico%20AVE">Agenda tu diagnóstico <span class="arw">→</span></a>
-      <p class="micro" style="margin:0;">No pagas nada por adelantado.</p>
-    </div>
-  </section>
+    <div class="acc"><a class="btn" href="https://calendar.app.google/mEPfT1C83eKsRzJ79" data-agenda>Conversemos 15 minutos <span class="fl">→</span></a><a class="lnk" href="#buzon">¿Prefieres escribirlo? Cuéntanos tu problema</a></div>
+    <div class="banda" id="banda" aria-hidden="true"><div class="img"></div><p>Un martes cualquiera.</p></div>
+  </div>
+</section>
 
-  <!-- CIERRE -->
-  <section class="cierre">
-    <div class="wrap rv">
-      <div class="firma">La calma es un sistema</div>
-      <h2 style="max-width:18ch;">El orden que te da el control. <em>Ordenémoslo.</em></h2>
-      <p class="lead">El primer paso es un diagnóstico: una conversación clara sobre tu situación, que pagas al final y no te obliga a seguir. Y después, anda a hacer otra cosa.</p>
-      <div class="cta-row">
-        <a class="cta claro" data-agenda href="mailto:contacto@miavejecutivo.com?subject=Agenda%20mi%20diagn%C3%B3stico%20AVE">Agenda tu diagnóstico <span class="arw">→</span></a>
-      </div>
-      <p class="micro" style="color:inherit;opacity:.75;">$30.000 que pagas al final, con el diagnóstico entregado. Después, 12 cuotas de $300.000.</p>
-      <div class="foot">
-        <div class="wm">AVE<span style="color:var(--cobre);">.</span></div>
-        <span>Ecosistemas de gestión de datos a través de IA · Chile</span>
-        <a href="mailto:contacto@miavejecutivo.com">contacto@miavejecutivo.com</a>
-      </div>
-    </div>
-  </section>
-</main>
+<section class="sec cierre" id="cierre" aria-labelledby="h-cierre">
+  <div class="wrap">
+    <p class="kick">El primer paso</p>
+    <h2 class="h2" id="h-cierre" data-rv><span class="ln"><span>Orden que te da</span></span><span class="ln"><span>control.</span></span><span class="ln"><span class="ac">Empecemos por escucharte.</span></span></h2>
+    <p class="p" style="margin:28px 0 32px">El primer paso es una conversación de 15 minutos sobre tu principal problema. Sin costo y sin compromiso. Y después, anda a hacer otra cosa.</p>
+    <div class="acc"><a class="btn" href="https://calendar.app.google/mEPfT1C83eKsRzJ79" data-agenda>Conversemos 15 minutos <span class="fl">→</span></a><a class="lnk" href="#buzon">o cuéntanoslo por escrito</a></div>
+    <div class="pie"><b>AVE<i>.</i></b><a href="mailto:contacto@miavejecutivo.com">contacto@miavejecutivo.com</a><span>Foto: Marshall Beach, Wikimedia Commons (CC0)</span></div>
+  </div>
+</section>
 
 <script>
-(function(){
-  /* Página de reservas de Google Calendar. Si queda vacía, los botones
-     caen de vuelta al correo de contacto. */
-  var AGENDA_URL = "https://calendar.google.com/appointments/schedules/AcZssZ19mIU9CWK-z3432Oo3X_-0xPAVo6lqH83LbntRgABgQF33WmlwHP9sr8-0-4ovr-nrAQrOpn4T";
+/* Agenda de la llamada de 15 minutos (Google Calendar). Una sola constante: todos los botones
+   con data-agenda la toman de acá. */
+var AGENDA_URL = "https://calendar.app.google/mEPfT1C83eKsRzJ79";
+document.querySelectorAll("[data-agenda]").forEach(function (a) {
+  a.setAttribute("href", AGENDA_URL); a.setAttribute("target", "_blank"); a.setAttribute("rel", "noopener");
+});
+</script>
+<script>
+/*
+  Documentos de ejemplo para los conceptos de animación de la portada.
+  Imitan el formato real de los papeles de una pyme chilena (factura electrónica,
+  Registro de Compras y Ventas, F29, boleta de honorarios, cartola, planilla, correo),
+  pero todos los datos son ficticios y cada hoja lleva la marca "EJEMPLO".
+  Sin logos de terceros: el banco es "Banco del Ejemplo".
 
-  if (AGENDA_URL) {
-    Array.prototype.slice.call(document.querySelectorAll('[data-agenda]')).forEach(function(a){
-      a.setAttribute('href', AGENDA_URL);
-      a.setAttribute('target', '_blank');
-      a.setAttribute('rel', 'noopener');
+  Uso: AVE_DOCS.crear("factura") devuelve un <div> de 340 px de ancho.
+  Los campos que se "leen" llevan data-k (total, iva, retencion, saldo, pagar, ventas).
+*/
+window.AVE_DOCS = (() => {
+const css = `
+.dd{position:relative;width:340px;background:#fff;color:#1d1d1b;font:11px/1.35 Arial,Helvetica,sans-serif;box-shadow:0 1px 1px rgba(0,0,0,.12),0 10px 26px -10px rgba(0,0,0,.35);overflow:hidden;user-select:none}
+.dd::after{content:"EJEMPLO";position:absolute;right:-30px;top:18px;transform:rotate(35deg);font:700 10px/1 Arial;letter-spacing:.3em;color:#c8102e;opacity:.32;background:rgba(200,16,46,.07);padding:4px 40px;pointer-events:none}
+.dd b{font-weight:700}
+.dd .k{transition:background .4s,box-shadow .4s;border-radius:2px}
+.dd .k.lee{background:rgba(231,163,58,.45);box-shadow:0 0 0 3px rgba(231,163,58,.45)}
+.dd table{width:100%;border-collapse:collapse}
+.dd td,.dd th{padding:2px 4px;text-align:left;vertical-align:top}
+.dd .n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+/* factura */
+.dd-factura{padding:16px 16px 12px;height:450px}
+.dd-factura .top{display:flex;justify-content:space-between;gap:10px}
+.dd-factura .emi b{display:block;font-size:12.5px;margin-bottom:2px}
+.dd-factura .emi{font-size:9.5px;color:#444;max-width:150px}
+.dd-factura .caja{border:2.5px solid #d0021b;color:#d0021b;text-align:center;padding:6px 8px;width:150px;font-weight:700;font-size:11px;line-height:1.5}
+.dd-factura .caja span{display:block;font-size:12.5px}
+.dd-factura .sii{text-align:right;color:#d0021b;font-size:9px;font-weight:700;margin-top:3px}
+.dd-factura .rec{margin:12px 0 8px;font-size:9.5px;border:1px solid #bbb;padding:5px 7px;display:grid;grid-template-columns:auto 1fr;gap:1px 8px}
+.dd-factura .items th{background:#eee;font-size:9px;border-bottom:1px solid #999}
+.dd-factura .items td{font-size:9.5px;border-bottom:1px solid #e5e5e5}
+.dd-factura .pie{display:flex;justify-content:space-between;align-items:flex-end;margin-top:12px}
+.dd-factura .timbre{width:150px;text-align:center;font-size:7.5px;color:#333}
+.dd-factura .tot{width:150px;border:1px solid #999;font-size:10px}
+.dd-factura .tot td{border-bottom:1px solid #ddd}
+.dd-factura .tot tr:last-child td{font-weight:700;font-size:11px;border:0}
+/* rcv */
+.dd-rcv{width:420px;padding:0 0 10px;height:330px}
+.dd-rcv .barra{background:#1f3a68;color:#fff;padding:8px 12px;font-size:12px;font-weight:700;display:flex;justify-content:space-between}
+.dd-rcv .barra small{font-weight:400;opacity:.85}
+.dd-rcv .tabs{display:flex;gap:2px;padding:8px 12px 0;border-bottom:2px solid #1f3a68}
+.dd-rcv .tabs span{padding:5px 14px;background:#e3e8ef;font-weight:700;font-size:10px;color:#1f3a68}
+.dd-rcv .tabs span.on{background:#1f3a68;color:#fff}
+.dd-rcv .res{margin:8px 12px}
+.dd-rcv .res th{background:#e3e8ef;font-size:8.5px;color:#1f3a68;border:1px solid #c7d0dc}
+.dd-rcv .res td{font-size:9.5px;border:1px solid #dde3ea}
+.dd-rcv .det{margin:4px 12px 0}
+.dd-rcv .det td{font-size:9px;border-bottom:1px solid #eee;color:#333}
+.dd-rcv .det tr:nth-child(odd) td{background:#f7f9fb}
+/* f29 */
+.dd-f29{padding:12px 14px;height:440px;background:#fdfefe}
+.dd-f29 .hd{display:flex;justify-content:space-between;align-items:flex-start;border-bottom:2px solid #2d6a9f;padding-bottom:6px}
+.dd-f29  .hd b{font-size:20px;color:#2d6a9f;letter-spacing:-.02em}
+.dd-f29  .hd div{font-size:8.5px;color:#2d6a9f;max-width:180px;font-weight:700;text-transform:uppercase}
+.dd-f29 .ids{display:grid;grid-template-columns:1fr 1fr 1fr;gap:4px;margin:8px 0}
+.dd-f29 .ids div{border:1px solid #9fbad3;padding:3px 5px;font-size:9.5px}
+.dd-f29 .ids small{display:block;font-size:7.5px;color:#2d6a9f;font-weight:700}
+.dd-f29 .sec{background:#d6e6f3;color:#1d4f7a;font-weight:700;font-size:9px;padding:3px 6px;margin-top:6px;text-transform:uppercase}
+.dd-f29 table td{font-size:9.5px;border-bottom:1px solid #d6e2ec;padding:3px 4px}
+.dd-f29 td.c{width:32px;text-align:center;background:#eef4f9;color:#1d4f7a;font-weight:700}
+.dd-f29 td.v{width:96px;border-left:1px solid #d6e2ec}
+.dd-f29 tr.t td{font-weight:700;background:#fff7e0}
+/* boleta */
+.dd-boleta{padding:16px;height:400px}
+.dd-boleta .hd{text-align:center;border-bottom:1px solid #999;padding-bottom:8px}
+.dd-boleta  .hd b{display:block;font-size:13px}
+.dd-boleta  .hd span{font-size:9.5px;color:#444}
+.dd-boleta .tit{margin:10px auto;border:2px solid #333;width:220px;text-align:center;padding:5px;font-weight:700;font-size:11px}
+.dd-boleta p{margin:6px 0;font-size:10px}
+.dd-boleta .tot{margin-top:12px;border:1px solid #999}
+.dd-boleta .tot td{font-size:10.5px;border-bottom:1px solid #ddd;padding:4px 6px}
+.dd-boleta .tot tr:last-child td{font-weight:700;border:0}
+/* cartola */
+.dd-cartola{padding:0 0 10px;height:400px;font-family:"Courier New",monospace}
+.dd-cartola .hd{background:#0e4d45;color:#fff;padding:9px 12px;font:700 12px/1.3 Arial,sans-serif}
+.dd-cartola  .hd small{display:block;font-weight:400;font-size:9px;opacity:.85}
+.dd-cartola .meta{display:flex;justify-content:space-between;padding:6px 12px;font-size:9px;border-bottom:1px solid #ccc}
+.dd-cartola table{margin-top:2px}
+.dd-cartola th{font-size:8.5px;border-bottom:1px solid #333;padding:4px}
+.dd-cartola td{font-size:9px;padding:3.5px 4px;border-bottom:1px dotted #ccc}
+.dd-cartola td:first-child,.dd-cartola th:first-child{padding-left:12px}
+.dd-cartola td:last-child,.dd-cartola th:last-child{padding-right:12px}
+.dd-cartola .neg{color:#b00020}
+/* planilla */
+.dd-planilla{width:360px;height:300px;font-family:Calibri,Arial,sans-serif}
+.dd-planilla .tb{background:#1e7145;color:#fff;font-size:10.5px;padding:5px 10px;font-weight:700}
+.dd-planilla .fx{display:flex;font-size:10px;border-bottom:1px solid #ccc}
+.dd-planilla .fx span{padding:3px 8px;border-right:1px solid #ccc;color:#555}
+.dd-planilla table{table-layout:fixed}
+.dd-planilla th{background:#f0f0f0;font-weight:400;color:#555;font-size:9px;text-align:center;border:1px solid #d4d4d4;padding:2px}
+.dd-planilla td{border:1px solid #e1e1e1;font-size:9.5px;height:17px;padding:1px 4px;white-space:nowrap;overflow:hidden}
+.dd-planilla td.r{background:#ffc7ce;color:#9c0006}
+.dd-planilla td.y{background:#ffeb9c}
+.dd-planilla .hojas{display:flex;gap:2px;font-size:9px;padding:4px 6px;background:#f3f3f3;border-top:1px solid #ccc}
+.dd-planilla .hojas span{padding:2px 7px;background:#fff;border:1px solid #ddd}
+/* correo */
+.dd-correo{padding:0;height:300px}
+.dd-correo .hd{padding:10px 14px;border-bottom:1px solid #e3e3e3}
+.dd-correo .as{font-size:14px;font-weight:400;margin-bottom:8px;color:#202124}
+.dd-correo .de{display:flex;gap:8px;align-items:center;font-size:10px;color:#5f6368}
+.dd-correo .de i{width:24px;height:24px;border-radius:50%;background:#7b5ea7;color:#fff;font:700 11px/24px Arial;text-align:center;font-style:normal}
+.dd-correo .de b{color:#202124}
+.dd-correo .msg{padding:10px 14px;font-size:10.5px;color:#222}
+.dd-correo .msg p{margin:0 0 7px}
+.dd-correo .cita{border-left:2px solid #ccc;padding-left:8px;color:#777;font-size:9.5px}
+.dd-correo .adj{display:flex;gap:6px;padding:0 14px;flex-wrap:wrap}
+.dd-correo .adj span{border:1px solid #dadce0;border-radius:4px;padding:5px 8px;font-size:9px;display:flex;gap:5px;align-items:center}
+.dd-correo .adj i{width:12px;height:14px;background:#1e7145;display:inline-block}
+.dd-correo .adj span:nth-child(2) i{background:#d93025}
+`;
+const st = document.createElement("style"); st.textContent = css; document.head.appendChild(st);
+
+// Timbre electrónico: barras pseudoaleatorias con semilla (siempre el mismo dibujo)
+function timbre(seed = 7) {
+  let s = seed; const r = () => (s = (s * 9301 + 49297) % 233280) / 233280;
+  let rects = "";
+  for (let y = 0; y < 44; y += 4) { let x = 0; while (x < 146) { const w = 1 + Math.floor(r() * 3); if (r() > .45) rects += `<rect x="${x}" y="${y}" width="${w}" height="4"/>`; x += w; } }
+  return `<svg viewBox="0 0 146 44" width="146" height="44" fill="#111">${rects}</svg>`;
+}
+
+const T = {
+  factura: () => `
+    <div class="top">
+      <div class="emi"><b>COMERCIAL LOS ROBLES SpA</b>Venta al por mayor de materiales de construcción<br>Av. Los Aromos 1240, Maipú · Santiago</div>
+      <div><div class="caja">R.U.T.: 76.543.210-K<span>FACTURA ELECTRÓNICA</span>N° 4812</div><div class="sii">S.I.I. – MAIPÚ</div></div>
+    </div>
+    <div class="rec"><b>Fecha emisión:</b><span>12 de julio de 2026</span><b>Señor(es):</b><span>TU EMPRESA SpA</span><b>R.U.T.:</b><span>77.123.456-7</span><b>Giro:</b><span>Construcción de obras menores</span><b>Cond. pago:</b><span>Crédito 30 días</span></div>
+    <table class="items"><tr><th>Cód.</th><th>Descripción</th><th class="n">Cant.</th><th class="n">Valor</th></tr>
+      <tr><td>CE-25</td><td>Cemento especial 25 kg</td><td class="n">180</td><td class="n">1.026.000</td></tr>
+      <tr><td>FE-12</td><td>Fierro estriado 12 mm × 6 m</td><td class="n">400</td><td class="n">3.840.000</td></tr>
+      <tr><td>MD-24</td><td>Placa OSB 9,5 mm</td><td class="n">210</td><td class="n">2.268.000</td></tr>
+      <tr><td>DS-01</td><td>Despacho a obra</td><td class="n">1</td><td class="n">1.269.361</td></tr></table>
+    <div class="pie">
+      <div class="timbre">${timbre(11)}<div>Timbre Electrónico SII<br>Res. 80 de 2014</div></div>
+      <table class="tot"><tr><td>Monto neto</td><td class="n">$ 8.403.361</td></tr><tr><td>IVA 19%</td><td class="n"><span class="k" data-k="iva">$ 1.596.639</span></td></tr><tr><td>TOTAL</td><td class="n"><span class="k" data-k="total">$ 10.000.000</span></td></tr></table>
+    </div>`,
+
+  rcv: () => `
+    <div class="barra"><span>Registro de Compras y Ventas</span><small>77.123.456-7 · Julio 2026</small></div>
+    <div class="tabs"><span>COMPRA</span><span class="on">VENTA</span></div>
+    <table class="res"><tr><th>Tipo documento</th><th class="n">Docs.</th><th class="n">Neto</th><th class="n">IVA</th><th class="n">Total</th></tr>
+      <tr><td>Factura electrónica (33)</td><td class="n">41</td><td class="n">28.571.429</td><td class="n">5.428.571</td><td class="n"><span class="k" data-k="ventas">34.000.000</span></td></tr>
+      <tr><td>Factura exenta (34)</td><td class="n">3</td><td class="n">0</td><td class="n">0</td><td class="n">1.250.000</td></tr>
+      <tr><td>Nota de crédito (61)</td><td class="n">2</td><td class="n">−840.336</td><td class="n">−159.664</td><td class="n">−1.000.000</td></tr></table>
+    <table class="det">
+      <tr><td>76.882.110-3</td><td>CONSTRUCTORA PEHUÉN LTDA</td><td>F 1093</td><td>03-07</td><td class="n">8.211.000</td></tr>
+      <tr><td>77.402.556-1</td><td>INMOBILIARIA BORDEMAR SpA</td><td>F 1094</td><td>05-07</td><td class="n">5.950.000</td></tr>
+      <tr><td>76.310.774-K</td><td>SERVICIOS ANDALIÉN SpA</td><td>F 1095</td><td>08-07</td><td class="n">1.428.000</td></tr>
+      <tr><td>78.115.903-5</td><td>COMERCIAL QUILLAY LTDA</td><td>F 1096</td><td>11-07</td><td class="n">3.094.000</td></tr>
+      <tr><td>76.882.110-3</td><td>CONSTRUCTORA PEHUÉN LTDA</td><td>F 1097</td><td>15-07</td><td class="n">6.307.000</td></tr>
+      <tr><td>77.950.321-8</td><td>AGRÍCOLA LOS MAITENES SpA</td><td>F 1098</td><td>19-07</td><td class="n">2.380.000</td></tr>
+      <tr><td>76.102.448-2</td><td>TALLERES DEL SUR LTDA</td><td>F 1099</td><td>22-07</td><td class="n">714.000</td></tr></table>`,
+
+  f29: () => `
+    <div class="hd"><b>F29</b><div>Declaración mensual y pago simultáneo de impuestos</div></div>
+    <div class="ids"><div><small>RUT</small>77.123.456-7</div><div><small>Período</small>2026-07</div><div><small>Folio</small>8.834.201.557</div></div>
+    <div class="sec">Débitos y ventas</div>
+    <table><tr><td class="c">502</td><td>Débitos facturas emitidas</td><td class="v n">5.428.571</td></tr><tr><td class="c">509</td><td>Notas de crédito emitidas</td><td class="v n">159.664</td></tr><tr><td class="c">538</td><td>Total débitos</td><td class="v n">5.268.907</td></tr></table>
+    <div class="sec">Créditos y compras</div>
+    <table><tr><td class="c">520</td><td>Crédito facturas recibidas</td><td class="v n">4.088.907</td></tr><tr><td class="c">537</td><td>Total créditos</td><td class="v n">4.088.907</td></tr></table>
+    <div class="sec">Impuesto determinado</div>
+    <table><tr><td class="c">089</td><td>IVA determinado</td><td class="v n"><span class="k" data-k="iva">1.180.000</span></td></tr><tr><td class="c">062</td><td>PPM neto determinado</td><td class="v n">245.000</td></tr><tr><td class="c">151</td><td>Retención honorarios</td><td class="v n">152.500</td></tr>
+    <tr class="t"><td class="c">091</td><td>Total a pagar dentro del plazo</td><td class="v n"><span class="k" data-k="pagar">1.577.500</span></td></tr></table>`,
+
+  boleta: () => `
+    <div class="hd"><b>MARÍA JOSÉ FUENTES ROJAS</b><span>Asesorías contables · RUT 15.402.773-6<br>Los Alerces 455, Ñuñoa</span></div>
+    <div class="tit">BOLETA DE HONORARIOS ELECTRÓNICA<br>N° 128</div>
+    <p><b>Fecha:</b> 14 de julio de 2026</p>
+    <p><b>Señor(es):</b> TU EMPRESA SpA · RUT 77.123.456-7</p>
+    <p><b>Por atención profesional:</b><br>Asesoría contable y tributaria, julio 2026.</p>
+    <table class="tot"><tr><td>Total honorarios</td><td class="n">$ 1.000.000</td></tr><tr><td>15,25 % Impto. retenido</td><td class="n"><span class="k" data-k="retencion">$ 152.500</span></td></tr><tr><td>Total</td><td class="n">$ 847.500</td></tr></table>`,
+
+  cartola: () => `
+    <div class="hd">Banco del Ejemplo<small>Cartola histórica · Cuenta corriente N° 0-000-12345-6</small></div>
+    <div class="meta"><span>TU EMPRESA SpA</span><span>01-07-2026 a 31-07-2026</span></div>
+    <table><tr><th>Fecha</th><th>Descripción</th><th class="n">Cargos</th><th class="n">Abonos</th></tr>
+      <tr><td>01-07</td><td>TRASP DE CONSTR PEHUEN</td><td></td><td class="n">7.616.000</td></tr>
+      <tr><td>02-07</td><td>PAGO PROV LOS ROBLES</td><td class="n neg">1.390.000</td><td></td></tr>
+      <tr><td>05-07</td><td>PAGO REMUNERACIONES</td><td class="n neg">6.180.000</td><td></td></tr>
+      <tr><td>07-07</td><td>COMISION MANTENCION</td><td class="n neg">55.000</td><td></td></tr>
+      <tr><td>09-07</td><td>TRASP DE BORDEMAR SPA</td><td></td><td class="n">5.950.000</td></tr>
+      <tr><td>12-07</td><td>PAGO PREVIRED</td><td class="n neg">1.212.400</td><td></td></tr>
+      <tr><td>18-07</td><td>CHEQUE 004417</td><td class="n neg">2.400.000</td><td></td></tr>
+      <tr><td>20-07</td><td>PAGO IMPTO SII F29</td><td class="n neg">1.577.500</td><td></td></tr>
+      <tr><td>24-07</td><td>TRASP DE QUILLAY LTDA</td><td></td><td class="n">3.094.000</td></tr>
+      <tr><td>28-07</td><td>PAGO PROV LOS ROBLES</td><td class="n neg">2.000.000</td><td></td></tr>
+      <tr><td colspan="2"><b>Saldo final</b></td><td></td><td class="n"><b class="k" data-k="saldo">2.450.000</b></td></tr></table>`,
+
+  planilla: () => `
+    <div class="tb">IVA_final_v3 (2).xlsx</div>
+    <div class="fx"><span>D7</span><span>fx</span><span>=SUMA(D2:D6)-'Compras jul'!F44</span></div>
+    <table><tr><th style="width:22px"></th><th>A</th><th>B</th><th>C</th><th>D</th></tr>
+      <tr><th>1</th><td><b>Mes</b></td><td><b>Ventas</b></td><td><b>Compras</b></td><td><b>IVA</b></td></tr>
+      <tr><th>2</th><td>Abril</td><td>31.200.000</td><td>22.400.000</td><td>1.405.000</td></tr>
+      <tr><th>3</th><td>Mayo</td><td>29.800.000</td><td class="y">¿?</td><td>1.120.000</td></tr>
+      <tr><th>4</th><td>Junio</td><td>33.150.000</td><td>24.900.000</td><td class="r">#¡REF!</td></tr>
+      <tr><th>5</th><td>Julio</td><td class="y">ver correo</td><td>21.502.000</td><td></td></tr>
+      <tr><th>6</th><td>Julio (bis)</td><td>34.000.000</td><td></td><td class="r">#¡VALOR!</td></tr>
+      <tr><th>7</th><td><b>Total</b></td><td></td><td></td><td class="r">#¡REF!</td></tr>
+      <tr><th>8</th><td colspan="4" style="color:#888">no tocar — pregúntale a la Pía</td></tr></table>
+    <div class="hojas"><span>Hoja1</span><span>Compras jul</span><span>Copia de Hoja1</span><span>FINAL</span></div>`,
+
+  correo: () => `
+    <div class="hd"><div class="as">RE: RE: Fwd: ventas junio (urgente)</div>
+      <div class="de"><i>C</i><div><b>Contador</b> &lt;contador@ejemplo.cl&gt;<br>para mí · 23:41</div></div></div>
+    <div class="msg"><p>Hola, te mando de nuevo la planilla. Ojo que en la que me mandaste faltaban las notas de crédito de junio y no me cuadra con el registro del SII.</p><p>¿Me confirmas los pagos de Pehuén? Necesito cerrar antes del 20.</p><p class="cita">El mié, 15 jul, escribiste:<br>&gt; te adjunto lo que tengo, la otra versión la tiene la Pía...</p></div>
+    <div class="adj"><span><i></i>ventas_junio_final(2).xlsx</span><span><i></i>cartola_julio.pdf</span></div>`
+};
+
+function crear(tipo) {
+  const el = document.createElement("div");
+  el.className = "dd dd-" + tipo; el.dataset.tipo = tipo;
+  el.innerHTML = T[tipo]();
+  return el;
+}
+const ANCHO = { rcv: 420, planilla: 360 };
+return { crear, tipos: Object.keys(T), ancho: t => ANCHO[t] || 340 };
+})();
+</script>
+<script>
+(() => {
+const $ = s => document.querySelector(s);
+const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const cl = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v)), mix = (a, b, t) => a + (b - a) * t;
+const sm = t => { t = cl(t); return t * t * (3 - 2 * t); }, eo = t => 1 - Math.pow(1 - cl(t), 3), ei = t => cl(t) ** 2;
+const hex = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16));
+const mixc = (a, b, t) => { const A = hex(a), B = hex(b); return `rgb(${A.map((v, i) => Math.round(mix(v, B[i], t))).join(",")})`; };
+const M1 = v => "$" + v.toFixed(1).replace(".", ",") + " M", M2 = v => "$" + v.toFixed(2).replace(".", ",") + " M";
+const PESOS = v => "$" + Math.round(v).toLocaleString("es-CL"), ENT = v => String(Math.round(v));
+
+/* ── Lo que se lee: papel, qué campo, qué celda del panel, a qué bandeja va ── */
+const BANDEJAS = ["Ventas", "Compras", "Banco", "Impuestos"];
+const LECTURA = [
+  { tipo: "rcv", nom: "El Registro de Ventas del SII", k: '[data-k="ventas"]', cel: "Vendiste", num: 34, fmt: M1, nota: "41 facturas y 2 notas de crédito", b: 0 },
+  { tipo: "factura", nom: "Una factura de proveedor", k: '[data-k="total"]', cel: "Debes a proveedores", num: 10, fmt: M1, nota: "Los Robles vence el 11 de agosto", neg: 1, b: 1 },
+  { tipo: "boleta", nom: "La boleta de honorarios", k: '[data-k="retencion"]', cel: "Retuviste", num: 152500, fmt: PESOS, nota: "va en el F29, código 151", b: 3 },
+  { tipo: "f29", nom: "El F29 del mes", k: '[data-k="pagar"]', cel: "Pagas de F29 el 20", num: 1.58, fmt: M2, nota: "IVA $1,18 M + PPM + retención", neg: 1, b: 3 },
+  { tipo: "cartola", nom: "La cartola del banco", k: '[data-k="saldo"]', cel: "Tienes en el banco", num: 2.45, fmt: M2, nota: "después de sueldos e impuestos", b: 2 },
+  { tipo: "planilla", nom: "La planilla de siempre", k: "td.r", cel: "Errores corregidos", num: 3, fmt: ENT, nota: "#¡REF! y una fila duplicada", b: 0 },
+  { tipo: "correo", nom: "El correo del contador", k: ".msg p:nth-child(2)", cel: "Pendiente", num: 1, fmt: ENT, nota: "confirmar los pagos de Pehuén", neg: 1, b: 1 }
+];
+const REPETIDOS = [["factura", 1], ["cartola", 2], ["rcv", 1], ["boleta", 3], ["planilla", 2]];
+const N = LECTURA.length;
+// tramos del recorrido
+const ORD = .075, S0 = .135, SEG = .086, FIN0 = .755, FIN1 = .9;
+
+const fija = $("#fija"), escena = $("#escena"), panel = $("#panel"), chip = $("#chip");
+const frases = [...document.querySelectorAll(".frase")], FRASE = [0, 0, 1, 1, 1, 2, 2];
+$("#celdas").innerHTML = LECTURA.map(l => `<div class="cel${l.neg ? " neg" : ""}"><span>${l.cel}</span><strong>—</strong><small>${l.nota}</small></div>`).join("");
+$("#prog").innerHTML = LECTURA.map(() => "<i><b></b></i>").join("");
+const celdas = [...document.querySelectorAll(".cel")], segs = [...document.querySelectorAll("#prog b")];
+fija.insertAdjacentHTML("beforeend", BANDEJAS.map(b => `<div class="bandeja"><span>${b}</span></div>`).join(""));
+const bandejas = [...document.querySelectorAll(".bandeja")];
+
+/* ── Los papeles: siete que se leen y cinco repetidos ── */
+const papeles = [];
+LECTURA.forEach((l, i) => papeles.push({ tipo: l.tipo, b: l.b, lee: i }));
+REPETIDOS.forEach(([tipo, b], i) => papeles.push({ tipo, b, lee: -1, rep: i }));
+const enBandeja = [0, 0, 0, 0];
+[...papeles.filter(c => c.lee < 0), ...papeles.filter(c => c.lee >= 0)].forEach(c => { c.pila = enBandeja[c.b]++; });
+const CAIDA = [0, 7, 1, 8, 2, 3, 9, 4, 10, 5, 11, 6];
+papeles.forEach((c, i) => {
+  c.el = document.createElement("div"); c.el.className = "papel"; c.el.setAttribute("aria-hidden", "true");
+  c.d = AVE_DOCS.crear(c.tipo); c.el.appendChild(c.d); fija.appendChild(c.el);
+  c.w = AVE_DOCS.ancho(c.tipo); c.nace = 350 + CAIDA.indexOf(i) * 150; c.ph = i * 1.7;
+  c.x = c.y = c.vx = c.vy = c.a = c.va = 0; c.vivo = false; c.capa = -1;
+  if (c.lee >= 0) {
+    c.leido = document.createElement("div"); c.leido.className = "leido"; c.d.appendChild(c.leido);
+    c.haz = document.createElement("div"); c.haz.className = "haz"; c.d.appendChild(c.haz);
+    c.ks = [...c.d.querySelectorAll(LECTURA[c.lee].k)];
+  }
+});
+let capas = 0, W, H, movil, esc, piso, objetivo = 0, actual = 0, primera = true;
+
+function medir() {
+  W = innerWidth; H = fija.clientHeight; movil = W < 860;
+  esc = movil ? .38 : Math.min(.56, H / 1350 + .04);
+  piso = H - (movil ? 20 : 28);
+  papeles.forEach(c => { c.h = c.d.offsetHeight; c.el.style.width = c.w + "px"; c.el.style.height = c.h + "px"; });
+  const bw = Math.min(150, W * .11), gap = 24, total = 4 * bw + 3 * gap, x0 = W * .5 - total / 2;
+  bandejas.forEach((bd, i) => { bd.cx = x0 + i * (bw + gap) + bw / 2; bd.bw = bw; bd.style.left = (bd.cx - bw / 2) + "px"; bd.style.width = bw + "px"; bd.style.display = movil ? "none" : ""; });
+  leer();
+  if (primera) { // si la página abre más abajo (o sin movimiento), los papeles ya están en la arena
+    primera = false;
+    papeles.forEach((c, i) => {
+      c.x = movil ? W * (.18 + ((i * 37) % 64) / 100) : W * (.56 + ((i * 41) % 38) / 100);
+      c.a = (i % 2 ? 1 : -1) * (6 + (i * 7) % 18);
+      if (reduce || objetivo > .04) { c.vivo = true; c.y = piso - c.h * esc / 2 - i * 3; c.capa = capas++; }
+      else { c.y = -c.h * esc - 80 - (i % 4) * 60; c.va = (i % 2 ? -1 : 1) * 60; }
     });
   }
+}
+function leer() { const r = escena.getBoundingClientRect(); objetivo = cl(-r.top / (r.height - innerHeight)); }
 
-  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (!reduce) document.documentElement.classList.add('anim');
+/* ── La flecha: cada clic avanza un paso (la portada → papel 1 → … → papel 7 → el panorama) ── */
+const PARADAS = [...LECTURA.map((_, i) => S0 + SEG * (i + .93)), FIN1 + .02];
+document.querySelectorAll(".flecha").forEach(b => b.addEventListener("click", () => {
+  const sig = PARADAS.find(p => p > objetivo + .01);
+  const alto = escena.offsetHeight - innerHeight;
+  scrollTo({ top: sig === undefined ? $("#problema").offsetTop : escena.offsetTop + sig * alto, behavior: reduce ? "auto" : "smooth" });
+}));
 
-  var els = Array.prototype.slice.call(document.querySelectorAll('.rv, .gradiente'));
-  if (reduce || !('IntersectionObserver' in window)) {
-    els.forEach(function(el){ el.classList.add('in'); });
-  } else {
-    var io = new IntersectionObserver(function(entries){
-      entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
-    }, { threshold: 0.15, rootMargin: '0px 0px -6% 0px' });
-    els.forEach(function(el){ io.observe(el); });
+/* ── Agarrar y tirar ── */
+let agarre = null;
+papeles.forEach(c => c.el.addEventListener("pointerdown", e => {
+  if (actual > .05) return;
+  e.preventDefault(); c.el.setPointerCapture(e.pointerId);
+  agarre = { c, dx: e.clientX - c.x, dy: e.clientY - c.y, hist: [[e.clientX, e.clientY, performance.now()]] };
+  c.vivo = true; c.suelo = false; c.el.classList.add("alto"); c.capa = capas++;
+}));
+addEventListener("pointermove", e => {
+  if (!agarre) return; const c = agarre.c, nx = e.clientX - agarre.dx, ny = e.clientY - agarre.dy;
+  c.va = cl(mix(c.va, (nx - c.x) * 5, .25), -260, 260); c.x = nx; c.y = ny;
+  agarre.hist.push([e.clientX, e.clientY, performance.now()]); if (agarre.hist.length > 6) agarre.hist.shift();
+});
+const soltar = () => {
+  if (!agarre) return; const h = agarre.hist, a = h[0], b = h[h.length - 1], dt = Math.max(16, b[2] - a[2]) / 1000;
+  agarre.c.vx = cl((b[0] - a[0]) / dt, -3200, 3200); agarre.c.vy = cl((b[1] - a[1]) / dt, -3200, 3200);
+  agarre.c.el.classList.remove("alto"); agarre = null;
+};
+addEventListener("pointerup", soltar); addEventListener("pointercancel", soltar);
+
+/* ── Física de papel: gravedad, vaivén en el aire, rebote corto en la arena ── */
+const G = 2400;
+function fisica(c, dt, t) {
+  c.vy += G * dt;
+  if (!c.suelo && !reduce) {
+    c.vx += Math.sin(t * 2.2 + c.ph) * 540 * dt; c.va += Math.cos(t * 2.8 + c.ph) * 150 * dt;
+    c.vy = Math.min(c.vy, 980); c.vx *= 1 - .7 * dt;
   }
+  c.x += c.vx * dt; c.y += c.vy * dt; c.a += c.va * dt;
+  const rad = c.a * Math.PI / 180, cs = Math.abs(Math.cos(rad)), sn = Math.abs(Math.sin(rad));
+  const hw = (c.w * cs + c.h * sn) * esc / 2, hh = (c.h * cs + c.w * sn) * esc / 2;
+  const suelo = piso - Math.max(0, c.capa) * 3.2;
+  if (c.y + hh >= suelo) {
+    c.y = suelo - hh; if (c.capa < 0) c.capa = capas++;
+    if (c.vy > 160) { c.vy *= -.28; c.va = c.va * .45 + c.vx * .04; } else { c.vy = 0; c.suelo = true; }
+    c.vx *= .8; c.va *= .78;
+  } else c.suelo = false;
+  if (c.x - hw < 0) { c.x = hw; c.vx = Math.abs(c.vx) * .45; }
+  if (c.x + hw > W) { c.x = W - hw; c.vx = -Math.abs(c.vx) * .45; }
+  if (c.y < -H * .8) { c.y = -H * .8; c.vy = Math.abs(c.vy) * .2; }
+  c.va = cl(c.va * (1 - .9 * dt), -260, 260);
+  if (c.a > 180) c.a -= 360; if (c.a < -180) c.a += 360;
+  if (c.suelo && Math.abs(c.a) > 22) c.a *= .9;
+}
 
-  function fmt(n){ return Math.round(n).toLocaleString('es-CL'); }
-  function runCount(el){
-    var target = parseInt(el.getAttribute('data-count'), 10) || 0;
-    if (reduce){ el.textContent = fmt(target); return; }
-    var start = null, dur = 700;
-    function step(ts){
-      if(!start) start = ts;
-      var p = Math.min((ts - start)/dur, 1), eased = 1 - Math.pow(1 - p, 3);
-      el.textContent = fmt(target * eased);
-      if(p < 1) requestAnimationFrame(step);
+function enLaBandeja(c) {
+  if (movil) return { x: W * .5 + (c.b - 1.5) * 40, y: H + c.h * .5, a: (c.pila % 3 - 1) * 4, s: .4 };
+  const bd = bandejas[c.b], s = bd.bw * .9 / c.w;
+  return { x: bd.cx, y: piso - 6 - c.h * s / 2 - c.pila * 6, a: (c.pila % 3 - 1) * 1.4, s };
+}
+function enElEscaner(c) {
+  const s = movil ? Math.min(.68, W * .78 / c.w, H * .2 / c.h) : Math.min(1.12, H * .54 / c.h, W * .28 / c.w);
+  return { x: movil ? W / 2 : W * .565, y: movil ? H * .565 : H * .43, a: -1, s };
+}
+
+let antes = performance.now(), ultimaCelda = -1;
+function bucle(now) {
+  const dt = Math.min(.033, (now - antes) / 1000); antes = now; const tt = now / 1000;
+  actual += (objetivo - actual) * .11; if (Math.abs(objetivo - actual) < .0002) actual = objetivo;
+  const q = actual;
+  // fuera de pantalla y quieta: solo se mantiene la barra superior (ahorra batería)
+  const re = escena.getBoundingClientRect();
+  if ((re.bottom < 0 || re.top > innerHeight) && actual === objetivo) {
+    const pasado0 = re.bottom < 70;
+    document.documentElement.style.setProperty("--txt", pasado0 ? "#14262E" : "#FDF3E7");
+    document.getElementById("cab").classList.toggle("solida", pasado0);
+    requestAnimationFrame(bucle); return;
+  }
+  const fin = sm((q - FIN0) / (FIN1 - FIN0));
+  // la cámara: zoom al cielo en blanco y negro → se aleja → toma color → queda la playa al atardecer
+  const z = sm((q - .02) / (FIN1 - .02)), color = sm((q - .28) / (FIN0 + .06 - .28));
+  fija.style.setProperty("--fotos", Math.pow(movil ? 2.2 : 2.8, 1 - z).toFixed(4));
+  fija.style.setProperty("--fox", movil ? "50%" : "42%");
+  fija.style.setProperty("--fotog", (1 - color).toFixed(3));
+  fija.style.setProperty("--fotob", mix(.74, 1, color).toFixed(3));
+  fija.style.setProperty("--fotoc", mix(1.12, 1, color).toFixed(3));
+  fija.style.setProperty("--fotobl", (reduce || movil ? 0 : mix(1.6, 0, sm(q / .25))).toFixed(2) + "px");
+  fija.style.setProperty("--sueloo", mix(1, .35, z).toFixed(3));
+  const pasado = escena.getBoundingClientRect().bottom < 70;
+  document.documentElement.style.setProperty("--txt", pasado ? "#14262E" : "#FDF3E7");
+  document.getElementById("cab").classList.toggle("solida", pasado);
+  // textos
+  const etapa = q < ORD ? 0 : q < FIN0 + .02 ? 1 : 2;
+  ["#t0", "#t1", "#t2"].forEach((s, i) => { $(s).hidden = i !== etapa; });
+  const ia = cl(Math.floor((q - S0) / SEG), 0, N - 1);
+  if (etapa === 1) {
+    $("#cuenta").innerHTML = `<b>${ia + 1} de ${N}</b> · ${LECTURA[ia].nom}`;
+    frases.forEach((f, i) => f.classList.toggle("fuera", i !== FRASE[ia]));
+  }
+  segs.forEach((s, i) => s.style.setProperty("--p", cl((q - S0 - i * SEG) / (SEG * .8)).toFixed(3)));
+  bandejas.forEach((bd, i) => { bd.style.opacity = (sm((q - ORD - i * .006) / .04) * (1 - fin)).toFixed(3); bd.style.transform = `translateY(${fin * 160}px)`; });
+
+  // papeles
+  let chipOn = false;
+  papeles.forEach(c => {
+    if (!c.vivo && now > c.nace && q < .05) c.vivo = true;
+    if (c.vivo && agarre?.c !== c && q < ORD + .02) fisica(c, dt, tt);
+    let x = c.x, y = c.y, a = c.a, s = esc, z = 10 + Math.max(0, c.capa);
+    const B = enLaBandeja(c);
+    if (c.lee < 0) { // los repetidos vuelan solos a su bandeja
+      const k = sm((q - ORD - .005 - c.rep * .009) / .045), arco = Math.sin(k * Math.PI) * -H * .18;
+      x = mix(x, B.x, k); y = mix(y, B.y, k) + arco; a = mix(a, B.a, k); s = mix(s, B.s, k);
+      if (k > 0) z = 30 + c.pila;
+    } else {
+      const t = (q - S0 - c.lee * SEG) / SEG, E = enElEscaner(c), sube = eo(t / .2), baja = ei((t - .8) / .2);
+      if (t > 0) z = t < 1 ? 80 : 30 + c.pila;
+      x = mix(mix(x, E.x, sube), B.x, baja); y = mix(mix(y, E.y, sube), B.y, baja);
+      a = mix(mix(a, E.a, sube), B.a, baja) + Math.sin(baja * Math.PI) * 8; s = mix(mix(s, E.s, sube), B.s, baja);
+      c.el.classList.toggle("alto", t > 0 && t < .95);
+      const scan = cl((t - .2) / .36);
+      c.haz.style.opacity = scan > 0 && scan < 1 ? 1 : 0;
+      c.haz.style.transform = `translateY(${(scan * c.h).toFixed(1)}px)`;
+      c.leido.style.height = (scan * 100).toFixed(1) + "%"; c.leido.style.opacity = 1 - baja;
+      c.ks.forEach(k => k.classList.toggle("lee", t > .46 && t < .92));
+      const vuela = cl((t - .52) / .26);
+      if (vuela > 0 && vuela < 1) {
+        chipOn = true; chip.textContent = LECTURA[c.lee].fmt(LECTURA[c.lee].num);
+        const fa = (c.ks[0] || c.d).getBoundingClientRect(), fb = celdas[c.lee].querySelector("strong").getBoundingClientRect();
+        const e = sm(vuela), arco = Math.sin(e * Math.PI) * -110;
+        chip.style.transform = `translate(${(mix(fa.left + fa.width / 2, fb.right - 34, e) - 44).toFixed(1)}px,${(mix(fa.top + fa.height / 2, fb.top + fb.height / 2, e) + arco - 20).toFixed(1)}px) scale(${mix(1.3, .78, e).toFixed(3)}) rotate(${mix(-5, 0, e).toFixed(2)}deg)`;
+      }
+      const llega = cl((t - .78) / .14), cel = celdas[c.lee], L = LECTURA[c.lee];
+      cel.classList.toggle("ok", llega > 0);
+      cel.querySelector("strong").textContent = llega > 0 ? L.fmt(L.num * eo(llega)) : "—";
+      if (llega > 0 && llega < .3 && ultimaCelda !== c.lee) { ultimaCelda = c.lee; cel.classList.remove("recien"); void cel.offsetWidth; cel.classList.add("recien"); }
     }
-    requestAnimationFrame(step);
+    if (q > FIN0) y += eo(fin) * (H * .45); // las bandejas se hunden en la arena
+    c.el.style.opacity = (c.vivo ? 1 : 0) * (1 - sm((fin - .3) / .5));
+    c.el.style.zIndex = z;
+    c.el.style.transform = `translate(${(x - c.w / 2).toFixed(1)}px,${(y - c.h / 2).toFixed(1)}px) rotate(${a.toFixed(2)}deg) scale(${s.toFixed(4)})`;
+  });
+  chip.style.opacity = chipOn ? 1 : 0;
+
+  // panel: entra al empezar la lectura; al atardecer crece y se posa sobre el horizonte
+  const pin = eo((q - S0 + .02) / .05), ph = panel.offsetHeight, pw = panel.offsetWidth;
+  let px, py, ps;
+  if (movil) {
+    px = (W - pw) / 2; py = mix(mix(H + 20, H - ph - 14, pin), H - ph - 26, eo(fin)); ps = 1;
+  } else {
+    px = mix(mix(W + 40, W - pw - W * .03, pin), W * .72 - pw / 2, eo(fin));
+    py = mix(H * .5 - ph / 2, H * .47 - ph / 2, eo(fin)); ps = mix(1, Math.min(1.42, H * .7 / ph), eo(fin));
   }
-  var counts = Array.prototype.slice.call(document.querySelectorAll('[data-count]'));
-  if (reduce || !('IntersectionObserver' in window)) { counts.forEach(runCount); }
-  else {
-    var cio = new IntersectionObserver(function(entries){
-      entries.forEach(function(e){ if(e.isIntersecting){ runCount(e.target); cio.unobserve(e.target); } });
-    }, { threshold: 0.6 });
-    counts.forEach(function(el){ cio.observe(el); });
+  panel.style.opacity = pin.toFixed(3);
+  panel.style.transform = `translate(${px.toFixed(1)}px,${py.toFixed(1)}px) scale(${ps.toFixed(4)})`;
+  requestAnimationFrame(bucle);
+}
+addEventListener("scroll", leer, { passive: true }); addEventListener("resize", medir);
+medir(); document.fonts.ready.then(() => papeles.forEach(c => { c.h = c.d.offsetHeight; }));
+requestAnimationFrame(bucle);
+})();
+</script>
+<script>
+(() => {
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const cl = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v)), eo = t => 1 - Math.pow(1 - cl(t), 3);
+// apariciones, una sola vez
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if (!e.isIntersecting) return;
+  const el = e.target, hermanos = el.parentElement ? [...el.parentElement.children].filter(x => x.classList.contains("sube")) : [];
+  el.style.transitionDelay = (Math.max(0, hermanos.indexOf(el)) * 90) + "ms";
+  el.classList.add("vis"); io.unobserve(el);
+}), { threshold: .2 });
+$$("[data-rv], .num, .sube").forEach(el => io.observe(el));
+
+/* ── Buzón: "Cuéntanos tu problema" ──
+   BUZON_URL es la aplicación web del motor comercial (prospeccion/src/Buzon.js): da de alta a la
+   persona como canal C4 y nos avisa por correo. Mientras no esté publicada, el formulario abre el
+   correo de la persona con el mensaje listo para enviar a contacto@. */
+const BUZON_URL = "";
+const CORREO = "contacto@miavejecutivo.com";
+const fb = $("#fbuzon"), caja = $("#caja"), ta = $("#b-problema"), err = $("#b-err");
+$$(".chips button").forEach(b => b.addEventListener("click", () => {
+  const on = b.getAttribute("aria-pressed") !== "true"; b.setAttribute("aria-pressed", on);
+  const t = b.textContent.trim() + ".";
+  if (on && !ta.value.includes(t)) ta.value = (ta.value.trim() ? ta.value.trim() + " " : "") + t;
+  if (!on) ta.value = ta.value.replace(t, "").replace(/\s{2,}/g, " ").trim();
+}));
+fb.addEventListener("submit", async e => {
+  e.preventDefault(); err.textContent = "";
+  const d = Object.fromEntries(new FormData(fb)); d.origen = "portada";
+  if ((d.problema || "").trim().length < 10) { err.textContent = "Cuéntanos un poco más de tu problema (aunque sea una frase)."; ta.focus(); return; }
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(d.email || "")) { err.textContent = "Revisa tu correo: es por donde te vamos a responder."; $("#b-email").focus(); return; }
+  if (d.web) return;
+  const nombre = (d.nombre || "").trim().split(/\s+/)[0];
+  if (BUZON_URL) {
+    const bt = fb.querySelector(".enviar"); bt.disabled = true; bt.firstChild.textContent = "Enviando… ";
+    try { await fetch(BUZON_URL, { method: "POST", mode: "no-cors", body: new URLSearchParams(d) }); }
+    catch (_) { bt.disabled = false; bt.firstChild.textContent = "Enviar mi problema "; err.textContent = "No se pudo enviar. Revisa tu conexión o escríbenos a " + CORREO + "."; return; }
+  } else {
+    const cuerpo = `${d.problema.trim()}\n\n—\nNombre: ${d.nombre || ""}\nEmpresa: ${d.empresa || ""}\nCorreo: ${d.email}\nTeléfono: ${d.telefono || ""}`;
+    location.href = `mailto:${CORREO}?subject=${encodeURIComponent("Mi problema" + (d.empresa ? " · " + d.empresa : ""))}&body=${encodeURIComponent(cuerpo)}`;
+    $("#g-tit").textContent = (nombre ? `Gracias, ${nombre}. ` : "Gracias. ") + "Falta un solo paso.";
+    $("#g-txt").textContent = "Se abrió tu correo con el mensaje listo para nosotros: solo tienes que apretar enviar. Si prefieres hablarlo, toma 15 minutos en la agenda.";
+    $("#respaldo").hidden = false;
+    $("#copiar").onclick = () => {
+      const listo = () => { $("#copiar").textContent = "Copiado ✓"; };
+      if (navigator.clipboard) navigator.clipboard.writeText(cuerpo).then(listo, () => {});
+    };
   }
+  if (BUZON_URL && nombre) $("#g-tit").textContent = `Gracias, ${nombre}. Ya lo tenemos.`;
+  caja.classList.add("lista");
+});
+// el lema: las palabras se encienden una a una mientras el bloque cruza la pantalla
+const lema = $("#lema");
+lema.querySelectorAll(".va p").forEach(p => { p.innerHTML = p.textContent.split(" ").map(w => `<span class="w">${w}</span>`).join(" "); });
+const palabras = [...lema.querySelectorAll(".va .w")];
+const banda = $("#banda"), bimg = banda.querySelector(".img");
+(function bucle() {
+  if (!reduce) {
+    { // cuántas palabras encendidas: según dónde va el bloque en la pantalla
+      const r = lema.getBoundingClientRect(), k = cl((innerHeight * .9 - r.top) / (r.height * .9 + innerHeight * .25));
+      const n = Math.round(k * palabras.length); palabras.forEach((w, i) => w.classList.toggle("on", i < n));
+    }
+    const r = banda.getBoundingClientRect();
+    if (r.bottom > 0 && r.top < innerHeight) bimg.style.setProperty("--py", (((r.top + r.height / 2) / innerHeight - .5) * -40).toFixed(1) + "px");
+  }
+  requestAnimationFrame(bucle);
+})();
 })();
 </script>
 </body>
