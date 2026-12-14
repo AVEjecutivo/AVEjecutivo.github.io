@@ -4,31 +4,31 @@
 <meta charset="UTF-8">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval' https://cdnjs.cloudflare.com https://cdn.jsdelivr.net; worker-src 'self' blob: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; form-action 'none'; base-uri 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Cuánto le cuesta el desorden · AVE</title>
-<meta name="description" content="Calcule cuántas horas y cuánto dinero se van cada mes en digitar, cuadrar, buscar información y armar planillas. Gratis.">
+<title>Cuánto te cuesta el desorden · AVE</title>
+<meta name="description" content="Calcula cuántas horas y cuánto dinero se van cada mes en digitar, cuadrar, buscar información y armar planillas. Gratis.">
 <link rel="canonical" href="https://miavejecutivo.com/herramientas/horas.html">
 <meta name="theme-color" content="#FDF3E7">
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2064%2064'%3E%3Crect%20width%3D'64'%20height%3D'64'%20rx%3D'14'%20fill%3D'%231B3C4A'%2F%3E%3Crect%20x%3D'13'%20y%3D'28'%20width%3D'9'%20height%3D'9'%20rx%3D'2'%20fill%3D'%23FDF3E7'%2F%3E%3Crect%20x%3D'27'%20y%3D'28'%20width%3D'9'%20height%3D'9'%20rx%3D'2'%20fill%3D'%23FDF3E7'%2F%3E%3Crect%20x%3D'41'%20y%3D'28'%20width%3D'9'%20height%3D'9'%20rx%3D'2'%20fill%3D'%23F09A9C'%2F%3E%3C%2Fsvg%3E">
 <meta property="og:type" content="website"><meta property="og:url" content="https://miavejecutivo.com/herramientas/horas.html"><meta property="og:site_name" content="AVE">
-<meta property="og:locale" content="es_CL"><meta property="og:title" content="Cuánto le cuesta el desorden"><meta property="og:description" content="Calcule cuántas horas y cuánto dinero se van cada mes en digitar, cuadrar, buscar información y armar planillas. Gratis.">
+<meta property="og:locale" content="es_CL"><meta property="og:title" content="Cuánto te cuesta el desorden"><meta property="og:description" content="Calcula cuántas horas y cuánto dinero se van cada mes en digitar, cuadrar, buscar información y armar planillas. Gratis.">
 <link rel="preload" as="font" type="font/woff2" crossorigin href="fuentes/poppins-latin-900-normal.woff2">
 <link rel="stylesheet" href="estilo.css">
 <link rel="modulepreload" href="lib/ave-herramientas.js"><link rel="modulepreload" href="lib/ui.js">
 </head>
 <body>
-<noscript><p style="margin:0;padding:12px 16px;background:#F6C99A;color:#14262E;font:16px/1.5 system-ui,sans-serif">Estas herramientas necesitan JavaScript: todo se calcula en su navegador, sin enviar sus archivos a ningún servidor. Actívelo para usarlas.</p></noscript>
+<noscript><p style="margin:0;padding:12px 16px;background:#F6C99A;color:#14262E;font:16px/1.5 system-ui,sans-serif">Estas herramientas necesitan JavaScript: todo se calcula en tu navegador, sin enviar tus archivos a ningún servidor. Actívalo para usarlas.</p></noscript>
 <a class="salto" href="#contenido">Ir al contenido</a>
 <div class="bar"><div class="bar-in">
   <a class="wm" href="../index.html" aria-label="AVE, ir a la portada">AVE<span>.</span></a>
   <nav aria-label="Herramientas"><a href="index.html">Herramientas<span class="g">&nbsp;gratis</span></a><a href="panorama.html">Panorama</a><a href="guia-ia.html" class="op">Guía de IA</a></nav>
-  <a id="mis-docs" href="panorama.html" title="Sus documentos están cargados en esta pestaña. Ver el panorama." hidden></a>
+  <a id="mis-docs" href="panorama.html" title="Tus documentos están cargados en esta pestaña. Ver el panorama." hidden></a>
   <a class="btn" href="mailto:contacto@miavejecutivo.com?subject=15%20minutos%20con%20AVE" data-agenda>Agendar 15 minutos <span class="fl" aria-hidden="true">→</span></a>
 </div></div>
 <main class="wrap" id="contenido">
 <header class="cab">
   <p class="miga"><a href="index.html">Herramientas</a><span aria-hidden="true">›</span>Costo del desorden</p>
-  <h1>¿Cuánto le cuesta el desorden?</h1>
-  <p class="lead">Siete preguntas sobre cómo trabaja hoy su equipo. El resultado son las horas al mes, y su costo, que se van en digitar, cuadrar, buscar y armar planillas. Los números son los suyos: la herramienta no supone nada que usted no haya ingresado.</p>
+  <h1>¿Cuánto te cuesta el desorden?</h1>
+  <p class="lead">Siete preguntas sobre cómo trabaja hoy tu equipo. El resultado son las horas al mes, y su costo, que se van en digitar, cuadrar, buscar y armar planillas. Los números son los tuyos: la herramienta no supone nada que tú no hayas ingresado.</p>
 </header>
 
 <style>
@@ -37,7 +37,7 @@
 .grupo legend{font-weight:600;font-size:1.08rem;padding:0;margin:0 0 2px}
 </style>
 <fieldset class="grupo">
-  <legend>Su equipo, hoy</legend>
+  <legend>Tu equipo, hoy</legend>
   <div class="campos">
     <div class="campo"><label for="docs">Documentos que se digitan o revisan al mes</label><input type="number" id="docs" min="0" value="0" inputmode="numeric"><small>Facturas, boletas, comprobantes.</small></div>
     <div class="campo"><label for="min">Minutos por documento</label><input type="number" id="min" min="0" value="0" inputmode="numeric"></div>
@@ -83,22 +83,22 @@ activarMontos(document);
 const hs = n => n.toLocaleString("es-CL") + " h";
 function calcular() {
   const r = calcularHoras({ documentosMes: num("#docs"), minutosPorDocumento: num("#min"), horasConciliacionSemana: num("#conc"), horasInformesMes: num("#inf"), horasCobranzaSemana: num("#cob"), horasBuscarSemana: num("#bus"), valorHora: num("#val") });
-  if (!r.horas_mes) { $("#resultado").hidden = true; estado($("#estado"), "Ingrese sus números para ver el resultado."); return; }
+  if (!r.horas_mes) { $("#resultado").hidden = true; estado($("#estado"), "Ingresa tus números para ver el resultado."); return; }
   const o = origen();
-  $("#rotulo").innerHTML = o === "ejemplo" ? `<p class="ejemplo"><b>Ejemplo con valores ficticios.</b> Reemplácelos por los de su empresa.</p>`
-    : o === "modificado" ? `<p class="ejemplo"><b>Ejemplo modificado.</b> Quedan valores ficticios: reemplácelos todos por los de su empresa.</p>` : `<p class="nota">Calculado con sus respuestas.</p>`;
+  $("#rotulo").innerHTML = o === "ejemplo" ? `<p class="ejemplo"><b>Ejemplo con valores ficticios.</b> Reemplázalos por los de tu empresa.</p>`
+    : o === "modificado" ? `<p class="ejemplo"><b>Ejemplo modificado.</b> Quedan valores ficticios: reemplázalos todos por los de tu empresa.</p>` : `<p class="nota">Calculado con tus respuestas.</p>`;
   titular($("#titular"),
     `Se van <b>${hs(r.horas_mes)}</b> al mes${r.costo_mes ? `, que cuestan <b>${fmtCLP(r.costo_mes)}</b>` : ""}.`,
-    r.costo_mes ? `Son ${fmtCLP(r.costo_anio)} al año.` : "Ingrese el costo de una hora para ver cuánto significa en pesos.");
+    r.costo_mes ? `Son ${fmtCLP(r.costo_anio)} al año.` : "Ingresa el costo de una hora para ver cuánto significa en pesos.");
   cifras($("#cifras"), [["Horas al mes", r.horas_mes.toLocaleString("es-CL")], ["Jornadas completas al mes", r.jornadas_mes.toLocaleString("es-CL")], ["Costo al mes", fmtCLP(r.costo_mes)], ["Costo al año", fmtCLP(r.costo_anio)]]);
   barrasH($("#barras"), r.partidas.map(p => ({ etiqueta: p.tarea, valor: p.horas_mes })), { titulo: "Horas al mes según la tarea", total: r.horas_mes, formato: hs });
   mostrarTabla($("#tabla"), r.partidas, ["tarea", "horas_mes"], { etiquetas: { tarea: "Tarea", horas_mes: "Horas al mes" }, titulo: "Horas al mes por tarea" });
   botonesDescarga($("#descargas"), () => ({ hojas: [{ nombre: "Horas", filas: r.partidas, columnas: ["tarea", "horas_mes"], etiquetas: { tarea: "Tarea", horas_mes: "Horas al mes" } }] }), "costo-del-desorden-ave");
-  $("#lectura").innerHTML = `<b>${r.horas_mes.toLocaleString("es-CL")} horas al mes</b> son ${r.jornadas_mes.toLocaleString("es-CL")} jornadas de alguien de su equipo dedicadas a mover información de un lugar a otro, en vez de usarla para decidir. Conviene mirar qué parte de ese trabajo es repetitiva y se puede ordenar.`;
+  $("#lectura").innerHTML = `<b>${r.horas_mes.toLocaleString("es-CL")} horas al mes</b> son ${r.jornadas_mes.toLocaleString("es-CL")} jornadas de alguien de tu equipo dedicadas a mover información de un lugar a otro, en vez de usarla para decidir. Conviene mirar qué parte de ese trabajo es repetitiva y se puede ordenar.`;
   siguientes($("#siguientes"), ["panorama", "guia-ia"]);
   estado($("#estado"), "");
   $("#resultado").hidden = false;
-  invitacion($("#invitacion"), "¿Y si su equipo recuperara ese tiempo y aprendiera a usarlo con IA?");
+  invitacion($("#invitacion"), "¿Y si tu equipo recuperara ese tiempo y aprendiera a usarlo con IA?");
 }
 $("#calcular").onclick = calcular;
 $("#ejemplo").onclick = () => { Object.entries(EJ).forEach(([k, v]) => k === "val" ? ponerMonto("#val", v) : $("#" + k).value = v); desdeEjemplo = true; calcular(); };

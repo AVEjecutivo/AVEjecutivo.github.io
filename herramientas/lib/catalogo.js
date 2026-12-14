@@ -50,21 +50,21 @@ export function icono(nombre, clase) {
  *   "despues"   lo que viene una vez que hay tablas ordenadas
  */
 export const HERRAMIENTAS = [
-  { id: "panorama", href: "panorama.html", nombre: "Panorama", pregunta: "Su empresa en una pantalla",
-    resumen: "Suba todo junto una sola vez y vea las seis respuestas a la vez.", grupo: "panorama", usa: ["ventas", "compras", "cartola"] },
+  { id: "panorama", href: "panorama.html", nombre: "Panorama", pregunta: "Tu empresa en una pantalla",
+    resumen: "Sube todo junto una sola vez y mira las seis respuestas a la vez.", grupo: "panorama", usa: ["ventas", "compras", "cartola"] },
 
   { id: "flujo", href: "flujo.html", nombre: "Flujo de caja a 13 semanas", pregunta: "¿Cuánta plata voy a tener?",
-    resumen: "Su caja semana a semana por los próximos tres meses, con la semana más estrecha a la vista.", grupo: "pregunta", usa: ["ventas", "compras", "cartola"] },
+    resumen: "Tu caja semana a semana por los próximos tres meses, con la semana más estrecha a la vista.", grupo: "pregunta", usa: ["ventas", "compras", "cartola"] },
   { id: "cobranza", href: "cobranza.html", nombre: "Cobranza por antigüedad", pregunta: "¿Quién me debe?",
     resumen: "La deuda de cada cliente por tramo de atraso y el correo de cobranza ya redactado.", grupo: "pregunta", usa: ["ventas", "cartola"] },
   { id: "f29", href: "f29.html", nombre: "Estimador del F29", pregunta: "¿Cuánto voy a pagar en el F29?",
-    resumen: "El IVA y el PPM del mes, por separado, para llegar donde su contador sabiendo el número.", grupo: "pregunta", usa: ["ventas", "compras"] },
+    resumen: "El IVA y el PPM del mes, por separado, para llegar donde tu contador sabiendo el número.", grupo: "pregunta", usa: ["ventas", "compras"] },
   { id: "gastos", href: "gastos.html", nombre: "Clasificador de gastos", pregunta: "¿En qué se va la plata?",
-    resumen: "Cada movimiento con su categoría, con reglas que usted puede ver y cambiar.", grupo: "pregunta", usa: ["cartola", "compras"] },
+    resumen: "Cada movimiento con su categoría, con reglas que puedes ver y cambiar.", grupo: "pregunta", usa: ["cartola", "compras"] },
   { id: "radiografia", href: "radiografia.html", nombre: "Radiografía de ventas y compras", pregunta: "¿De quién dependo?",
-    resumen: "Sus principales clientes y proveedores, y cuánto de la venta está en pocas manos.", grupo: "pregunta", usa: ["ventas", "compras"] },
+    resumen: "Tus principales clientes y proveedores, y cuánto de la venta está en pocas manos.", grupo: "pregunta", usa: ["ventas", "compras"] },
   { id: "presupuesto", href: "presupuesto.html", nombre: "Presupuesto de 12 meses", pregunta: "¿Cuánto puedo gastar el próximo año?",
-    resumen: "Un Excel con fórmulas, armado desde su historia real de ventas y gastos.", grupo: "pregunta", usa: ["ventas", "compras", "cartola"] },
+    resumen: "Un Excel con fórmulas, armado desde tu historia real de ventas y gastos.", grupo: "pregunta", usa: ["ventas", "compras", "cartola"] },
 
   { id: "facturas", href: "facturas.html", nombre: "Extractor de facturas a Excel", pregunta: "Facturas en una sola tabla",
     resumen: "Un lote de facturas en XML, PDF o foto, convertido en una tabla ordenada.", grupo: "preparar", usa: [] },
@@ -75,14 +75,14 @@ export const HERRAMIENTAS = [
   { id: "honorarios", href: "honorarios.html", nombre: "Boletas de honorarios", pregunta: "Retención de honorarios",
     resumen: "La retención según la tasa de cada año y la revisión del informe del SII.", grupo: "preparar", usa: [] },
   { id: "rut", href: "rut.html", nombre: "Validador de RUT", pregunta: "Listas de RUT sin errores",
-    resumen: "Dígito verificador, formato y duplicados en sus listas de clientes y proveedores.", grupo: "preparar", usa: [] },
+    resumen: "Dígito verificador, formato y duplicados en tus listas de clientes y proveedores.", grupo: "preparar", usa: [] },
 
-  { id: "guia-ia", href: "guia-ia.html", nombre: "Pregúntele a sus datos", pregunta: "Pregúntele a sus datos con IA", icono: "ia",
+  { id: "guia-ia", href: "guia-ia.html", nombre: "Pregúntale a tus datos", pregunta: "Pregúntale a tus datos con IA", icono: "ia",
     resumen: "Paso a paso para conectar estas tablas a Copilot o Gemini y hacerles preguntas.", grupo: "despues", usa: [] },
-  { id: "horas", href: "horas.html", nombre: "¿Cuánto le cuesta el desorden?", pregunta: "¿Cuánto le cuesta el desorden?",
+  { id: "horas", href: "horas.html", nombre: "¿Cuánto te cuesta el desorden?", pregunta: "¿Cuánto te cuesta el desorden?",
     resumen: "Las horas y el dinero que se van cada mes en digitar, cuadrar y buscar.", grupo: "despues", usa: [] },
-  { id: "agentes", href: "agentes.html", nombre: "Para desarrolladores y agentes de IA", pregunta: "Para su código o su agente de IA",
-    resumen: "Las mismas funciones, en código abierto, para su propio asistente.", grupo: "despues", usa: [] }
+  { id: "agentes", href: "agentes.html", nombre: "Para desarrolladores y agentes de IA", pregunta: "Para tu código o tu agente de IA",
+    resumen: "Las mismas funciones, en código abierto, para tu propio asistente.", grupo: "despues", usa: [] }
 ];
 
 export const herramienta = id => HERRAMIENTAS.find(h => h.id === id);

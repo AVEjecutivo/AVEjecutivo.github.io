@@ -55,7 +55,7 @@ export function libroPorEncabezados(texto) {
 export async function reconocer(archivo) {
   const nombre = archivo.name, n = nombre.toLowerCase(), nom = esc(nombre);
   try {
-    if (/\.(pdf|png|jpe?g|webp|heic)$/.test(n)) return { nombre, tipo: "", problema: `${nom}: los PDF y las fotos de facturas se leen en el <a href="facturas.html">Extractor de facturas</a>; lo que lea ahí queda disponible aquí. Las cartolas en PDF no se pueden leer: descárguela en Excel o CSV.` };
+    if (/\.(pdf|png|jpe?g|webp|heic)$/.test(n)) return { nombre, tipo: "", problema: `${nom}: los PDF y las fotos de facturas se leen en el <a href="facturas.html">Extractor de facturas</a>; lo que se lea ahí queda disponible aquí. Las cartolas en PDF no se pueden leer: descárgala en Excel o CSV.` };
     if (n.endsWith(".xml")) {
       const facturas = leerDTE(await leerTexto(archivo), nombre);
       return facturas.length ? { nombre, tipo: "facturas", facturas } : { nombre, tipo: "", problema: `${nom}: el XML no contiene un documento tributario reconocible.` };
@@ -76,16 +76,16 @@ export async function reconocer(archivo) {
 }
 
 const AYUDA = `
-  <p><b>Registro de Compras y de Ventas.</b> En sii.cl, con el RUT y la clave de la empresa: <i>Servicios online › Factura electrónica › Registro de Compras y Ventas</i>. Elija el mes y, en cada pestaña (Compra y Venta), presione <i>Descargar detalles</i>. Baja un archivo por cada una; súbalos tal cual, sin abrirlos. Mientras más meses, mejor.</p>
-  <p><b>Cartola del banco.</b> En el sitio de su banco, en la cuenta corriente, busque <i>Cartola</i> o <i>Movimientos</i> y elija exportar a Excel o CSV. La cartola en PDF no sirve.</p>
-  <p><b>Facturas sueltas.</b> Si las tiene en XML, se leen aquí mismo. Si las tiene en PDF o en fotos, páselas primero por el <a href="facturas.html">Extractor de facturas</a>.</p>
-  <p>Los nombres de los menús cambian de vez en cuando. Si no los encuentra, su contador descarga estos archivos en un par de minutos.</p>`;
+  <p><b>Registro de Compras y de Ventas.</b> En sii.cl, con el RUT y la clave de la empresa: <i>Servicios online › Factura electrónica › Registro de Compras y Ventas</i>. Elige el mes y, en cada pestaña (Compra y Venta), presiona <i>Descargar detalles</i>. Baja un archivo por cada una; súbelos tal cual, sin abrirlos. Mientras más meses, mejor.</p>
+  <p><b>Cartola del banco.</b> En el sitio de tu banco, en la cuenta corriente, busca <i>Cartola</i> o <i>Movimientos</i> y elige exportar a Excel o CSV. La cartola en PDF no sirve.</p>
+  <p><b>Facturas sueltas.</b> Si las tienes en XML, se leen aquí mismo. Si las tienes en PDF o en fotos, pásalas primero por el <a href="facturas.html">Extractor de facturas</a>.</p>
+  <p>Los nombres de los menús cambian de vez en cuando. Si no los encuentras, tu contador descarga estos archivos en un par de minutos.</p>`;
 
 const CORTOS = { ventas: "Ventas", compras: "Compras", cartola: "Cartola" };
 
 const privacidad = () => almacenDisponible()
-  ? `<b>Sus archivos no salen de este computador.</b> Se leen en su navegador y no se suben a ningún servidor. Quedan guardados en este navegador, para las demás herramientas, mientras esta pestaña siga abierta; con «Quitar mis documentos» se borran en el momento.`
-  : `<b>Sus archivos no salen de este computador.</b> Se leen en su navegador y no se suben a ningún servidor. Este navegador no permite guardarlos entre páginas, así que cada herramienta los pide por separado.`;
+  ? `<b>Tus archivos no salen de este computador.</b> Se leen en tu navegador y no se suben a ningún servidor. Quedan guardados en este navegador, para las demás herramientas, mientras esta pestaña siga abierta; con «Quitar mis documentos» se borran en el momento.`
+  : `<b>Tus archivos no salen de este computador.</b> Se leen en tu navegador y no se suben a ningún servidor. Este navegador no permite guardarlos entre páginas, así que cada herramienta los pide por separado.`;
 
 /**
  * Lleva la respuesta a la vista y le da el foco, para que el lector de pantalla la anuncie.
@@ -145,25 +145,25 @@ export function montarFuentes(cont, op) {
         ? `<li class="slot ok" title="${esc(resumen(d, t))}">${icono("check")}<div><b>${CORTOS[t]}</b> · ${cuenta(d, t)}</div></li>`
         : `<li class="slot ok">${icono("check")}<div><b>${NOMBRES[t]}</b><span>${esc(resumen(d, t))}</span></div></li>`;
       if (faltaRut(d, t)) return compacto
-        ? `<li class="slot">${icono("falta")}<div><b>${CORTOS[t]}</b> · falta el RUT de su empresa</div></li>`
-        : `<li class="slot">${icono("falta")}<div><b>${NOMBRES[t]}</b><span>Falta el RUT de su empresa para separarlo de lo demás</span></div></li>`;
+        ? `<li class="slot">${icono("falta")}<div><b>${CORTOS[t]}</b> · falta el RUT de tu empresa</div></li>`
+        : `<li class="slot">${icono("falta")}<div><b>${NOMBRES[t]}</b><span>Falta el RUT de tu empresa para separarlo de lo demás</span></div></li>`;
       return compacto
         ? `<li class="slot">${icono("falta")}<div><b>${CORTOS[t]}</b> · ${opcional[t] ? "opcional" : "falta"}</div></li>`
         : `<li class="slot">${icono("falta")}<div><b>${NOMBRES[t]}</b><span>${opcional[t] ? esc(opcional[t]) : pide[t] ? "Falta: " + esc(pide[t]) : "Falta"}</span></div></li>`;
     }).join("");
 
-    const campoRut = rutVisible ? `<div class="campo rut-campo"><label for="rut">RUT de su empresa</label><input type="text" id="rut" inputmode="text" autocomplete="off" placeholder="76.123.456-0" value="${esc(rutEscrito != null ? rutEscrito : d.rut || d.rutInferido)}"${rutAviso && rutAviso.tipo === "error" ? ' aria-invalid="true"' : ""} aria-describedby="rut-nota">
-        <small id="rut-nota"${rutAviso ? ` class="${rutAviso.tipo}" role="alert"` : ""}>${rutAviso ? esc(rutAviso.texto) : d.sinLibro.length ? `${plural(d.sinLibro.length, "documento no indica", "documentos no indican")} si es venta o compra. Con el RUT de su empresa se separan solos.` : d.rutInferido ? "Lo dedujimos porque aparece en todos sus documentos. Corríjalo si no es el de su empresa." : "Se usa solo para separar ventas de compras."}</small></div>` : "";
+    const campoRut = rutVisible ? `<div class="campo rut-campo"><label for="rut">RUT de tu empresa</label><input type="text" id="rut" inputmode="text" autocomplete="off" placeholder="76.123.456-0" value="${esc(rutEscrito != null ? rutEscrito : d.rut || d.rutInferido)}"${rutAviso && rutAviso.tipo === "error" ? ' aria-invalid="true"' : ""} aria-describedby="rut-nota">
+        <small id="rut-nota"${rutAviso ? ` class="${rutAviso.tipo}" role="alert"` : ""}>${rutAviso ? esc(rutAviso.texto) : d.sinLibro.length ? `${plural(d.sinLibro.length, "documento no indica", "documentos no indican")} si es venta o compra. Con el RUT de tu empresa se separan solos.` : d.rutInferido ? "Lo dedujimos porque aparece en todos tus documentos. Corrígelo si no es el de tu empresa." : "Se usa solo para separar ventas de compras."}</small></div>` : "";
     const avisos = (problemas.length ? `<div class="aviso alerta" role="alert">${problemas.join("<br>")}</div>` : "")
-      + (guardaNo ? `<div class="aviso alerta" role="status"><b>Son muchos documentos para guardarlos entre una página y otra.</b> Los resultados de esta página son correctos, pero las demás herramientas no los verán: tendría que volver a subirlos en cada una. Para que queden disponibles, quite algunos archivos.</div>` : "");
+      + (guardaNo ? `<div class="aviso alerta" role="status"><b>Son muchos documentos para guardarlos entre una página y otra.</b> Los resultados de esta página son correctos, pero las demás herramientas no los verán: tendrías que volver a subirlos en cada una. Para que queden disponibles, quita algunos archivos.</div>` : "");
     const zona = `<label class="zona${compacto ? " compacta" : ""}" id="zona">
         <input type="file" multiple accept=".csv,.txt,.xlsx,.xls,.xml" aria-label="Elegir archivos">
         ${icono("subir")}
-        <b>${ocupado && !compacto ? esc(ocupado) : compacto ? "Agregar o cambiar archivos" : "Arrastre aquí sus archivos, o haga clic para elegirlos"}</b>
-        <span>${compacto ? "Si sube un archivo con el mismo nombre, reemplaza al anterior." : `${tipos}. Súbalos todos juntos: cada uno se reconoce solo.`}</span>
+        <b>${ocupado && !compacto ? esc(ocupado) : compacto ? "Agregar o cambiar archivos" : "Arrastra aquí tus archivos, o haz clic para elegirlos"}</b>
+        <span>${compacto ? "Si subes un archivo con el mismo nombre, reemplaza al anterior." : `${tipos}. Súbelos todos juntos: cada uno se reconoce solo.`}</span>
       </label>`;
     const ayuda = `<details class="ayuda"><summary>¿De dónde saco estos archivos?</summary>${AYUDA}</details>`;
-    const ejemploAviso = d.ejemplo ? `<p class="ejemplo"><b>Empresa de ejemplo.</b> Está viendo datos ficticios.${compacto ? "" : ` <button type="button" class="enlace" data-borrar>Usar mis archivos</button>`}</p>` : "";
+    const ejemploAviso = d.ejemplo ? `<p class="ejemplo"><b>Empresa de ejemplo.</b> Estás viendo datos ficticios.${compacto ? "" : ` <button type="button" class="enlace" data-borrar>Usar mis archivos</button>`}</p>` : "";
 
     if (compacto) {
       cont.innerHTML = `<div class="fuentes con-datos compacto">
@@ -177,7 +177,7 @@ export function montarFuentes(cont, op) {
       </div>
       ${ocupado ? `<p class="nota" role="status">${esc(ocupado)}</p>` : ""}
       ${campoRut}${avisos}
-      <p class="privado corto">${icono("candado")}<span>No salen de su computador.</span></p>
+      <p class="privado corto">${icono("candado")}<span>No salen de tu computador.</span></p>
     </div>`;
     } else {
       cont.innerHTML = `<div class="fuentes">
@@ -209,12 +209,12 @@ export function montarFuentes(cont, op) {
     const volver = rutEnter; rutEnter = false;
     const v = validarRut(texto), s = leerSesion();
     if (!texto.trim()) { s.rut = ""; guardarSesion(s); rutAviso = null; rutEscrito = null; }
-    else if (!v.valido) { rutAviso = { tipo: "error", texto: `«${texto.trim()}» no es un RUT válido. Revise los números y el dígito verificador.` }; rutEscrito = texto; }
+    else if (!v.valido) { rutAviso = { tipo: "error", texto: `«${texto.trim()}» no es un RUT válido. Revisa los números y el dígito verificador.` }; rutEscrito = texto; }
     else {
       s.rut = v.rut; guardarSesion(s); rutEscrito = null;
       const sueltas = s.facturas.filter(f => !f.libro && f.origen !== "registro_ventas" && f.origen !== "registro_compras");
       const aparece = sueltas.some(f => validarRut(f.rut_emisor).cuerpo === v.cuerpo || validarRut(f.rut_receptor).cuerpo === v.cuerpo);
-      rutAviso = sueltas.length && !aparece ? { tipo: "alerta", texto: "Ese RUT no aparece en sus documentos. Revise que sea el de su empresa." } : null;
+      rutAviso = sueltas.length && !aparece ? { tipo: "alerta", texto: "Ese RUT no aparece en tus documentos. Revisa que sea el de tu empresa." } : null;
     }
     pintar(); avisar("rut");
     if (volver) { const r = $("#rut", cont); if (r) r.focus(); }

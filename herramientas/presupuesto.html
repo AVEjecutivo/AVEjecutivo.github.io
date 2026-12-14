@@ -5,41 +5,41 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval' https://cdnjs.cloudflare.com https://cdn.jsdelivr.net; worker-src 'self' blob: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; form-action 'none'; base-uri 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Presupuesto anual en Excel · AVE</title>
-<meta name="description" content="Arme un presupuesto de 12 meses en Excel, con fórmulas, a partir de su historia real de ventas y gastos. Gratis y sin subir sus datos.">
+<meta name="description" content="Arma un presupuesto de 12 meses en Excel, con fórmulas, a partir de tu historia real de ventas y gastos. Gratis y sin subir tus datos.">
 <link rel="canonical" href="https://miavejecutivo.com/herramientas/presupuesto.html">
 <meta name="theme-color" content="#FDF3E7">
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2064%2064'%3E%3Crect%20width%3D'64'%20height%3D'64'%20rx%3D'14'%20fill%3D'%231B3C4A'%2F%3E%3Crect%20x%3D'13'%20y%3D'28'%20width%3D'9'%20height%3D'9'%20rx%3D'2'%20fill%3D'%23FDF3E7'%2F%3E%3Crect%20x%3D'27'%20y%3D'28'%20width%3D'9'%20height%3D'9'%20rx%3D'2'%20fill%3D'%23FDF3E7'%2F%3E%3Crect%20x%3D'41'%20y%3D'28'%20width%3D'9'%20height%3D'9'%20rx%3D'2'%20fill%3D'%23F09A9C'%2F%3E%3C%2Fsvg%3E">
 <meta property="og:type" content="website"><meta property="og:url" content="https://miavejecutivo.com/herramientas/presupuesto.html"><meta property="og:site_name" content="AVE">
-<meta property="og:locale" content="es_CL"><meta property="og:title" content="Presupuesto anual en Excel"><meta property="og:description" content="Arme un presupuesto de 12 meses en Excel, con fórmulas, a partir de su historia real de ventas y gastos. Gratis y sin subir sus datos.">
+<meta property="og:locale" content="es_CL"><meta property="og:title" content="Presupuesto anual en Excel"><meta property="og:description" content="Arma un presupuesto de 12 meses en Excel, con fórmulas, a partir de tu historia real de ventas y gastos. Gratis y sin subir tus datos.">
 <link rel="preload" as="font" type="font/woff2" crossorigin href="fuentes/poppins-latin-900-normal.woff2">
 <link rel="stylesheet" href="estilo.css">
 <link rel="modulepreload" href="lib/ave-herramientas.js"><link rel="modulepreload" href="lib/ui.js">
 </head>
 <body>
-<noscript><p style="margin:0;padding:12px 16px;background:#F6C99A;color:#14262E;font:16px/1.5 system-ui,sans-serif">Estas herramientas necesitan JavaScript: todo se calcula en su navegador, sin enviar sus archivos a ningún servidor. Actívelo para usarlas.</p></noscript>
+<noscript><p style="margin:0;padding:12px 16px;background:#F6C99A;color:#14262E;font:16px/1.5 system-ui,sans-serif">Estas herramientas necesitan JavaScript: todo se calcula en tu navegador, sin enviar tus archivos a ningún servidor. Actívalo para usarlas.</p></noscript>
 <a class="salto" href="#contenido">Ir al contenido</a>
 <div class="bar"><div class="bar-in">
   <a class="wm" href="../index.html" aria-label="AVE, ir a la portada">AVE<span>.</span></a>
   <nav aria-label="Herramientas"><a href="index.html">Herramientas<span class="g">&nbsp;gratis</span></a><a href="panorama.html">Panorama</a><a href="guia-ia.html" class="op">Guía de IA</a></nav>
-  <a id="mis-docs" href="panorama.html" title="Sus documentos están cargados en esta pestaña. Ver el panorama." hidden></a>
+  <a id="mis-docs" href="panorama.html" title="Tus documentos están cargados en esta pestaña. Ver el panorama." hidden></a>
   <a class="btn" href="mailto:contacto@miavejecutivo.com?subject=15%20minutos%20con%20AVE" data-agenda>Agendar 15 minutos <span class="fl" aria-hidden="true">→</span></a>
 </div></div>
 <main class="wrap" id="contenido">
 <header class="cab">
   <p class="miga"><a href="index.html">Herramientas</a><span aria-hidden="true">›</span>Presupuesto</p>
   <h1>¿Cuánto puedo gastar el próximo año?</h1>
-  <p class="lead">Suba su Registro de Ventas y su cartola (o su Registro de Compras). Se calcula su promedio mensual de ventas y de cada categoría de gasto, y obtiene un Excel de 12 meses <b>con fórmulas</b>: cambie el crecimiento esperado de una línea y todo se recalcula.</p>
+  <p class="lead">Sube tu Registro de Ventas y tu cartola (o tu Registro de Compras). Se calcula tu promedio mensual de ventas y de cada categoría de gasto, y obtienes un Excel de 12 meses <b>con fórmulas</b>: cambia el crecimiento esperado de una línea y todo se recalcula.</p>
 </header>
 
 <div id="fuentes"></div>
 
 <div class="campos">
   <div class="campo"><label for="anio">Año a presupuestar</label><input type="number" id="anio" inputmode="numeric"></div>
-  <div class="campo"><label for="crec">Crecimiento mensual de ventas (%)</label><input type="number" id="crec" value="0" step="0.1" inputmode="decimal"><small>Puede cambiarlo línea por línea en el Excel.</small></div>
+  <div class="campo"><label for="crec">Crecimiento mensual de ventas (%)</label><input type="number" id="crec" value="0" step="0.1" inputmode="decimal"><small>Puedes cambiarlo línea por línea en el Excel.</small></div>
   <div class="campo"><label for="infl">Alza mensual de gastos (%)</label><input type="number" id="infl" value="0" step="0.1" inputmode="decimal"></div>
   <div class="campo" id="g-campo" hidden><span class="f-tit" id="g-tit" style="display:block;font-size:.88rem;font-weight:600;margin-bottom:5px">Calcular los gastos desde</span>
     <div class="segmento" role="group" aria-labelledby="g-tit"><button type="button" id="g-cartola" aria-pressed="true">Cartola</button><button type="button" id="g-compras" aria-pressed="false">Registro de Compras</button></div>
-    <small style="display:block;font-size:.8rem;color:var(--tinta-2);margin-top:5px">Tiene ambos: elija cuál refleja mejor lo que gasta.</small></div>
+    <small style="display:block;font-size:.8rem;color:var(--tinta-2);margin-top:5px">Tienes ambos: elige cuál refleja mejor lo que gastas.</small></div>
 </div>
 
 <div id="estado" class="estado" role="status" aria-live="polite"></div>
@@ -101,18 +101,18 @@ function calcular() {
   const ing = filas.filter(f => f.tipo === "Ingreso").reduce((s, f) => s + f.total, 0), gas = filas.filter(f => f.tipo === "Gasto").reduce((s, f) => s + f.total, 0);
   const nV = base.meses_ventas.length, nG = base.meses_gastos.length;
   rotuloEjemplo($("#rotulo"), d.ejemplo);
-  const historia = nV && nG ? (nV === nG ? `sus últimos ${nV} meses` : `su historia (${plural(nV, "mes", "meses")} de ventas y ${plural(nG, "mes", "meses")} de gastos)`) : `sus últimos ${nV || nG} meses`;
-  const montos = [nV ? `vendería <b>${fmtCLP(ing)}</b>` : "", nG ? `gastaría <b>${fmtCLP(gas)}</b>` : ""].filter(Boolean).join(" y ");
+  const historia = nV && nG ? (nV === nG ? `tus últimos ${nV} meses` : `tu historia (${plural(nV, "mes", "meses")} de ventas y ${plural(nG, "mes", "meses")} de gastos)`) : `tus últimos ${nV || nG} meses`;
+  const montos = [nV ? `venderías <b>${fmtCLP(ing)}</b>` : "", nG ? `gastarías <b>${fmtCLP(gas)}</b>` : ""].filter(Boolean).join(" y ");
   // Ventas y gastos no son bases comparables (las ventas van netas; los cargos de la cartola traen IVA, impuestos
   // y cuotas de crédito), así que el titular no entrega un "resultado": solo lo que vendería y lo que gastaría.
   const comparables = nV && nG && fuente === "compras";
   const aclara = nV && nG ? (comparables ? "Ventas y compras van ambas en neto, pero un presupuesto de caja también lleva sueldos, impuestos y cuotas que no están en las facturas. " : "No son bases comparables: las ventas van netas, y los cargos de la cartola incluyen IVA, impuestos y cuotas de crédito. ") : "";
   titular($("#titular"), `Si ${anio} se pareciera a ${historia}, ${montos}.`,
-    `${aclara}Es el promedio de su historia con los ajustes que indicó, no una predicción.`);
+    `${aclara}Es el promedio de tu historia con los ajustes que indicaste, no una predicción.`);
   cifras($("#cifras"), [["Ventas del año", fmtCLP(ing)], ["Gastos del año", fmtCLP(gas)], ["Diferencia entre ambas", fmtCLP(ing - gas)], ["Líneas de gasto", filas.length - (nV ? 1 : 0)]]);
   mostrarTabla($("#tabla"), filas, ["tipo", "concepto", "base_mensual", ...MESES, "total"], { etiquetas: { tipo: "Tipo", concepto: "Concepto", base_mensual: "Base mensual", total: "Total año" }, titulo: "Presupuesto de 12 meses" });
   const gnota = fuente === "compras" ? "los gastos del Registro de Compras también van en neto" : "los gastos de la cartola incluyen IVA";
-  $("#base-nota").textContent = `Base calculada con ${plural(nV, "mes", "meses")} de ventas y ${plural(nG, "mes", "meses")} de gastos. Las ventas van en neto (sin IVA); ${gnota}. Ajuste en el Excel lo que no represente un mes normal.`;
+  $("#base-nota").textContent = `Base calculada con ${plural(nV, "mes", "meses")} de ventas y ${plural(nG, "mes", "meses")} de gastos. Las ventas van en neto (sin IVA); ${gnota}. Ajusta en el Excel lo que no represente un mes normal.`;
   siguientes($("#siguientes"), ["flujo", "gastos", "guia-ia"]);
   invitacion($("#invitacion"), "Un presupuesto sirve de verdad cuando se compara solo contra lo real, cada semana.");
   $("#resultado").hidden = false;
@@ -149,7 +149,7 @@ async function excel() {
   hoja["!cols"] = [{ wch: 9 }, { wch: 30 }, { wch: 14 }, { wch: 12 }, ...MESES.map(() => ({ wch: 13 })), { wch: 15 }];
   const libro = XLSX.utils.book_new();
   XLSX.utils.book_append_sheet(libro, hoja, "Presupuesto");
-  const notas = XLSX.utils.aoa_to_sheet([["Cómo usar este presupuesto"], ["1. La columna Base mensual es el promedio de su historia. Corríjala si incluye meses atípicos."], ["2. La columna Crecimiento mensual se aplica mes a mes. Cámbiela por línea."], ["3. Todos los meses y totales son fórmulas: no los escriba a mano."], ["4. Para comparar contra lo real cada mes, agregue una hoja con lo ejecutado."], [""], ["Generado con las herramientas gratuitas de AVE · miavejecutivo.com"]]);
+  const notas = XLSX.utils.aoa_to_sheet([["Cómo usar este presupuesto"], ["1. La columna Base mensual es el promedio de tu historia. Corrígela si incluye meses atípicos."], ["2. La columna Crecimiento mensual se aplica mes a mes. Cámbiala por línea."], ["3. Todos los meses y totales son fórmulas: no los escribas a mano."], ["4. Para comparar contra lo real cada mes, agrega una hoja con lo ejecutado."], [""], ["Generado con las herramientas gratuitas de AVE · miavejecutivo.com"]]);
   notas["!cols"] = [{ wch: 90 }];
   XLSX.utils.book_append_sheet(libro, notas, "Instrucciones");
   XLSX.writeFile(libro, `presupuesto-${anio}-ave.xlsx`, { compression: true });
@@ -158,7 +158,7 @@ async function excel() {
 $("#excel").onclick = async () => {
   const err = $("#excel-err"), b = $("#excel"); err.textContent = ""; b.disabled = true;
   try { await excel(); }
-  catch (e) { err.textContent = "No se pudo armar el Excel: " + (e && e.message ? e.message : "la biblioteca no cargó") + ". Revise su conexión y vuelva a intentar."; }
+  catch (e) { err.textContent = "No se pudo armar el Excel: " + (e && e.message ? e.message : "la biblioteca no cargó") + ". Revisa tu conexión y vuelve a intentar."; }
   b.disabled = false;
 };
 ["anio", "crec", "infl"].forEach(id => $("#" + id).addEventListener("input", calcular));

@@ -45,8 +45,8 @@
 - Cuadratura banco–facturas: https://miavejecutivo.com/herramientas/cuadratura.html
 - Boletas de honorarios: https://miavejecutivo.com/herramientas/honorarios.html
 - Validador de RUT: https://miavejecutivo.com/herramientas/rut.html
-- Guía para preguntar a sus datos con Copilot o Gemini: https://miavejecutivo.com/herramientas/guia-ia.html
-- Cuánto le cuesta el desorden: https://miavejecutivo.com/herramientas/horas.html
+- Pregúntale a tus datos con Copilot o Gemini (guía): https://miavejecutivo.com/herramientas/guia-ia.html
+- Cuánto te cuesta el desorden: https://miavejecutivo.com/herramientas/horas.html
 
 ## Páginas por problema (entrada desde un correo o un mensaje)
 - ¿Cuánta plata voy a tener en tres meses?: https://miavejecutivo.com/herramientas/problema/caja.html

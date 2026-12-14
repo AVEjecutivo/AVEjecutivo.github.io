@@ -30,7 +30,7 @@ export function cargarScript(url) {
     cargados[url] = new Promise((ok, mal) => {
       const s = document.createElement("script");
       s.src = url; s.async = true;
-      s.onload = ok; s.onerror = () => { delete cargados[url]; mal(new Error("No se pudo cargar una biblioteca necesaria. Revise su conexión e intente de nuevo.")); };
+      s.onload = ok; s.onerror = () => { delete cargados[url]; mal(new Error("No se pudo cargar una biblioteca necesaria. Revisa tu conexión e intenta de nuevo.")); };
       document.head.appendChild(s);
     });
   }
@@ -224,7 +224,7 @@ export function botonesDescarga(cont, obtener, base) {
   cont.querySelector("[data-x]").onclick = async ev => {
     const b = ev.currentTarget; b.disabled = true; err.textContent = "";
     try { const d = obtener(); await descargarExcel(d.hojas, base + ".xlsx"); }
-    catch (e) { err.textContent = e.message + " Mientras tanto puede descargar el CSV."; }
+    catch (e) { err.textContent = e.message + " Mientras tanto puedes descargar el CSV."; }
     b.disabled = false;
   };
   cont.querySelector("[data-c]").onclick = () => { const d = obtener(); const h = d.hojas[0]; descargarCSV(h.filas, h.columnas, base + ".csv"); };
@@ -371,7 +371,7 @@ export function barrasH(cont, items, op) {
     `<li><span class="b-et">${esc(i.etiqueta)}</span><span class="b-pista"><span class="b-barra${i.tono ? " " + i.tono : ""}" style="width:${(Math.abs(i.valor) / mayor * 100).toFixed(1)}%"></span></span><span class="b-val">${f(i.valor)}${op.total ? `<small>${fmtPct(i.valor / op.total * 100)}</small>` : i.nota ? `<small>${esc(i.nota)}</small>` : ""}</span></li>`).join("") + "</ul></figure>";
 }
 
-// ── Siga con… ──────────────────────────────────────────────────
+// ── Sigue con… ──────────────────────────────────────────────────
 
 /**
  * Tarjetas hacia las herramientas que siguen. Como los documentos quedan en
@@ -381,20 +381,20 @@ export function barrasH(cont, items, op) {
 export function siguientes(cont, ids, titulo) {
   const d = datos();
   const hs = ids.map(herramienta).filter(Boolean);
-  cont.innerHTML = `<section class="siguientes"><h2>${titulo || "Siga con sus mismos documentos"}</h2><p class="nota">${d.vacia ? "Lo que suba en una herramienta queda disponible en las demás mientras esta pestaña esté abierta." : "No tiene que subirlos de nuevo: ya están cargados en esta pestaña."}</p><div class="tarjetas">${hs.map(h => tarjeta(h, h.grupo === "pregunta" ? "pregunta" : "nombre")).join("")}</div></section>`;
+  cont.innerHTML = `<section class="siguientes"><h2>${titulo || "Sigue con tus mismos documentos"}</h2><p class="nota">${d.vacia ? "Lo que subas en una herramienta queda disponible en las demás mientras esta pestaña esté abierta." : "No tienes que subirlos de nuevo: ya están cargados en esta pestaña."}</p><div class="tarjetas">${hs.map(h => tarjeta(h, h.grupo === "pregunta" ? "pregunta" : "nombre")).join("")}</div></section>`;
 }
 
 // ── Invitación ─────────────────────────────────────────────────
 
-export const TEXTO_PROGRAMA = "Lo que acaba de ver es una foto de hoy, armada a mano. En AVE construimos con usted el ecosistema que la mantiene al día: la información llega sola y cuadrada, los cálculos se hacen con fórmulas en tablas, exactos y sin costo, y la IA se usa únicamente donde hay que interpretar. Y su equipo aprende a hacerlo: al cabo de un año construye sus propias mejoras.";
+export const TEXTO_PROGRAMA = "Lo que acabas de ver es una foto de hoy, armada a mano. En AVE construimos contigo el ecosistema que la mantiene al día: la información llega sola y cuadrada, los cálculos se hacen con fórmulas en tablas, exactos y sin costo, y la IA se usa únicamente donde hay que interpretar. Y tu equipo aprende a hacerlo: al cabo de un año construye sus propias mejoras.";
 /* La misma idea para una página de entrada, donde todavía no se ha visto ningún resultado. */
-const TEXTO_PROGRAMA_ENTRADA = "Estas herramientas arman una foto de hoy, a mano. En AVE construimos con usted el ecosistema que la mantiene al día: la información llega sola y cuadrada, los cálculos se hacen con fórmulas en tablas, exactos y sin costo, y la IA se usa únicamente donde hay que interpretar. Y su equipo aprende a hacerlo: al cabo de un año construye sus propias mejoras.";
+const TEXTO_PROGRAMA_ENTRADA = "Estas herramientas arman una foto de hoy, a mano. En AVE construimos contigo el ecosistema que la mantiene al día: la información llega sola y cuadrada, los cálculos se hacen con fórmulas en tablas, exactos y sin costo, y la IA se usa únicamente donde hay que interpretar. Y tu equipo aprende a hacerlo: al cabo de un año construye sus propias mejoras.";
 
-const GRADIENTE = [["Meses 1 y 2", "Levantamos y ordenamos su información"], ["Meses 3 a 5", "Construimos junto a su equipo"], ["Meses 6 a 8", "Su equipo construye; nosotros revisamos"], ["Meses 9 a 12", "Su equipo, por su cuenta"]];
+const GRADIENTE = [["Meses 1 y 2", "Levantamos y ordenamos tu información"], ["Meses 3 a 5", "Construimos junto a tu equipo"], ["Meses 6 a 8", "Tu equipo construye; nosotros revisamos"], ["Meses 9 a 12", "Tu equipo, por su cuenta"]];
 
 /* La única petición del sitio (decisión del 08-12-2026): una llamada de 15 minutos para escuchar,
    sin precio y sin «diagnóstico». El Diagnóstico viene después, solo si apareció un dolor claro. */
-export const PETICION = "Le pedimos una sola cosa: 15 minutos para que nos cuente cuál es hoy su principal cuello de botella digital. Estamos decidiendo qué automatizar y su experiencia nos ayuda.";
+export const PETICION = "Te pedimos una sola cosa: 15 minutos para que nos cuentes cuál es hoy tu principal cuello de botella digital. Estamos decidiendo qué automatizar y tu experiencia nos ayuda.";
 
 /**
  * Muestra la invitación junto al resultado (nunca antes), o al final de una página de entrada.
@@ -411,7 +411,7 @@ export function invitacion(cont, pregunta, entrada) {
     <ol class="gradiente">${GRADIENTE.map(([m, t]) => `<li><b>${m}</b><span>${t}</span></li>`).join("")}</ol>
     <p class="inv-pide"><b>${PETICION}</b></p>
     <div class="inv-cta"><a class="btn claro" data-agenda href="mailto:${CORREO}?subject=15%20minutos%20con%20AVE">Agendar 15 minutos <span class="fl" aria-hidden="true">→</span></a>
-    <small>Es para escucharlo, no para venderle. Sin costo y sin compromiso.</small></div>
+    <small>Es para escucharte, no para venderte. Sin costo y sin compromiso.</small></div>
   </aside>`;
   conectarAgenda(cont);
 }
@@ -439,7 +439,7 @@ export function pintarSesion() {
   el.classList.toggle("es-ejemplo", d.ejemplo && guardada);
   el.innerHTML = `${icono("check")}<span>${texto}</span><span class="corto" aria-hidden="true">Ejemplo</span>`;
   el.setAttribute("aria-label", texto + ". Ver el panorama.");
-  el.title = guardada ? "Sus documentos están cargados en esta pestaña. Ver el panorama." : "Son demasiados para guardarlos entre páginas: solo esta página los ve.";
+  el.title = guardada ? "Tus documentos están cargados en esta pestaña. Ver el panorama." : "Son demasiados para guardarlos entre páginas: solo esta página los ve.";
 }
 
 /** La llama cada página al cargar (la inserta scripts/build-herramientas.mjs). */

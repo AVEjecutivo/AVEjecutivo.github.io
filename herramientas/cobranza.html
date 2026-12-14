@@ -4,24 +4,24 @@
 <meta charset="UTF-8">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval' https://cdnjs.cloudflare.com https://cdn.jsdelivr.net; worker-src 'self' blob: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; form-action 'none'; base-uri 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Cobranza: quién le debe · AVE</title>
-<meta name="description" content="Vea quién le debe, cuánto y hace cuántos días, por tramo de antigüedad, con el correo de cobranza ya redactado para cada cliente. Gratis y sin subir sus datos.">
+<title>Cobranza: quién te debe · AVE</title>
+<meta name="description" content="Mira quién te debe, cuánto y hace cuántos días, por tramo de antigüedad, con el correo de cobranza ya redactado para cada cliente. Gratis y sin subir tus datos.">
 <link rel="canonical" href="https://miavejecutivo.com/herramientas/cobranza.html">
 <meta name="theme-color" content="#FDF3E7">
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2064%2064'%3E%3Crect%20width%3D'64'%20height%3D'64'%20rx%3D'14'%20fill%3D'%231B3C4A'%2F%3E%3Crect%20x%3D'13'%20y%3D'28'%20width%3D'9'%20height%3D'9'%20rx%3D'2'%20fill%3D'%23FDF3E7'%2F%3E%3Crect%20x%3D'27'%20y%3D'28'%20width%3D'9'%20height%3D'9'%20rx%3D'2'%20fill%3D'%23FDF3E7'%2F%3E%3Crect%20x%3D'41'%20y%3D'28'%20width%3D'9'%20height%3D'9'%20rx%3D'2'%20fill%3D'%23F09A9C'%2F%3E%3C%2Fsvg%3E">
 <meta property="og:type" content="website"><meta property="og:url" content="https://miavejecutivo.com/herramientas/cobranza.html"><meta property="og:site_name" content="AVE">
-<meta property="og:locale" content="es_CL"><meta property="og:title" content="Cobranza: quién le debe"><meta property="og:description" content="Vea quién le debe, cuánto y hace cuántos días, por tramo de antigüedad, con el correo de cobranza ya redactado para cada cliente. Gratis y sin subir sus datos.">
+<meta property="og:locale" content="es_CL"><meta property="og:title" content="Cobranza: quién te debe"><meta property="og:description" content="Mira quién te debe, cuánto y hace cuántos días, por tramo de antigüedad, con el correo de cobranza ya redactado para cada cliente. Gratis y sin subir tus datos.">
 <link rel="preload" as="font" type="font/woff2" crossorigin href="fuentes/poppins-latin-900-normal.woff2">
 <link rel="stylesheet" href="estilo.css">
 <link rel="modulepreload" href="lib/ave-herramientas.js"><link rel="modulepreload" href="lib/ui.js">
 </head>
 <body>
-<noscript><p style="margin:0;padding:12px 16px;background:#F6C99A;color:#14262E;font:16px/1.5 system-ui,sans-serif">Estas herramientas necesitan JavaScript: todo se calcula en su navegador, sin enviar sus archivos a ningún servidor. Actívelo para usarlas.</p></noscript>
+<noscript><p style="margin:0;padding:12px 16px;background:#F6C99A;color:#14262E;font:16px/1.5 system-ui,sans-serif">Estas herramientas necesitan JavaScript: todo se calcula en tu navegador, sin enviar tus archivos a ningún servidor. Actívalo para usarlas.</p></noscript>
 <a class="salto" href="#contenido">Ir al contenido</a>
 <div class="bar"><div class="bar-in">
   <a class="wm" href="../index.html" aria-label="AVE, ir a la portada">AVE<span>.</span></a>
   <nav aria-label="Herramientas"><a href="index.html">Herramientas<span class="g">&nbsp;gratis</span></a><a href="panorama.html">Panorama</a><a href="guia-ia.html" class="op">Guía de IA</a></nav>
-  <a id="mis-docs" href="panorama.html" title="Sus documentos están cargados en esta pestaña. Ver el panorama." hidden></a>
+  <a id="mis-docs" href="panorama.html" title="Tus documentos están cargados en esta pestaña. Ver el panorama." hidden></a>
   <a class="btn" href="mailto:contacto@miavejecutivo.com?subject=15%20minutos%20con%20AVE" data-agenda>Agendar 15 minutos <span class="fl" aria-hidden="true">→</span></a>
 </div></div>
 <main class="wrap" id="contenido">
@@ -31,14 +31,14 @@
 </style>
 <header class="cab">
   <p class="miga"><a href="index.html">Herramientas</a><span aria-hidden="true">›</span>Cobranza</p>
-  <h1>¿Quién le debe, cuánto y desde cuándo?</h1>
-  <p class="lead">Suba su Registro de Ventas y la cartola del banco. Verá la deuda de cada cliente por tramo de atraso y un correo de cobranza ya redactado para cada uno, listo para que usted lo revise y lo envíe.</p>
+  <h1>¿Quién te debe, cuánto y desde cuándo?</h1>
+  <p class="lead">Sube tu Registro de Ventas y la cartola del banco. Verás la deuda de cada cliente por tramo de atraso y un correo de cobranza ya redactado para cada uno, listo para que lo revises y lo envíes.</p>
 </header>
 
 <div id="fuentes"></div>
 
 <div class="campos">
-  <div class="campo"><label for="plazo">Plazo de pago que otorga (días)</label><input type="number" id="plazo" value="30" min="0" inputmode="numeric"><small>Una factura se considera vencida al pasar este plazo desde su emisión.</small></div>
+  <div class="campo"><label for="plazo">Plazo de pago que das (días)</label><input type="number" id="plazo" value="30" min="0" inputmode="numeric"><small>Una factura se considera vencida al pasar este plazo desde su emisión.</small></div>
   <div class="campo"><label for="corte">Calcular al día</label><input type="date" id="corte"></div>
 </div>
 
@@ -54,10 +54,10 @@
   <div id="t-clientes"></div>
 
   <h2>El correo de cobranza, ya redactado</h2>
-  <p class="nota">Es un borrador cordial: usted lo revisa y lo envía desde su propio correo.</p>
+  <p class="nota">Es un borrador cordial: tú lo revisas y lo envías desde tu propio correo.</p>
   <div class="campos">
     <div class="campo campo-ancho"><label for="sel">Cliente</label><select id="sel"></select></div>
-    <div class="campo campo-ancho"><label for="firma">Su firma</label><input type="text" id="firma" placeholder="Nombre, cargo y empresa" autocomplete="name"></div>
+    <div class="campo campo-ancho"><label for="firma">Tu firma</label><input type="text" id="firma" placeholder="Nombre, cargo y empresa" autocomplete="name"></div>
   </div>
   <p><b>Asunto:</b> <span id="asunto"></span></p>
   <div class="correo" id="cuerpo"></div>
@@ -85,7 +85,7 @@ const ETQ = { cliente: "Cliente", rut_cliente: "RUT", documentos: "Documentos", 
 function calcular() {
   if (!d || !d.tiene.ventas) {
     $("#resultado").hidden = true;
-    estado(est, d && !d.vacia ? "Para saber quién le debe falta el Registro de Ventas." : "");
+    estado(est, d && !d.vacia ? "Para saber quién te debe falta el Registro de Ventas." : "");
     return;
   }
   res = calcCobranza(d, { corte: $("#corte").value || hoyISO(), plazo: num("#plazo") });
@@ -93,13 +93,13 @@ function calcular() {
   rotuloEjemplo($("#rotulo"), d.ejemplo);
   const nota = conCartola
     ? (pagadas ? `${pagadas === 1 ? "Ya se descontó" : "Ya se descontaron"} ${plural(pagadas, "factura que la cartola muestra pagada", "facturas que la cartola muestra pagadas")}.` : "La cartola no muestra ninguna factura pagada.")
-    : "Sin la cartola se asume que nada de esto está pagado: súbala y se descuenta solo lo ya cobrado.";
+    : "Sin la cartola se asume que nada de esto está pagado: súbela y se descuenta solo lo ya cobrado.";
   // Facturas anteriores al primer movimiento de la cartola: pudieron pagarse antes y no se pueden verificar.
   const sv = res.sinVerificar;
   const verificar = conCartola && sv && sv.n > 0
-    ? ` De lo que figura por cobrar, ${fmtCLP(sv.monto)} corresponden a ${plural(sv.n, "factura anterior", "facturas anteriores")} al ${fmtFecha(res.cartolaDesde)}, que es donde empieza su cartola: con estos archivos no se puede saber si ya se pagaron. Suba la cartola desde ${nombreMes(sv.desde.slice(0, 7))} para confirmarlo.` : "";
+    ? ` De lo que figura por cobrar, ${fmtCLP(sv.monto)} corresponden a ${plural(sv.n, "factura anterior", "facturas anteriores")} al ${fmtFecha(res.cartolaDesde)}, que es donde empieza tu cartola: con estos archivos no se puede saber si ya se pagaron. Sube la cartola desde ${nombreMes(sv.desde.slice(0, 7))} para confirmarlo.` : "";
   // La cartola puede terminar mucho antes del día de cálculo: lo pagado después no está descontado.
-  const atrasada = res.cartolaDesactualizada ? ` Su cartola llega hasta el ${fmtFecha(res.cartolaHasta)}: los pagos posteriores no están descontados.` : "";
+  const atrasada = res.cartolaDesactualizada ? ` Tu cartola llega hasta el ${fmtFecha(res.cartolaHasta)}: los pagos posteriores no están descontados.` : "";
   const sinConfirmar = !!(conCartola && sv && sv.n > 0);
   const hayDeuda = res.detalle.length > 0;
   $("#resultado").classList.toggle("sin-deuda", !hayDeuda);
@@ -110,7 +110,7 @@ function calcular() {
     titular($("#titular"),
       sinConfirmar
         ? (vencido > 0 ? `Figuran <b>${fmtCLP(res.total)}</b> por cobrar, y <b class="mal">${fmtCLP(vencido)}</b> con el plazo vencido.` : `Figuran <b>${fmtCLP(res.total)}</b> por cobrar, y ninguna con el plazo vencido todavía.`)
-        : vencido > 0 ? `Le deben <b>${fmtCLP(res.total)}</b>, y <b class="mal">${fmtCLP(vencido)}</b> ya ${vencido === res.total ? "está vencido" : "están vencidos"}.` : `Le deben <b>${fmtCLP(res.total)}</b> y nada está vencido todavía.`,
+        : vencido > 0 ? `Te deben <b>${fmtCLP(res.total)}</b>, y <b class="mal">${fmtCLP(vencido)}</b> ya ${vencido === res.total ? "está vencido" : "están vencidos"}.` : `Te deben <b>${fmtCLP(res.total)}</b> y nada está vencido todavía.`,
       (peor ? `El mayor atraso es de ${esc(peor.cliente)}: ${plural(peor.mayor_atraso, "día", "días")}. ` : "") + nota + verificar + atrasada);
     cifras($("#cifras"), [["Por cobrar", fmtCLP(res.total)], ["Vencido", fmtCLP(vencido), vencido ? "error" : ""], ["Con más de 60 días de atraso", fmtCLP(res.tramos[TRAMOS[3]] + res.tramos[TRAMOS[4]])], ["Clientes con deuda", res.clientes.length]]);
     barrasH($("#tramos"), TRAMOS.map((t, i) => ({ etiqueta: t, valor: res.tramos[t], tono: i === 0 ? "suave" : i >= 3 ? "error" : "" })), { titulo: "Deuda según días de atraso", total: res.total });
@@ -123,7 +123,7 @@ function calcular() {
   }
   estado(est, `Calculado al ${fmtFecha(corte)}, con ${num("#plazo")} días de plazo.`, "ok");
   $("#resultado").hidden = false;
-  invitacion($("#invitacion"), "¿Y si esta lista le llegara sola cada lunes?");
+  invitacion($("#invitacion"), "¿Y si esta lista te llegara sola cada lunes?");
 }
 
 function verCorreo() {
@@ -142,13 +142,13 @@ $("#plazo").addEventListener("input", () => { guardarAjustes({ plazoCobro: num("
 $("#copiar").onclick = async () => {
   const b = $("#copiar");
   try { await navigator.clipboard.writeText("Asunto: " + $("#asunto").textContent + "\n\n" + $("#cuerpo").textContent); b.textContent = "Copiado"; }
-  catch { b.textContent = "No se pudo copiar: selecciónelo a mano"; }
+  catch { b.textContent = "No se pudo copiar: selecciónalo a mano"; }
   setTimeout(() => b.textContent = "Copiar correo", 1800);
 };
 
 montarFuentes($("#fuentes"), {
   usa: ["ventas", "cartola"],
-  pide: { cartola: "descuenta lo que ya le pagaron" },
+  pide: { cartola: "descuenta lo que ya te pagaron" },
   alCambiar(datos) {
     d = datos;
     if (d.fechaRef !== refAnterior) { $("#corte").value = d.fechaRef || hoyISO(); refAnterior = d.fechaRef; }
