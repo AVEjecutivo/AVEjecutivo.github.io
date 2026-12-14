@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval' https://cdnjs.cloudflare.com https://cdn.jsdelivr.net; worker-src 'self' blob: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; form-action 'none'; base-uri 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Herramientas gratuitas para pymes · AVE</title>
+<meta name="description" content="Herramientas gratuitas de AVE para ordenar la información de su empresa: cuánta plata tendrá, quién le debe, cuánto IVA pagará y más. Funcionan en su navegador, sin registro y sin subir sus datos.">
+<link rel="canonical" href="https://miavejecutivo.com/herramientas/">
+<meta name="theme-color" content="#FDF3E7">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2064%2064'%3E%3Crect%20width%3D'64'%20height%3D'64'%20rx%3D'14'%20fill%3D'%231B3C4A'%2F%3E%3Crect%20x%3D'13'%20y%3D'28'%20width%3D'9'%20height%3D'9'%20rx%3D'2'%20fill%3D'%23FDF3E7'%2F%3E%3Crect%20x%3D'27'%20y%3D'28'%20width%3D'9'%20height%3D'9'%20rx%3D'2'%20fill%3D'%23FDF3E7'%2F%3E%3Crect%20x%3D'41'%20y%3D'28'%20width%3D'9'%20height%3D'9'%20rx%3D'2'%20fill%3D'%23F09A9C'%2F%3E%3C%2Fsvg%3E">
+<meta property="og:type" content="website"><meta property="og:url" content="https://miavejecutivo.com/herramientas/"><meta property="og:site_name" content="AVE">
+<meta property="og:locale" content="es_CL"><meta property="og:title" content="Herramientas gratuitas para pymes"><meta property="og:description" content="Herramientas gratuitas de AVE para ordenar la información de su empresa: cuánta plata tendrá, quién le debe, cuánto IVA pagará y más. Funcionan en su navegador, sin registro y sin subir sus datos.">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="fuentes/poppins-latin-900-normal.woff2">
+<link rel="stylesheet" href="estilo.css">
+<link rel="modulepreload" href="lib/ave-herramientas.js"><link rel="modulepreload" href="lib/ui.js">
+</head>
+<body>
+<noscript><p style="margin:0;padding:12px 16px;background:#F6C99A;color:#14262E;font:16px/1.5 system-ui,sans-serif">Estas herramientas necesitan JavaScript: todo se calcula en su navegador, sin enviar sus archivos a ningún servidor. Actívelo para usarlas.</p></noscript>
+<a class="salto" href="#contenido">Ir al contenido</a>
+<div class="bar"><div class="bar-in">
+  <a class="wm" href="../index.html" aria-label="AVE, ir a la portada">AVE<span>.</span></a>
+  <nav aria-label="Herramientas"><a href="index.html" aria-current="page">Herramientas<span class="g">&nbsp;gratis</span></a><a href="panorama.html">Panorama</a><a href="guia-ia.html" class="op">Guía de IA</a></nav>
+  <a id="mis-docs" href="panorama.html" title="Sus documentos están cargados en esta pestaña. Ver el panorama." hidden></a>
+  <a class="btn" href="mailto:contacto@miavejecutivo.com?subject=15%20minutos%20con%20AVE" data-agenda>Agendar 15 minutos <span class="fl" aria-hidden="true">→</span></a>
+</div></div>
+<main class="wrap" id="contenido">
+<section class="hero">
+  <div>
+    <p class="sello">AVE · Para su empresa</p>
+    <h1>Herramientas <span class="ac">gratis.</span></h1>
+    <p class="lead">Cuánta plata va a tener, quién le debe, cuánto pagará de IVA, en qué se le va el gasto. Las preguntas de siempre de su empresa, respondidas con sus propios números.</p>
+    <div class="acciones">
+      <a class="btn grande" href="panorama.html">Ver mi empresa en una pantalla</a>
+      <a class="btn sec grande" href="panorama.html?ejemplo">Probar con una empresa de ejemplo</a>
+    </div>
+    <p class="hero-nota"><svg class="ic" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></svg><span>Sus archivos no salen de su computador: se leen en su navegador y no se suben a ningún servidor.</span></p>
+  </div>
+  <div class="vista" aria-hidden="true">
+    <span class="vista-rot">Ejemplo · datos ficticios</span>
+    <div class="vista-fila">
+      <div class="vista-c"><small>¿Cuánta plata voy a tener?</small><b>−$3.793.100</b><span>Saldo más bajo, en la semana 13</span>
+        <div class="mini"><i style="height:100%"></i><i style="height:80.2%"></i><i style="height:77%"></i><i style="height:68%"></i><i style="height:62.1%"></i><i style="height:62.1%"></i><i style="height:62.1%"></i><i style="height:34.4%"></i><i style="height:21.4%"></i><i style="height:21.4%"></i><i style="height:21.4%"></i><i style="height:6.2%"></i><i class="b" style="height:19.2%"></i></div></div>
+      <div class="vista-c"><small>¿Quién me debe?</small><b>$34.000.000</b><span>$28.000.000 con el plazo vencido</span></div>
+    </div>
+    <div class="vista-fila">
+      <div class="vista-c"><small>¿Cuánto voy a pagar de IVA?</small><b>$1.182.183</b><span>Estimación de junio de 2026</span></div>
+      <div class="vista-c"><small>¿De quién dependo?</small><b>28,5%</b><span>de la venta, en un solo cliente</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="seccion">
+  <h2>Empiece por <span class="ac">su pregunta.</span></h2>
+  <p class="lead">Cada una abre con los documentos que ya haya subido, sin cargarlos de nuevo.</p>
+  <div class="tarjetas grandes"><a class="tarjeta" href="flujo.html"><svg class="ic t-ic" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M9.3 20V4M14.7 20v-7M20 20V8"/></svg><span class="t-txt"><b class="t-tit">¿Cuánta plata voy a tener?</b><span class="t-res">Su caja semana a semana por los próximos tres meses, con la semana más estrecha a la vista.</span><span class="t-sub">Flujo de caja a 13 semanas</span></span><svg class="ic t-fl" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="tarjeta" href="cobranza.html"><svg class="ic t-ic" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg><span class="t-txt"><b class="t-tit">¿Quién me debe?</b><span class="t-res">La deuda de cada cliente por tramo de atraso y el correo de cobranza ya redactado.</span><span class="t-sub">Cobranza por antigüedad</span></span><svg class="ic t-fl" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="tarjeta" href="f29.html"><svg class="ic t-ic" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3.5h12v17l-3-1.8-3 1.8-3-1.8-3 1.8z"/><path d="M9.5 14.5l5-5.5"/><circle cx="9.8" cy="9.3" r=".9"/><circle cx="14.2" cy="14.3" r=".9"/></svg><span class="t-txt"><b class="t-tit">¿Cuánto voy a pagar en el F29?</b><span class="t-res">El IVA y el PPM del mes, por separado, para llegar donde su contador sabiendo el número.</span><span class="t-sub">Estimador del F29</span></span><svg class="ic t-fl" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="tarjeta" href="gastos.html"><svg class="ic t-ic" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5a8.5 8.5 0 1 0 8.5 8.5H12z"/><path d="M15 3.9A8.5 8.5 0 0 1 20.1 9H15z"/></svg><span class="t-txt"><b class="t-tit">¿En qué se va la plata?</b><span class="t-res">Cada movimiento con su categoría, con reglas que usted puede ver y cambiar.</span><span class="t-sub">Clasificador de gastos</span></span><svg class="ic t-fl" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="tarjeta" href="radiografia.html"><svg class="ic t-ic" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8.5" r="3.2"/><path d="M3 19.5c.5-3.3 2.8-5 6-5s5.5 1.7 6 5"/><circle cx="17" cy="9.5" r="2.3"/><path d="M17.5 14.4c2 .4 3.2 1.9 3.5 4.1"/></svg><span class="t-txt"><b class="t-tit">¿De quién dependo?</b><span class="t-res">Sus principales clientes y proveedores, y cuánto de la venta está en pocas manos.</span><span class="t-sub">Radiografía de ventas y compras</span></span><svg class="ic t-fl" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="tarjeta" href="presupuesto.html"><svg class="ic t-ic" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4M8 14h2M14 14h2M8 17h2"/></svg><span class="t-txt"><b class="t-tit">¿Cuánto puedo gastar el próximo año?</b><span class="t-res">Un Excel con fórmulas, armado desde su historia real de ventas y gastos.</span><span class="t-sub">Presupuesto de 12 meses</span></span><svg class="ic t-fl" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+</section>
+
+<section class="seccion">
+  <h2>Sus documentos, <span class="ac">en limpio.</span></h2>
+  <p class="lead">Para cuando el problema es el documento mismo: una cartola desordenada, facturas sueltas, una lista de RUT con errores.</p>
+  <div class="tarjetas"><a class="tarjeta" href="facturas.html"><svg class="ic t-ic" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3.5h7l4 4v13H7z"/><path d="M14 3.5v4h4M10 12h5M10 15.5h5"/></svg><span class="t-txt"><b class="t-tit">Extractor de facturas a Excel</b><span class="t-res">Un lote de facturas en XML, PDF o foto, convertido en una tabla ordenada.</span></span><svg class="ic t-fl" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="tarjeta" href="cartola.html"><svg class="ic t-ic" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 9.5L12 4l8.5 5.5M5 10v8M9.7 10v8M14.3 10v8M19 10v8M3.5 20.5h17"/></svg><span class="t-txt"><b class="t-tit">Ordenador de cartolas</b><span class="t-res">La cartola de cualquier banco en una tabla estándar, con el saldo verificado.</span></span><svg class="ic t-fl" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="tarjeta" href="cuadratura.html"><svg class="ic t-ic" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h13l-3-3M20 16H7l3 3"/></svg><span class="t-txt"><b class="t-tit">Cuadratura banco y facturas</b><span class="t-res">Qué está pagado, qué está pendiente y qué movimientos no tienen factura.</span></span><svg class="ic t-fl" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="tarjeta" href="honorarios.html"><svg class="ic t-ic" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3.5h12v17H6z"/><path d="M9 8h6M9 11.5h6M9 15h3"/></svg><span class="t-txt"><b class="t-tit">Boletas de honorarios</b><span class="t-res">La retención según la tasa de cada año y la revisión del informe del SII.</span></span><svg class="ic t-fl" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="tarjeta" href="rut.html"><svg class="ic t-ic" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2"/><circle cx="8.5" cy="11" r="2"/><path d="M5.5 15.8c.6-1.5 1.6-2.2 3-2.2s2.4.7 3 2.2M14.5 10h4M14.5 13.5h4"/></svg><span class="t-txt"><b class="t-tit">Validador de RUT</b><span class="t-res">Dígito verificador, formato y duplicados en sus listas de clientes y proveedores.</span></span><svg class="ic t-fl" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+</section>
+
+<section class="seccion">
+  <h2>Con sus tablas <span class="ac">ya ordenadas.</span></h2>
+  <p class="lead">El paso siguiente: preguntarles con IA, medir lo que cuesta el desorden o usar las funciones desde su propio código.</p>
+  <div class="tarjetas"><a class="tarjeta" href="guia-ia.html"><svg class="ic t-ic" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5l1.7 4.6 4.6 1.7-4.6 1.7L12 16l-1.7-4.5-4.6-1.7 4.6-1.7z"/><path d="M18.5 15.5l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></svg><span class="t-txt"><b class="t-tit">Pregúntele a sus datos</b><span class="t-res">Paso a paso para conectar estas tablas a Copilot o Gemini y hacerles preguntas.</span></span><svg class="ic t-fl" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="tarjeta" href="horas.html"><svg class="ic t-ic" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3.5h10M7 20.5h10M8 3.5c0 4 4 5 4 8.5s-4 4.5-4 8.5M16 3.5c0 4-4 5-4 8.5s4 4.5 4 8.5"/></svg><span class="t-txt"><b class="t-tit">¿Cuánto le cuesta el desorden?</b><span class="t-res">Las horas y el dinero que se van cada mes en digitar, cuadrar y buscar.</span></span><svg class="ic t-fl" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="tarjeta" href="agentes.html"><svg class="ic t-ic" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.5 8L4 12l4.5 4M15.5 8L20 12l-4.5 4M13.5 5.5l-3 13"/></svg><span class="t-txt"><b class="t-tit">Para desarrolladores y agentes de IA</b><span class="t-res">Las mismas funciones, en código abierto, para su propio asistente.</span></span><svg class="ic t-fl" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+</section>
+
+<section class="seccion">
+  <h2>Una página <span class="ac">por pregunta.</span></h2>
+  <p class="lead">Cada una tiene su propia página, para mandarla por correo o WhatsApp.</p>
+  <ul class="problemas-lista"><li><a href="problema/caja.html">¿Cuánta plata voy a tener en tres meses?</a></li><li><a href="problema/cobranza.html">¿Quién me debe, y desde cuándo?</a></li><li><a href="problema/f29.html">¿Cuánto voy a pagar en el F29 este mes?</a></li><li><a href="problema/gastos.html">¿En qué se nos va la plata?</a></li><li><a href="problema/dependencia.html">¿De cuántos clientes depende mi venta?</a></li><li><a href="problema/presupuesto.html">¿Cuánto puedo gastar el próximo año?</a></li></ul>
+</section>
+
+<section class="seccion">
+  <h2>Lo que hacen <span class="ac">y lo que no.</span></h2>
+  <div class="compara">
+    <div>
+      <h3>Con estas herramientas</h3>
+      <ul>
+        <li><svg class="ic" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Usted descarga los archivos, los sube y obtiene la respuesta de hoy.</span></li>
+        <li><svg class="ic" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg><span>El mes que viene hay que repetirlo.</span></li>
+        <li><svg class="ic" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Sirven para una pregunta puntual.</span></li>
+      </ul>
+    </div>
+    <div class="prog">
+      <h3>Con el programa de AVE</h3>
+      <ul>
+        <li><svg class="ic" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>La información llega sola y cuadrada.</span></li>
+        <li><svg class="ic" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Los cálculos quedan en fórmulas dentro de sus propias planillas, sin costo por uso.</span></li>
+        <li><svg class="ic" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>La IA se usa solo donde hay que interpretar, con la cuenta de su empresa, que usted paga directo al proveedor.</span></li>
+        <li><svg class="ic" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Su equipo aprende a construir sus propias mejoras durante un año.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<div id="invitacion"></div>
+<script type="module">
+import { $, invitacion } from "./lib/ui.js";
+invitacion($("#invitacion"), "Estas herramientas ordenan una foto. Nosotros le ayudamos a ordenar la película.");
+</script>
+
+</main>
+<footer class="pie"><div class="wrap">
+  <span><b>AVE<i>.</i></b>&nbsp; Orden que te da control</span>
+  <nav aria-label="Pie"><a href="index.html">Todas las herramientas</a><a href="agentes.html">Para desarrolladores y agentes</a><a href="agentes.html#licencia">Condiciones de uso</a><a href="mailto:contacto@miavejecutivo.com">contacto@miavejecutivo.com</a></nav>
+</div></footer>
+<script type="module">import { iniciarPagina } from "./lib/ui.js"; iniciarPagina();</script>
+</body>
+</html>
